@@ -1,4 +1,3 @@
-
 ### Hydrogen video tutorials (Work in progress)
 
 a simple howto about creating video tutorials
@@ -27,7 +26,7 @@ Tools
 
 **Demo builder**
 
-[http://www.demo-builder.com](http://www.demo-builder.com)http://www.demo-builder.com 
+[http://www.demo-builder.com](http://www.demo-builder.com)
 
 **FFMPEG screen recorder**
 
