@@ -17,3 +17,5 @@ Jack_session is the next generation session manager that allows you to efficient
 ### Jack MIDI support
 
 Next to ALSA midi support Hydrogen now also supports Jack MIDI 
+
+### Several bugfixes
