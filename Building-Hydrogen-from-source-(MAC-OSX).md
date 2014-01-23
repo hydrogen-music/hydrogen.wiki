@@ -1,3 +1,8 @@
+***
+### ! WARNING : this page is being updated !
+***
+
+
 ## Howto build Hydrogen on Mac Os X
 
 [updated April 16 2010]
