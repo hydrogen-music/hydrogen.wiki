@@ -1,3 +1,7 @@
+***
+### ! WARNING : the content of this page may be out of date (it will be updated soon) !
+***
+
 ### Drumkit File Format
 
 The .h2drumkit files are tarballs (gzip compressed tar files) with a directory structure like this:
