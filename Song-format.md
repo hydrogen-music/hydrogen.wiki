@@ -1,3 +1,7 @@
+***
+### ! WARNING : the content of this page may be out of date (it will be updated soon) !
+***
+
 ### Hydrogen Song Format
 
 Hydrogen songs are a well-formed, but non-standard XML file. See below for why they are non-standard. There is currently no style sheet, but the schema is something like this, in pseudo-DTD syntax:
