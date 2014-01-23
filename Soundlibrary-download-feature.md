@@ -1,3 +1,7 @@
+***
+### ! WARNING : the content of this page is out of date (will be updated soon) !
+***
+
 Right now you can download and install a Sound Library directly inside hydrogen.
 
 How does it work? Hydrogen will download the drumkit_list.xml file from an HTTP server. The downloaded file contains the name, the download url and some extra information about the Sound Library.
