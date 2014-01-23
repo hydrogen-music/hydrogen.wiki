@@ -1,5 +1,5 @@
 ***
-### ! WARNING : the content of this page is out of date (will be updated soon) !
+### ! WARNING : the content of this page may be out of date (it will be updated soon) !
 ***
 
 A new feature of hydrogen 0.9.4 is the ability to select your own server for Soundlibrary downloads. The easiest way to distribute your own stuff is to use the php script located at source:trunk/src/www/hydrogen.php. Here is a short howto:
