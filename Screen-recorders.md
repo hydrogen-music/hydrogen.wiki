@@ -1,3 +1,7 @@
+***
+### ! WARNING : the content of this page may be out of date (it will be updated soon) !
+***
+
 ### Hydrogen video tutorials (Work in progress)
 
 a simple howto about creating video tutorials
