@@ -163,11 +163,11 @@ _(NOTE: you can set these values permanently in ~/.profile or ~/.bashrc)_
 
 `	if sys.platform == "darwin":
 
-#		ldflags.append( '-L/opt/local/lib' )
+    #		ldflags.append( '-L/opt/local/lib' )
 		ldflags.append( '-L/usr/local/lib' )
 		ldflags.append( '-L/sw/lib' )
 		
-#		includes.append( '/opt/local/include' )
+    #		includes.append( '/opt/local/include' )
 		includes.append( '/usr/local/include/jack' )
 		includes.append( '/sw/include' )`
 7) In features.pri you may have to replace lines 18-24 with:
@@ -180,43 +180,43 @@ _(NOTE: you can set these values permanently in ~/.profile or ~/.bashrc)_
 	LIBS += /sw/lib/libsndfile.dylib
 8) Build with scons (variables can be set with =1 and unset with =0 ) (I am assuming you want to build with jack. Get Jack from  http://jackosx.com/ and install first.)
 
-$ scons alsa=0 coreaudio=1 coremidi=1 flac=1 jack=1 lash=0 libarchive=1 lrdf=1 oss=0 portaudio=0 portmidi=0 bundle=1
+`$ scons alsa=0 coreaudio=1 coremidi=1 flac=1 jack=1 lash=0 libarchive=1 lrdf=1 oss=0 portaudio=0 portmidi=0 bundle=1`
 
 If you don't care for an application bundle and want to run Hydrogen directly from the build directory, set bundle=0. If you set bundle=1 you can make a nice app bundle and dmg package by doing the following:
 
 9) Create *.app directory structure
 
-$ mkdir Hydrogen.app ; mkdir Hydrogen.app/Contents ; mkdir Hydrogen.app/Contents/MacOS ; mkdir Hydrogen.app/Contents/Resources
+`$ mkdir Hydrogen.app ; mkdir Hydrogen.app/Contents ; mkdir Hydrogen.app/Contents/MacOS ; mkdir Hydrogen.app/Contents/Resources`
 
 10) Copy necessary files into the application bundle (in case of scons bundle=1)
 
-$ cp -R ./data ./plugins ./Hydrogen.app/Contents/Resources/ ; cp ./macos/Hydrogen.icns ./Hydrogen.app/Contents/Resources/ ; cp ./macos/Info.plist ./Hydrogen.app/Contents/
+`$ cp -R ./data ./plugins ./Hydrogen.app/Contents/Resources/ ; cp ./macos/Hydrogen.icns ./Hydrogen.app/Contents/Resources/ ; cp ./macos/Info.plist ./Hydrogen.app/Contents/`
 
 or if bundle=0
 
-$ cp -R ./data ./Hydrogen.app/Contents/MacOS/ ; cp -R ./plugins ./Hydrogen.app/Contents/Resources/ ; cp ./macos/Hydrogen.icns ./Hydrogen.app/Contents/Resources/ ; cp ./macos/Info.plist ./Hydrogen.app/Contents/
+`$ cp -R ./data ./Hydrogen.app/Contents/MacOS/ ; cp -R ./plugins ./Hydrogen.app/Contents/Resources/ ; cp ./macos/Hydrogen.icns ./Hydrogen.app/Contents/Resources/ ; cp ./macos/Info.plist ./Hydrogen.app/Contents/`
 
 11) Copy binary into bundle
 
-$ cp hydrogen Hydrogen.app/Contents/MacOS/Hydrogen
+`$ cp hydrogen Hydrogen.app/Contents/MacOS/Hydrogen`
 12) Build a self-contained *.app bundle
 
-$ /sw/lib/qt4-mac/bin/macdeployqt Hydrogen.app
+`$ /sw/lib/qt4-mac/bin/macdeployqt Hydrogen.app`
 
 13) Rename binary and copy launch script, and make executable
 
-$ mv Hydrogen.app/Contents/MacOS/Hydrogen Hydrogen.app/Contents/MacOS/Hydrogen-bin ; cp macos/hydrogen.sh Hydrogen.app/Contents/MacOS/Hydrogen ; chmod 770 ./Hydrogen.app/Contents/MacOS/Hydrogen
+`$ mv Hydrogen.app/Contents/MacOS/Hydrogen Hydrogen.app/Contents/MacOS/Hydrogen-bin ; cp macos/hydrogen.sh Hydrogen.app/Contents/MacOS/Hydrogen ; chmod 770 ./Hydrogen.app/Contents/MacOS/Hydrogen`
 
 14) Throw away bundled jack lib and symlink to system's installed framework
 
-$ rm -f Hydrogen.app/Contents/Frameworks/libjack.0.dylib ; ln -s /Library/Frameworks/Jackmp.framework/Jackmp Hydrogen.app/Contents/Frameworks/libjack.0.dylib
+`$ rm -f Hydrogen.app/Contents/Frameworks/libjack.0.dylib ; ln -s /Library/Frameworks/Jackmp.framework/Jackmp Hydrogen.app/Contents/Frameworks/libjack.0.dylib`
 
 15) Finalize the packaging and make a dmg package
 
-/sw/lib/qt4-mac/bin/macdeployqt Hydrogen.app -dmg
-You can check whether the dependencies of the executable have been built-in
+`/sw/lib/qt4-mac/bin/macdeployqt Hydrogen.app -dmg`
+You can check whether the dependencies of the executable have been built-in using otool :
 
-$ otool -L Hydrogen.app/Contents/MacOS/Hydrogen-bin
+`$ otool -L Hydrogen.app/Contents/MacOS/Hydrogen-bin`
 
 It should only list paths that are ubiquitously present on all mac systems (/System/Library/Frameworks/ and /usr/lib/) and paths built into the Hydrogen application bundle (@executable_path/../Frameworks/)
 
