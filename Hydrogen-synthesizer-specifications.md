@@ -4,6 +4,7 @@
 Sampler
 *     Sample layers editor
 *     Playback mode (for each layer): forward, forward loop, backward, backward loop, alternating loop
+
 Oscillator
 *     Analog modeling oscillators
 *     THINK: maybe take the BLOP LADSPA oscillators
