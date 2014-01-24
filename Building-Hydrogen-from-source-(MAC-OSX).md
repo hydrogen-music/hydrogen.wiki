@@ -15,13 +15,13 @@ Building Hydrogen on osx is not difficult but involves some preparation. Three m
 
 - Disadvantage: does not result in the most up to date Hydrogen version
 
-**2. Building partly with MacPorts**  http://www.macports.org/install.php, and partly by hand
+**2. Building partly with [MacPorts](http://www.macports.org/install.php), and partly by hand**
 
 + Advantage: results in the most up to date Hydrogen version from SVN
 
 - Disadvantage: a bit more difficult and time-consuming
 
-**3. Building partly with Fink**  http://finkproject.org/, and partly by hand
+**3. Building partly with [Fink](http://finkproject.org/), and partly by hand**
 
 + Advantage: results in the most up to date Hydrogen version from SVN
 
