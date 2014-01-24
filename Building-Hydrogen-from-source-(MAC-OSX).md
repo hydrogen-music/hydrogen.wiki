@@ -9,7 +9,7 @@
 
 Building Hydrogen on osx is not difficult but involves some preparation. Three methods are described here:
 
-**1. Building everything with MacPorts**  http://www.macports.org/install.php.
+**1. Building everything with [MacPorts](http://www.macports.org/install.php)**  .
 
 + Advantage: by far the easiest way
 
