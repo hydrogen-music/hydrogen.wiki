@@ -1,5 +1,5 @@
 ***
-### ! WARNING : this page is being updated !
+### ! WARNING : the content of this page may be out of date (it will be updated soon) !
 ***
 
 
