@@ -161,15 +161,15 @@ _(NOTE: you can set these values permanently in ~/.profile or ~/.bashrc)_
 `$ cd trunk`
 6) Open the Sconstruct file in the build directory with a texteditor, and modify as follows at line 88 and further (this is to make sure scons uses the dependencies compiled with Fink):
 
-`       	if sys.platform == "darwin":
+        if sys.platform == "darwin":
 
-    #		ldflags.append( '-L/opt/local/lib' )
-		ldflags.append( '-L/usr/local/lib' )
-		ldflags.append( '-L/sw/lib' )
+    #	ldflags.append( '-L/opt/local/lib' )
+        ldflags.append( '-L/usr/local/lib' )
+        ldflags.append( '-L/sw/lib' )
 		
-    #		includes.append( '/opt/local/include' )
-		includes.append( '/usr/local/include/jack' )
-		includes.append( '/sw/include' )`
+    #   includes.append( '/opt/local/include' )
+        includes.append( '/usr/local/include/jack' )
+        includes.append( '/sw/include' )
 
 7) In features.pri you may have to replace lines 18-24 with:
 
