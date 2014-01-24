@@ -121,7 +121,7 @@ It should only list paths that are ubiquitously present on all mac systems (/Sys
 
 You are now ready to use and/or redistribute Hydrogen (under certain conditions, see license file COPYING)!
 
-Method 3. Building partly with Fink, and partly by hand
+## Method 3. Building partly with Fink, and partly by hand
 The following procedure involves two parts:
 
 A. Setting up the necessary build environment using Fink
@@ -130,38 +130,38 @@ B. Building Hydrogen by hand.
 
 (NOTE: All commands are indicated with a $. Just copy-paste the command into the Terminal without the $)
 
-A. Setting up the necessary build environment using Fink
+**A. Setting up the necessary build environment using Fink**
 
-Setting up Fink entails downloading a version for your system from  http://www.finkproject.org/download/bindist.php?phpLang=en. A graphical front-end to Fink is FinkCommander?  http://finkcommander.sourceforge.net/.
+Setting up Fink entails [downloading a version for your system](http://www.finkproject.org/download/bindist.php?phpLang=en). A graphical front-end to Fink is [FinkCommander](http://finkcommander.sourceforge.net/).
 
 1) Build the following applications with Fink: jack flac libtar libsndfile openssl liblrdf scons. Either via a graphical frontend, or at the command line:
 
-$ sudo fink install qt4-mac flac libsndfile jack liblrdf libarchive scons
+`$ sudo fink install qt4-mac flac libsndfile jack liblrdf libarchive scons`
 
 This may take several hours to complete on a fast Mac.
 
-B. Building Hydrogen by hand
+**B. Building Hydrogen by hand**
 
 2) Open the macosx Terminal application. First you must set the build environment
 
-$ export QTDIR=/sw/lib/qt4-mac
+`$ export QTDIR=/sw/lib/qt4-mac`
 
 3) And set executable paths
 
-$ export PATH="/usr/bin:/bin:/usr/sbin:/sbin:/usr/X11R6/bin:/sw/bin:/sw/sbin:/usr/local/bin:/usr/local/sbin:"
+`$ export PATH="/usr/bin:/bin:/usr/sbin:/sbin:/usr/X11R6/bin:/sw/bin:/sw/sbin:/usr/local/bin:/usr/local/sbin:"`
 
-(NOTE: you can set these values permanently in ~/.profile or ~/.bashrc)
+_(NOTE: you can set these values permanently in ~/.profile or ~/.bashrc)_
 
 4) Download the Hydrogen sources from the trunk branch
 
-$ svn co http://svn.assembla.com/svn/hydrogen/trunk
+`$ svn co http://svn.assembla.com/svn/hydrogen/trunk`
 
 5) Move into the build directory
 
-$ cd trunk
-6. Open the Sconstruct file in the build directory with a texteditor, and modify as follows at line 88 and further (this is to make sure scons uses the dependencies compiled with Fink):
+`$ cd trunk`
+6) Open the Sconstruct file in the build directory with a texteditor, and modify as follows at line 88 and further (this is to make sure scons uses the dependencies compiled with Fink):
 
-	if sys.platform == "darwin":
+`	if sys.platform == "darwin":
 
 #		ldflags.append( '-L/opt/local/lib' )
 		ldflags.append( '-L/usr/local/lib' )
@@ -169,7 +169,7 @@ $ cd trunk
 		
 #		includes.append( '/opt/local/include' )
 		includes.append( '/usr/local/include/jack' )
-		includes.append( '/sw/include' )
+		includes.append( '/sw/include' )`
 7) In features.pri you may have to replace lines 18-24 with:
 
 	LIBS += /sw/lib/libFLAC.dylib
