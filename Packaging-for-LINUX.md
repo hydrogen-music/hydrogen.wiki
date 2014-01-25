@@ -40,8 +40,7 @@ Now we are inside the chroot environment.
 ***
 
 
-new installer
-Directory structure
+**new installer directory structure**
 
 hydrogen
 
