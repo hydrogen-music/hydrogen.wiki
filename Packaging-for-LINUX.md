@@ -35,3 +35,20 @@ Now we are inside the chroot environment.
 **QT 4**
 
     wget http://ftp.iasi.roedu.net/mirrors/ftp.trolltech.com/qt/sources/qt-x11-opensource-src-4.1.0.tar.gz
+
+
+***
+
+
+new installer
+Directory structure
+
+hydrogen
+
+./configure -qt-zlib -qt-libpng -qt-libjpeg -release
+
+
+***
+
+article about building on slashdot :
+ http://ask.slashdot.org/article.pl?sid=05/11/24/2230256&threshold=1
