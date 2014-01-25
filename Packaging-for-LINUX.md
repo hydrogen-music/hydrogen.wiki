@@ -1,6 +1,8 @@
-...just some notes about creating the static binary installer using Ubuntu Breezy...
+***
+### ! WARNING : the content of this page may be out of date (it will be updated soon) !
+***
 
--- WORK IN PROGRESS --
+...just some notes about creating the static binary installer using Ubuntu Breezy...
 
 **Create the chroot system**
 
