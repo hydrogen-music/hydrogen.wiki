@@ -1,3 +1,7 @@
+***
+### ! WARNING : the content of this page may be out of date (it will be updated soon) !
+***
+
 NOTE: this page is quite obsolete. There is a more up to date description of how to build Hydrogen for mac osx on https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(MAC-OSX)
 
 ### Requirements
