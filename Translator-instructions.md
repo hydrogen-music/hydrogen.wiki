@@ -1,3 +1,8 @@
+***
+### ! WARNING : the content of this page is being edited (it will be updated soon) !
+***
+
+
 This page explains the translation process for hydrogen. If you want to translate the manual/tutorial, skip the Gui translations part and continue reading at the end of this page.
 (info about the language codes can be found here :  http://www.iana.org/assignments/language-subtag-registry)
 
