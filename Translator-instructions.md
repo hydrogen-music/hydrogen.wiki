@@ -107,8 +107,21 @@ If you are comfortable with git and github, create a git pull request.
 
 
 Gui Translations status for 0.9.5 (updated 2011/07/29)
-
-hydrogen.cs.ts	 515/719	 100%
+<table border="1">
+<tr>
+<td>row 1, cell 1</td>
+<td>row 1, cell 2</td>
+</tr>
+<tr>
+<td>row 2, cell 1</td>
+<td>row 2, cell 2</td>
+</tr>
+</table>
+<table>
+<tr>
+<td>hydrogen.cs.ts</td> <td>515/719</td> <td>100%</td>
+</tr>
+</table>
 hydrogen.de.ts	 502/719	 69%
 hydrogen.ca.ts	 554/555	 99%
 hydrogen.fr.ts	 682/719	 94%
@@ -126,42 +139,43 @@ hydrogen.el.ts	 306/311	 42%
 
 Gui Translations status for 0.9.6 (updated 2011/09/12)
 
-    ---------------|-----------|----
-    hydrogen.cs.ts | [515/719] | 71%
-    hydrogen.de.ts | [502/719] | 69%
-    hydrogen.ca.ts | [554/555] | 99%
-    hydrogen.fr.ts | [682/719] | 94%
-    hydrogen.it.ts | [481/719] | 66%
-    hydrogen.nl.ts | [443/719] | 61%
-
-hydrogen.pt_BR.ts	[1/719]	 0%
-hydrogen.sv.ts	[1/719]	 0%
-hydrogen.es.ts	[696/719]	 96%
-hydrogen.hu_HU.ts	[1/719]	 0%
-hydrogen.ja.ts	[1/719]	 0%
-hydrogen.pl.ts	[363/719]	 50%
-hydrogen.ru.ts	[675/719]	 93%
-hydrogen.hr.ts	[513/719]	 71%
-hydrogen.el.ts	[306/311]	 98%
+    ------------------|-----------|----
+    hydrogen.cs.ts    | [515/719] | 71%
+    hydrogen.de.ts    | [502/719] | 69%
+    hydrogen.ca.ts    | [554/555] | 99%
+    hydrogen.fr.ts    | [682/719] | 94%
+    hydrogen.it.ts    | [481/719] | 66%
+    hydrogen.nl.ts    | [443/719] | 61%
+    hydrogen.pt_BR.ts |	[1/719]   | 0%
+    hydrogen.sv.ts    | [1/719]   | 0%
+    hydrogen.es.ts    | [696/719] | 96%
+    hydrogen.hu_HU.ts | [1/719]   | 0%
+    hydrogen.ja.ts    | [1/719]   | 0%
+    hydrogen.pl.ts    | [363/719] | 50%
+    hydrogen.ru.ts    | [675/719] | 93%
+    hydrogen.hr.ts    | [513/719] | 71%
+    hydrogen.el.ts    | [306/311] | 98%
+    ------------------|-----------|----
 
 Gui Translators (updated 2011/05/11)
-
-0.9.4 translators	 0.9.5/6 translators
-it	 Alessandro Cominu & Journeyman	
-es	 Daniel Tonda C & Daryl O'Hara	 Chema Martin & Daryl O'Hara
-ru	 Alexandre Prokoudine	 Alexandre Prokoudine & Nitro
-fr	 Yan Morin	 Olivier Humbert & DYP
-pt_BR	-	
-hu_HU	-	
-pl	-	
-nl	 aikie & Pieter Van Isacker	 Dave Stikkolorum
-ja	-	
-de	 Simon Donike	
-sv	-	
-hr	 Mario Kozjak	
-ky	-	 Ualmaz
-cs	-	 Adam Radimersky (Aidamos)
-el	-	 Nikos Papadopoylos
+<table>
+<tr> <td>language</td> <td>0.9.4 translators</td> <td>0.9.5/6 translators</td></tr>
+<tr> <td>it</td> <td>Alessandro Cominu & Journeyman</td> <td>	</td></tr>
+<tr> <td>es</td> <td> Daniel Tonda C & Daryl O'Hara</td> <td>	 Chema Martin & Daryl O'Hara</td></tr>
+<tr> <td>ru</td> <td> Alexandre Prokoudine</td> <td>	 Alexandre Prokoudine & Nitro</td></tr>
+<tr> <td>fr</td> <td>Yan Morin</td> <td>	 Olivier Humbert & DYP</td></tr>
+<tr> <td>pt_BR</td> <td>	-</td> <td>	</td></tr>
+<tr> <td>hu_HU</td> <td>	-</td> <td>	</td></tr>
+<tr> <td>pl</td> <td>	-	</td></tr>
+<tr> <td>nl</td> <td>	 aikie & Pieter Van Isacker</td> <td>	 Dave Stikkolorum</td></tr>
+<tr> <td>ja</td> <td>	-	</td> <td></td></tr>
+<tr> <td>de</td> <td>	 Simon Donike	</td> <td></td></tr>
+<tr> <td>sv</td> <td>	-	</td> <td></td></tr>
+<tr> <td>hr</td> <td>	 Mario Kozjak</td> <td>	</td></tr>
+<tr> <td>ky</td> <td>	-	 </td> <td>Ualmaz</td></tr>
+<tr> <td>cs</td> <td>	-	</td> <td> Adam Radimersky (Aidamos)</td></tr>
+<tr> <td>el</td> <td>	-	 </td> <td>Nikos Papadopoylos</td></tr>
+</table>
 
 Manual / Tutorial Translations
 The manual (and tutorial) uses a new format since it was rewritten for the 0.9.4 release. We're now using a PO-based translation system which is based on the docbook xml files.
