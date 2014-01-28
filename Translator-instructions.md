@@ -159,22 +159,22 @@ Gui Translations status for 0.9.6 (updated 2011/09/12)
 
 Gui Translators (updated 2011/05/11)
 <table>
-<tr> <td>language</td> <td>0.9.4 translators</td> <td>0.9.5/6 translators</td></tr>
-<tr> <td>it</td> <td>Alessandro Cominu & Journeyman</td> <td>	</td></tr>
-<tr> <td>es</td> <td> Daniel Tonda C & Daryl O'Hara</td> <td>	 Chema Martin & Daryl O'Hara</td></tr>
-<tr> <td>ru</td> <td> Alexandre Prokoudine</td> <td>	 Alexandre Prokoudine & Nitro</td></tr>
-<tr> <td>fr</td> <td>Yan Morin</td> <td>	 Olivier Humbert & DYP</td></tr>
-<tr> <td>pt_BR</td> <td>	-</td> <td>	</td></tr>
-<tr> <td>hu_HU</td> <td>	-</td> <td>	</td></tr>
-<tr> <td>pl</td> <td>	-	</td></tr>
-<tr> <td>nl</td> <td>	 aikie & Pieter Van Isacker</td> <td>	 Dave Stikkolorum</td></tr>
-<tr> <td>ja</td> <td>	-	</td> <td></td></tr>
-<tr> <td>de</td> <td>	 Simon Donike	</td> <td></td></tr>
-<tr> <td>sv</td> <td>	-	</td> <td></td></tr>
-<tr> <td>hr</td> <td>	 Mario Kozjak</td> <td>	</td></tr>
-<tr> <td>ky</td> <td>	-	 </td> <td>Ualmaz</td></tr>
-<tr> <td>cs</td> <td>	-	</td> <td> Adam Radimersky (Aidamos)</td></tr>
-<tr> <td>el</td> <td>	-	 </td> <td>Nikos Papadopoylos</td></tr>
+<tr> <td>language</td> <td>0.9.4 translators              </td> <td>0.9.5/6 translators           </td></tr>
+<tr> <td>it      </td> <td>Alessandro Cominu & Journeyman </td> <td>	                          </td></tr>
+<tr> <td>es      </td> <td>Daniel Tonda C & Daryl O'Hara  </td> <td>Chema Martin & Daryl O'Hara   </td></tr>
+<tr> <td>ru      </td> <td>Alexandre Prokoudine           </td> <td>Alexandre Prokoudine & Nitro  </td></tr>
+<tr> <td>fr      </td> <td>Yan Morin                      </td> <td>Olivier Humbert & DYP         </td></tr>
+<tr> <td>pt_BR   </td> <td>	-                         </td> <td>                              </td></tr>
+<tr> <td>hu_HU   </td> <td>	-                         </td> <td>                              </td></tr>
+<tr> <td>pl      </td> <td>	-	                  </td> <td>                              </td></tr>
+<tr> <td>nl      </td> <td>aikie & Pieter Van Isacker     </td> <td>Dave Stikkolorum              </td></tr>
+<tr> <td>ja      </td> <td>-	                          </td> <td>                              </td></tr>
+<tr> <td>de      </td> <td>Simon Donike	                  </td> <td>                              </td></tr>
+<tr> <td>sv      </td> <td>-	                          </td> <td>                              </td></tr>
+<tr> <td>hr      </td> <td>Mario Kozjak                   </td> <td>                              </td></tr>
+<tr> <td>ky      </td> <td>-	                          </td> <td>Ualmaz                        </td></tr>
+<tr> <td>cs      </td> <td>-	                          </td> <td>Adam Radimersky (Aidamos)     </td></tr>
+<tr> <td>el      </td> <td>-	                          </td> <td>Nikos Papadopoylos            </td></tr>
 </table>
 
 Manual / Tutorial Translations
@@ -198,7 +198,7 @@ In detail :
 1) install the tools
 You will need xmlto, po2xml, xml2po and the DocBook? XML DTD's. These are part of the following packages : xmlto poxml docbook-xml libxml2-utils. Instal via synaptic or command-line :
 
-$ sudo apt-get install xmlto poxml docbook-xml libxml2-utils
+`$ sudo apt-get install xmlto poxml docbook-xml libxml2-utils`
 
 2) get the latest git sources
 see the Gui section above (item 3)
@@ -207,11 +207,11 @@ see the Gui section above (item 3)
 3) translate the .po file
 First of all goto the doc directory and check if a .po file exists for your language :
 
-$ cd /home/myname/workdir/hydrogen/data/doc
-$ ls *.po
+    $ cd /home/myname/workdir/hydrogen/data/doc
+    $ ls *.po
 If you dont see a file called manual_XX.po (replace XX by your language code) you can create a .po-file for your language like this :
 
-$ cp manual.pot manual_XX.po 
+`$ cp manual.pot manual_XX.po `
 (replace XX by your language code)
 
 Now you can open your .po file in your favorite .po file editor (Kbabel, Gtranslator, PoEdit? to name just a few) and start translating
@@ -221,7 +221,7 @@ Now you can open your .po file in your favorite .po file editor (Kbabel, Gtransl
 4) execute "make" to transform the docbook xml files into html
 do this by executing this command :
 
- $ make manual_XX.html
+ `$ make manual_XX.html`
 this will generate a html so you can see the result of your work
 
 
