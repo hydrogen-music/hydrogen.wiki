@@ -1,21 +1,22 @@
 ***
 ### ! WARNING : the content of this page is being edited (it will be updated soon) !
 ***
+[gui](./Translator-instructions#Gui-translations)
 
-
-This page explains the translation process for hydrogen. If you want to translate the manual/tutorial, skip the Gui translations part and continue reading at the end of this page.
+This page explains the translation process for the Hydrogen GUI and the Hydrogen Manual.
+These are 2 quite different things that require different approaches so make sure you read the info on this page carefullyIf you want to translate the manual/tutorial, skip the Gui translations part and continue reading at the end of this page.
 (info about the language codes can be found here :  http://www.iana.org/assignments/language-subtag-registry)
 
 
-IMPORTANT TIPS :
-- Make sure you run a git pull before you begin to translate !
+**IMPORTANT TIPS :**
+- Make sure you run a **git pull** before you begin to translate !
 
-- If you are working with multiple translators on the same part (both working on the manual or gui) it is very important that you all agree on 'who does what'. eg translator A does chapter1 and B does chapter2
-That way SVN should have no problems merging the file coming from A and the file from B during the commit.
+- If you are working with **multiple translators** on the same part (both working on the manual or gui) it is very important that you all agree on 'who does what'. eg translator A does chapter1 and B does chapter2
+That way it will be easier to merge the file coming from A and the file from B during the commit.
 If only translator B has an git account he can help translator A to commit his changes.
 
 
-Gui translations
+### Gui translations
 
 The translations are made with a program called "linguist" which is part of QT development package (qt4-dev-tools on Ubuntu).
 
