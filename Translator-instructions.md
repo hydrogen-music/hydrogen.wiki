@@ -25,7 +25,7 @@ NOTE : to be able to see your translation of the GUI you must set your system 'l
 GNOME : System > Administration > Language Support
 KDE : System Settings > Regional & Accessibility > Country/Region? & Language
 
-
+#manual
 Steps needed to create a new translation (or update an old one..) :
 
 1) install linguist and git
