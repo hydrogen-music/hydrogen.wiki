@@ -3,7 +3,7 @@
 ***
 [gui](./Translator-instructions#Gui-translations)
 [manual](./Translator-instructions#Manual--Tutorial-Translations)
-
+[manual](#manual)
 This page explains the translation process for the Hydrogen GUI and the Hydrogen Manual.
 These are 2 quite different things that require different approaches so make sure you read the info on this page carefullyIf you want to translate the manual/tutorial, skip the Gui translations part and continue reading at the end of this page.
 (info about the language codes can be found here :  http://www.iana.org/assignments/language-subtag-registry)
