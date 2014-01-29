@@ -1,9 +1,7 @@
 ***
 ### ! WARNING : the content of this page is being edited (it will be updated soon) !
 ***
-[gui](./Translator-instructions#Gui-translations)
-[manual](#manual--tutorial-translations)
-[manual](#manual-tst)
+
 This page explains the translation process for the [Hydrogen GUI](#gui-translations) and the [Hydrogen Manual](#manual--tutorial-translations).
 These are 2 quite different things that require different approaches so make sure you read the info on this page carefullyIf you want to translate the manual/tutorial, skip the Gui translations part and continue reading at the end of this page.
 (info about the language codes can be found here :  http://www.iana.org/assignments/language-subtag-registry)
@@ -25,7 +23,6 @@ NOTE : to be able to see your translation of the GUI you must set your system 'l
 GNOME : System > Administration > Language Support
 KDE : System Settings > Regional & Accessibility > Country/Region? & Language
 
-# manual tst
 Steps needed to create a new translation (or update an old one..) :
 
 1) install linguist and git
