@@ -2,7 +2,7 @@
 ### ! WARNING : the content of this page is being edited (it will be updated soon) !
 ***
 [gui](./Translator-instructions#Gui-translations)
-[manual](#Manual--Tutorial-Translations)
+[manual](#manual--tutorial-translations)
 [manual](#manual-tst)
 This page explains the translation process for the Hydrogen GUI and the Hydrogen Manual.
 These are 2 quite different things that require different approaches so make sure you read the info on this page carefullyIf you want to translate the manual/tutorial, skip the Gui translations part and continue reading at the end of this page.
