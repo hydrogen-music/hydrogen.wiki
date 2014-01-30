@@ -2,18 +2,23 @@
 ### ! WARNING : the content of this page is being edited (it will be updated soon) !
 ***
 
-This page explains the translation process for the [Hydrogen GUI](#gui-translations) and the [Hydrogen Manual](#manual--tutorial-translations).
-These are 2 quite different things that require different approaches so make sure you read the info on this page carefullyIf you want to translate the manual/tutorial, skip the Gui translations part and continue reading at the end of this page.
-(info about the language codes can be found here :  http://www.iana.org/assignments/language-subtag-registry)
 
 
-**IMPORTANT TIPS :**
-- Make sure you run a **git pull** before you begin to translate !
 
-- If you are working with **multiple translators** on the same part (both working on the manual or gui) it is very important that you all agree on 'who does what'. eg translator A does chapter1 and B does chapter2
+**IMPORTANT TIPS before you start :**
+
+- This page explains the translation process for the [Hydrogen GUI](#gui-translations) and the [Hydrogen Manual](#manual--tutorial-translations).
+These are 2 quite different things that require a very different approach so make sure you read the info on this page carefully.
+
+- Subscribe to the dev mailing list and let us know you want to help out with the translation.  This is the only way for us to know that you are working on it and it allows for some coordination if multiple people are working on the same thing (eg translator A does chapter1 and B does chapter2)
+
+- once your work is done you need to commit it (=upload it to our server).  To be able to do this you need access to the GIT repository
 That way it will be easier to merge the file coming from A and the file from B during the commit.
 If only translator B has an git account he can help translator A to commit his changes.
 
+- Make sure you run a **git pull** before you begin to translate.  Anyone can 'pull' (-download from our server)
+
+- info about the language codes can be found here :  http://www.iana.org/assignments/language-subtag-registry
 
 ### Gui translations
 
