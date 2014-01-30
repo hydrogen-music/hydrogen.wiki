@@ -79,11 +79,13 @@ translator chapter :  http://doc.qt.nokia.com/latest/linguist-translators.html
 
 it's best to create a working directory somewhere (doesn't really matter where), open a terminal and cd into that directory example :
 
-$ mkdir /home/myname/workdir
-$ cd /home/myname/workdir
+    $ mkdir /home/myname/workdir
+    $ cd /home/myname/workdir
+
 now get the sourcecode :
 
-$ git clone git://github.com/hydrogen-music/hydrogen.git
+    $ git clone git://github.com/hydrogen-music/hydrogen.git
+
 This will create a directory called 'hydrogen' in the current dir and put all sourcecode in that directory (approx 13MB of files)
 
 
@@ -91,8 +93,8 @@ This will create a directory called 'hydrogen' in the current dir and put all so
 
 goto /home/myname/workdir/hydrogen/data/i18n, and run the updatescript :
 
-$ cd /home/myname/workdir/hydrogen/data/i18n
-$ ./updateTranslations.sh
+    $ cd /home/myname/workdir/hydrogen/data/i18n
+    $ ./updateTranslations.sh
 now open the .ts file in Linguist that you want to translate (hydrogen.it.ts for Italian, hydrogen.ru.ts for Russian ...) and start translating
 
 
