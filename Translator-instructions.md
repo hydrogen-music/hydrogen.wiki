@@ -121,29 +121,25 @@ If you are comfortable with git and github, create a git pull request.
 
 
 Gui Translations status for 0.9.5 (updated 2011/07/29)
+    ------------------|-----------|-----
+    hydrogen.cs.ts    | 515/719   | 100%
+    hydrogen.de.ts    | 502/719   |  69%
+    hydrogen.ca.ts    | 554/555   |  99%
+    hydrogen.fr.ts    | 682/719   |  94%
+    hydrogen.it.ts    | 481/719   |  66%
+    hydrogen.nl.ts    | 443/719   | 100%
+    hydrogen.pt_BR.ts | 1/719     |   0%
+    hydrogen.sv.ts    | 1/719     |   0%
+    hydrogen.es.ts    | 696/719   |  96%
+    hydrogen.hu_HU.ts | 1/719     |   0%
+    hydrogen.ja.ts    | 1/719     |   0%
+    hydrogen.pl.ts    | 363/719   |  50%
+    hydrogen.ru.ts    | 675/719   |  93%
+    hydrogen.hr.ts    | 513/719   |  71%
+    hydrogen.el.ts    | 306/311   |  42%
 
-<table>
-<tr>
-<td>hydrogen.cs.ts</td> <td>515/719</td> <td>100%</td>
-</tr>
-</table>
-hydrogen.de.ts	 502/719	 69%
-hydrogen.ca.ts	 554/555	 99%
-hydrogen.fr.ts	 682/719	 94%
-hydrogen.it.ts	 481/719	 66%
-hydrogen.nl.ts	 443/719	 100%
-hydrogen.pt_BR.ts	 1/719	 0%
-hydrogen.sv.ts	 1/719	 0%
-hydrogen.es.ts	 696/719	 96%
-hydrogen.hu_HU.ts	 1/719	 0%
-hydrogen.ja.ts	 1/719	 0%
-hydrogen.pl.ts	 363/719	 50%
-hydrogen.ru.ts	 675/719	 93%
-hydrogen.hr.ts	 513/719	 71%
-hydrogen.el.ts	 306/311	 42%
 
 Gui Translations status for 0.9.6 (updated 2011/09/12)
-
     ------------------|-----------|----
     hydrogen.cs.ts    | [515/719] | 71%
     hydrogen.de.ts    | [502/719] | 69%
