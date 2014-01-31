@@ -121,6 +121,7 @@ If you are comfortable with git and github, create a git pull request.
 
 
 Gui Translations status for 0.9.5 (updated 2011/07/29)
+
     ------------------|-----------|-----
     hydrogen.cs.ts    | 515/719   | 100%
     hydrogen.de.ts    | 502/719   |  69%
@@ -140,6 +141,7 @@ Gui Translations status for 0.9.5 (updated 2011/07/29)
 
 
 Gui Translations status for 0.9.6 (updated 2011/09/12)
+
     ------------------|-----------|----
     hydrogen.cs.ts    | [515/719] | 71%
     hydrogen.de.ts    | [502/719] | 69%
