@@ -182,10 +182,10 @@ Gui Translators (updated 2011/05/11)
 <tr> <td>el      </td> <td>-	                          </td> <td>Nikos Papadopoylos            </td></tr>
 </table>
 
-### Manual / Tutorial Translations
+## Manual / Tutorial Translations
 The manual (and tutorial) uses a new format since it was rewritten for the 0.9.4 release. We're now using a PO-based translation system which is based on the docbook xml files.
 
-##Steps needed: overview
+###Steps needed: overview
 
 **1)** install the tools
 
@@ -198,7 +198,7 @@ The manual (and tutorial) uses a new format since it was rewritten for the 0.9.4
 **5)** email the .po file to the hydrogen-devel mailing list.
 
 
-##In detail :
+###In detail :
 
 **1) install the tools**
 You will need xmlto, po2xml, xml2po and the DocBook? XML DTD's. These are part of the following packages : xmlto poxml docbook-xml libxml2-utils. Instal via synaptic or command-line :
