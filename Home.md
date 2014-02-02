@@ -18,4 +18,4 @@ Welcome to the hydrogen wiki!
 ### Building Hydrogen from Source
 * [Linux](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(LINUX))
 * [Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(MAC-OSX))
-### [translator instructions](https://github.com/hydrogen-music/hydrogen/wiki/Translator-instructions)
+### cvb[translator instructions](https://github.com/hydrogen-music/hydrogen/wiki/Translator-instructions)
