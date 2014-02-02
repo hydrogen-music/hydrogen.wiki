@@ -108,6 +108,8 @@ When you are done with your translation, or you want to see the intermediate res
 You can find more info about building here (linux) :  http://trac.assembla.com/hydrogen/wiki/development:qt4compile and for mac here :  http://trac.assembla.com/hydrogen/wiki/development:compileOSX
 Building Hydrogen from Source
 
+[here](home#building-hydrogen-from-source)
+
 **6) fix issues**
 
 There is a chance that your translated strings are shorter or longer than the original English string. In some cases this can mess up the gui. If that is the case you should take a screenshot of the issue and mail it (+ an explanation of the problem) to the devel mailing list. Then we can see what the options are (change the text or the gui, or ...)
