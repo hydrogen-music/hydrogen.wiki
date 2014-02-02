@@ -108,7 +108,7 @@ When you are done with your translation, or you want to see the intermediate res
 You can find more info about building here (linux) :  http://trac.assembla.com/hydrogen/wiki/development:qt4compile and for mac here :  http://trac.assembla.com/hydrogen/wiki/development:compileOSX
 Building Hydrogen from Source
 
-[here](home#building-hydrogen-from-source)
+[here](home#wiki-building-hydrogen-from-source)
 
 **6) fix issues**
 
