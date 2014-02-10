@@ -5,7 +5,7 @@ Welcome to the hydrogen wiki!
 *  [New features in Hydrogen 0.9.5](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-0.9.5)
 *  [New features in Hydrogen 0.9.4](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-0.9.4)
 
-## bla
+
 
 ##Development 
 ### Building Hydrogen from Source
