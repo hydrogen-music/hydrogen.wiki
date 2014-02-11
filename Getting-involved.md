@@ -25,7 +25,7 @@ Development and documentation information flows back and forth on the mailing li
 
 Yes Hydrogen has bugs, it's pretty solid but try some edge cases, things that other developers may not have tried, if it falls apart, doesn't give you an error message, or just gives you a wrong error message its a bug and somebody needs to fix it.
 
-TODO: fare riferimento al ticket system
+You can create a bug report on our [Github bugtracker](https://github.com/hydrogen-music/hydrogen/issues?state=open)
 
 ### 6 - Fix a bug
 
