@@ -208,7 +208,7 @@ You will need xmlto, po2xml, xml2po and the DocBook XML DTD's. These are part of
 
 **2) get the latest git sources**
 
-see the Gui section above (item 3)
+See the Gui section above (item 3)
 
 
 **3) translate the .po file**
@@ -228,11 +228,11 @@ Now you can open your .po file in your favorite .po file editor ([lokalize](http
 
 **4) execute "make" to transform the docbook xml files into html**
 
-do this by executing this command :
+Do this by executing this command :
 
  `$ make manual_XX.html`
 
-this will generate a html so you can see the result of your work
+This will generate a html so you can see the result of your work
 
 
 **5) send us your work**
