@@ -112,7 +112,7 @@ There is a chance that your translated strings are shorter or longer than the or
 
 **7) mail the .ts file**
 
-Once you are happy with the result of your work (all strings have been translated + the complete gui looks good) you can mail your .ts file to the devel list. The file will be checked in and your work will be added to the next build !
+Once you are happy with the result of your work (all strings have been translated + the complete gui looks good) you can mail your .ts file to the [devel mailing list](https://lists.sourceforge.net/lists/listinfo/hydrogen-devel). The file will be checked in and your work will be added to the next build !
 
 If you are comfortable with git and github, please create a git pull request.
 
@@ -137,7 +137,7 @@ If you are comfortable with git and github, please create a git pull request.
     hydrogen.el.ts    | 306/311   |  42%
 
 
-### Gui Translations status for 0.9.6 (updated feb 11 2013)
+### Gui Translations status for 0.9.6 (updated 2014/02/11)
 
     ------------------|----
     hydrogen.cs.ts    | 66%
@@ -198,7 +198,7 @@ The manual (and tutorial) uses a new format since it was rewritten for the 0.9.4
 ###In detail :
 
 **1) install the tools**
-You will need xmlto, po2xml, xml2po and the DocBook? XML DTD's. These are part of the following packages : xmlto poxml docbook-xml libxml2-utils. Instal via synaptic or command-line :
+You will need xmlto, po2xml, xml2po and the DocBook XML DTD's. These are part of the following packages : xmlto poxml docbook-xml libxml2-utils. Instal via synaptic or command-line :
 
 `$ sudo apt-get install xmlto poxml docbook-xml libxml2-utils`
 
@@ -216,7 +216,7 @@ If you dont see a file called manual_XX.po (replace XX by your language code) yo
 `$ cp manual.pot manual_XX.po `
 (replace XX by your language code)
 
-Now you can open your .po file in your favorite .po file editor (Kbabel, Gtranslator, PoEdit? to name just a few) and start translating
+Now you can open your .po file in your favorite .po file editor ([lokalize](http://userbase.kde.org/Lokalize) (previously 'kbabel', [Gtranslator](https://wiki.gnome.org/Apps/Gtranslator), [PoEdit](http://www.poedit.net/) to name just a few) and start translating
 (For the tutorial you need to work with the tutorial_XX.po files)
 
 
@@ -224,10 +224,14 @@ Now you can open your .po file in your favorite .po file editor (Kbabel, Gtransl
 do this by executing this command :
 
  `$ make manual_XX.html`
+
 this will generate a html so you can see the result of your work
 
 
-**5) email the *.po file to the hydrogen-devel mailing list.**
+**5) send us your work
+You can email the *.po file to the [devel mailing list](https://lists.sourceforge.net/lists/listinfo/hydrogen-devel).**
+If you are comfortable with git and github, please create a git pull request.
 
 
-See data/doc/README.DOCUMENTATION.txt for more info  http://svn.assembla.com/svn/hydrogen/trunk/data/doc/README.DOCUMENTATION.txt
+See data/doc/README.DOCUMENTATION.txt for more info 
+Or view it directly on github : https://github.com/hydrogen-music/hydrogen/blob/master/data/doc/README.DOCUMENTATION.txt
