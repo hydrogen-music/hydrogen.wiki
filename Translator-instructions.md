@@ -242,6 +242,4 @@ You can email the .po file to the [devel mailing list](https://lists.sourceforge
 If you are comfortable with git and github, please create a git pull request.
 
 
-See data/doc/README.DOCUMENTATION.txt for more info 
-
-Or view it directly on github : https://github.com/hydrogen-music/hydrogen/blob/master/data/doc/README.DOCUMENTATION.txt
+See data/doc/README.DOCUMENTATION.txt for more info (Or view it directly on github : https://github.com/hydrogen-music/hydrogen/blob/master/data/doc/README.DOCUMENTATION.txt)
