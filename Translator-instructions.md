@@ -1,4 +1,6 @@
 
+***
+
 ### IMPORTANT TIPS before you start (must read):
 
 - This page explains the translation process for the [Hydrogen GUI](#gui-translations) and the [Hydrogen Manual](#manual--tutorial-translations).
@@ -14,6 +16,10 @@ These are 2 quite different things that require a very different approach so mak
 - Make sure you run a **git pull** before you begin to translate.  You dont need write acces to 'pull' (download) from our [GIT repo](https://github.com/hydrogen-music/hydrogen).
 
 - Info about the language codes can be found here :  http://www.iana.org/assignments/language-subtag-registry
+
+***
+
+
 
 ## Gui translations
 
