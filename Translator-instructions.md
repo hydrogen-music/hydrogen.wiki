@@ -10,7 +10,7 @@ These are 2 quite different things that require a very different approach so mak
 - Once your work is done you need to upload it to our Git repo.  
  - You can do this by creating a **pull request** (=request to add your work to the [Hydrogen GIT repo](https://github.com/hydrogen-music/hydrogen)).  To be able to do this you need a Github account ([click here to create a new Github account](https://github.com/join)) 
  - If you are collaborating with multiple translators, but only 1 translator has a git account he/she can help the other translator by creating a pull request for his/her work.
- - If you dont care about all this GIT-repo-geek-stuff you can also just mail your work to us via the [dev mailing list](https://lists.sourceforge.net/lists/listinfo/hydrogen-devel).
+ - If you dont care about all this GIT-repo-geek-stuff you can also just mail your work to us via hydrogen-devel@lists.sourceforge.net.
 
 - Make sure you run a **git pull** before you begin to translate.  You dont need write acces to 'pull' (download) from our [GIT repo](https://github.com/hydrogen-music/hydrogen).
 
@@ -99,19 +99,19 @@ now open the .ts file in Linguist that you want to translate (hydrogen.it.ts for
 
 **5) build Hydrogen from source**
 
-When you are done with your translation, or you want to see the intermediate result of all your hard labour you will need to build Hydrogen from source. Dont worry ! It's not that difficult and remember that you can always ask questions on the [devel mailing list](https://lists.sourceforge.net/lists/listinfo/hydrogen-devel) (and you will get an answer quickly from the famous hyper-fast-responding-developers!)
+When you are done with your translation, or you want to see the intermediate result of all your hard labour you will need to build Hydrogen from source. Dont worry ! It's not that difficult and remember that you can always ask questions via hydrogen-devel@lists.sourceforge.net and you will get an answer quickly from the famous hyper-fast-responding-developers!
 
 You can find more info about building Hydrogen [here](home#wiki-building-hydrogen-from-source)
 
 
 **6) fix issues**
 
-There is a chance that your translated strings are shorter or longer than the original English string. In some cases this can mess up the gui. If that is the case you should take a screenshot of the issue and mail it (+ an explanation of the problem) to the devel mailing list. Then we can see what the options are (change the text or the gui, or ...)
+There is a chance that your translated strings are shorter or longer than the original English string. In some cases this can mess up the gui. If that is the case you should take a screenshot of the issue and mail it (+ an explanation of the problem) to the devel mailing list (hydrogen-devel@lists.sourceforge.net). Then we can see what the options are (change the text or the gui, or ...)
 
 
 **7) mail the .ts file**
 
-Once you are happy with the result of your work (all strings have been translated + the complete gui looks good) you can mail your .ts file to the [devel mailing list](https://lists.sourceforge.net/lists/listinfo/hydrogen-devel). The file will be checked in and your work will be added to the next build !
+Once you are happy with the result of your work (all strings have been translated + the complete gui looks good) you can mail your .ts file to hydrogen-devel@lists.sourceforge.net The file will be checked in and your work will be added to the next build !
 
 If you are comfortable with git and github, please create a git pull request.
 
@@ -235,7 +235,7 @@ This will generate a html so you can see the result of your work
 
 **5) send us your work**
 
-You can email the .po file to the [devel mailing list](https://lists.sourceforge.net/lists/listinfo/hydrogen-devel).
+You can email the .po file to hydrogen-devel@lists.sourceforge.net
 
 If you are comfortable with git and github, please create a git pull request.
 
