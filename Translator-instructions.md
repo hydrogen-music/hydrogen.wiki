@@ -114,10 +114,10 @@ There is a chance that your translated strings are shorter or longer than the or
 
 Once you are happy with the result of your work (all strings have been translated + the complete gui looks good) you can mail your .ts file to the devel list. The file will be checked in and your work will be added to the next build !
 
-If you are comfortable with git and github, create a git pull request.
+If you are comfortable with git and github, please create a git pull request.
 
 
-Gui Translations status for 0.9.5 (updated 2011/07/29)
+### Gui Translations status for 0.9.5 (updated 2011/07/29)
 
     ------------------|-----------|-----
     hydrogen.cs.ts    | 515/719   | 100%
@@ -137,7 +137,7 @@ Gui Translations status for 0.9.5 (updated 2011/07/29)
     hydrogen.el.ts    | 306/311   |  42%
 
 
-Gui Translations status for 0.9.6 (updated feb 11 2013)
+### Gui Translations status for 0.9.6 (updated feb 11 2013)
 
     ------------------|----
     hydrogen.cs.ts    | 66%
@@ -159,7 +159,7 @@ Gui Translations status for 0.9.6 (updated feb 11 2013)
     hydrogen.sr.ts    | 95%
     ------------------|----
 
-Gui Translators (updated 2011/05/11)
+### Gui Translators (updated 2011/05/11)
 <table>
 <tr> <td>language</td> <td>0.9.4 translators              </td> <td>0.9.5/6 translators           </td></tr>
 <tr> <td>it      </td> <td>Alessandro Cominu & Journeyman </td> <td>	                          </td></tr>
