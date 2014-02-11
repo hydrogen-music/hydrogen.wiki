@@ -1,4 +1,3 @@
-
 ***
 
 ### IMPORTANT TIPS before you start (must read):
@@ -23,7 +22,6 @@ These are 2 quite different things that require a very different approach so mak
 
 ## Gui translations
 
-The translations are made with a program called "linguist" which is part of QT development package (qt4-dev-tools on Ubuntu).
 
 **NOTE** : to be able to see your translation of the GUI you must set your system 'locale' to your language.
 * GNOME : System > Administration > Language Support
