@@ -105,6 +105,7 @@ When you are done with your translation, or you want to see the intermediate res
 
 You can find more info about building Hydrogen [here](home#wiki-building-hydrogen-from-source)
 
+
 **6) fix issues**
 
 There is a chance that your translated strings are shorter or longer than the original English string. In some cases this can mess up the gui. If that is the case you should take a screenshot of the issue and mail it (+ an explanation of the problem) to the devel mailing list. Then we can see what the options are (change the text or the gui, or ...)
@@ -197,16 +198,21 @@ The manual (and tutorial) uses a new format since it was rewritten for the 0.9.4
 
 ###In detail :
 
+
 **1) install the tools**
+
 You will need xmlto, po2xml, xml2po and the DocBook XML DTD's. These are part of the following packages : xmlto poxml docbook-xml libxml2-utils. Instal via synaptic or command-line :
 
 `$ sudo apt-get install xmlto poxml docbook-xml libxml2-utils`
 
+
 **2) get the latest git sources**
+
 see the Gui section above (item 3)
 
 
 **3) translate the .po file**
+
 First of all goto the doc directory and check if a .po file exists for your language :
 
     $ cd /home/myname/workdir/hydrogen/data/doc
@@ -221,6 +227,7 @@ Now you can open your .po file in your favorite .po file editor ([lokalize](http
 
 
 **4) execute "make" to transform the docbook xml files into html**
+
 do this by executing this command :
 
  `$ make manual_XX.html`
@@ -229,6 +236,7 @@ this will generate a html so you can see the result of your work
 
 
 **5) send us your work
+
 You can email the *.po file to the [devel mailing list](https://lists.sourceforge.net/lists/listinfo/hydrogen-devel).**
 If you are comfortable with git and github, please create a git pull request.
 
