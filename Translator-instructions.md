@@ -1,9 +1,3 @@
-***
-### ! WARNING : the content of this page is being edited (it will be updated soon) !
-***
-
-
-
 
 ### IMPORTANT TIPS before you start (must read):
 
