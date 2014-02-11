@@ -72,9 +72,7 @@ The translations are made with a program called "linguist" which is part of QT d
 
 **2) learn how to use Linguist**
 
-The Linguist manual can be found here : general info : http://qt-project.org/doc/qt-5/index.html
-
-translator chapter : http://qt-project.org/doc/qt-5/qtlinguist-index.html
+The Linguist translator manual can be found here : http://qt-project.org/doc/qt-5/linguist-translators.html
 
 
 **3) get the latest sourcecode**
@@ -88,7 +86,7 @@ now get the sourcecode :
 
     $ git clone git://github.com/hydrogen-music/hydrogen.git
 
-This will create a directory called 'hydrogen' in the current dir and put all sourcecode in that directory (approx 13MB of files)
+This will create a directory called 'hydrogen' in the current dir and put all sourcecode in that directory (approx 16MB of files)
 
 
 **4) translate your .ts file**
@@ -139,25 +137,27 @@ Gui Translations status for 0.9.5 (updated 2011/07/29)
     hydrogen.el.ts    | 306/311   |  42%
 
 
-Gui Translations status for 0.9.6 (updated 2011/09/12)
+Gui Translations status for 0.9.6 (updated feb 11 2013)
 
-    ------------------|-----------|----
-    hydrogen.cs.ts    | [515/719] | 71%
-    hydrogen.de.ts    | [502/719] | 69%
-    hydrogen.ca.ts    | [554/555] | 99%
-    hydrogen.fr.ts    | [682/719] | 94%
-    hydrogen.it.ts    | [481/719] | 66%
-    hydrogen.nl.ts    | [443/719] | 61%
-    hydrogen.pt_BR.ts |	[1/719]   | 0%
-    hydrogen.sv.ts    | [1/719]   | 0%
-    hydrogen.es.ts    | [696/719] | 96%
-    hydrogen.hu_HU.ts | [1/719]   | 0%
-    hydrogen.ja.ts    | [1/719]   | 0%
-    hydrogen.pl.ts    | [363/719] | 50%
-    hydrogen.ru.ts    | [675/719] | 93%
-    hydrogen.hr.ts    | [513/719] | 71%
-    hydrogen.el.ts    | [306/311] | 98%
-    ------------------|-----------|----
+    ------------------|----
+    hydrogen.cs.ts    | 66%
+    hydrogen.de.ts    | 81%
+    hydrogen.ca.ts    | 99%
+    hydrogen.fr.ts    | 91%
+    hydrogen.it.ts    | 97%
+    hydrogen.nl.ts    | 57%
+    hydrogen.pt_BR.ts | 0%
+    hydrogen.sv.ts    | 0%
+    hydrogen.es.ts    | 89%
+    hydrogen.hu_HU.ts | 0%
+    hydrogen.ja.ts    | 91%
+    hydrogen.pl.ts    | 47%
+    hydrogen.ru.ts    | 92%
+    hydrogen.hr.ts    | 66%
+    hydrogen.el.ts    | 40%
+    hydrogen.gl.ts    | 99%
+    hydrogen.sr.ts    | 95%
+    ------------------|----
 
 Gui Translators (updated 2011/05/11)
 <table>
