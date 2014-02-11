@@ -65,7 +65,7 @@ The translations are made with a program called "linguist" which is part of QT d
 
 - ubuntu : install via software center (search for 'git')
 
-- debian based distro's : install package git-core apt-get install git-core
+- debian based distro's : install via Synaptic (search for git-core) or in a terminal type `apt-get install git-core`
 
 - other distro's : search your package manager for git
 
