@@ -14,7 +14,7 @@ These are 2 quite different things that require a very different approach so mak
 
 - Once your work is done you need to upload it to our Git repo.  
  - You can do this by creating a **pull request** (=request to add your work to the [Hydrogen GIT repo](https://github.com/hydrogen-music/hydrogen)).  To be able to do this you need a Github account ([click here to create a new Github account](https://github.com/join)) 
- - If you are colaborating, but only 1 translator has a git account he/she can help the other translator by creating a pull request for his/her work.
+ - If you are collaborating with multiple translators, but only 1 translator has a git account he/she can help the other translator by creating a pull request for his/her work.
  - If you dont care about all this GIT-repo-geek-stuff you can also just mail your work to us via the [dev mailing list](https://lists.sourceforge.net/lists/listinfo/hydrogen-devel).
 
 - Make sure you run a **git pull** before you begin to translate.  You dont need write acces to 'pull' (download) from our [GIT repo](https://github.com/hydrogen-music/hydrogen).
@@ -27,7 +27,7 @@ The translations are made with a program called "linguist" which is part of QT d
 
 **NOTE** : to be able to see your translation of the GUI you must set your system 'locale' to your language.
 * GNOME : System > Administration > Language Support
-* KDE : System Settings > Regional & Accessibility > Country/Region? & Language
+* KDE : System Settings > Regional & Accessibility > Country/Region & Language
 
 
 ### Steps needed to create a new translation (or update an old one..) : overview
@@ -61,7 +61,7 @@ The translations are made with a program called "linguist" which is part of QT d
 
 - other distro's : search your package manager for QT4 Linguist
 
-**Git** is a sourcecode management system that allows you to get code from the Hydrogen development server (and put code on it)
+[**Git**](http://en.wikipedia.org/wiki/Git_(software)) is a sourcecode management system that allows you to get code from the Hydrogen development server (and put code on it)
 
 - ubuntu : install via software center (search for 'git')
 
@@ -72,14 +72,14 @@ The translations are made with a program called "linguist" which is part of QT d
 
 **2) learn how to use Linguist**
 
-The Linguist manual can be found here : general info : http://doc.qt.nokia.com/latest/linguist-manual.html
+The Linguist manual can be found here : general info : http://qt-project.org/doc/qt-5/index.html
 
-translator chapter :  http://doc.qt.nokia.com/latest/linguist-translators.html
+translator chapter : http://qt-project.org/doc/qt-5/qtlinguist-index.html
 
 
 **3) get the latest sourcecode**
 
-It's best to create a working directory somewhere (doesn't really matter where), open a terminal and cd into that directory example :
+It's best to create a working directory somewhere (doesn't really matter where), open a terminal and cd into that directory. For example :
 
     $ mkdir /home/myname/workdir
     $ cd /home/myname/workdir
