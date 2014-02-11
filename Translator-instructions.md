@@ -235,11 +235,12 @@ do this by executing this command :
 this will generate a html so you can see the result of your work
 
 
-**5) send us your work
+**5) send us your work**
 
 You can email the *.po file to the [devel mailing list](https://lists.sourceforge.net/lists/listinfo/hydrogen-devel).**
 If you are comfortable with git and github, please create a git pull request.
 
 
 See data/doc/README.DOCUMENTATION.txt for more info 
+
 Or view it directly on github : https://github.com/hydrogen-music/hydrogen/blob/master/data/doc/README.DOCUMENTATION.txt
