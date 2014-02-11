@@ -222,7 +222,7 @@ If you dont see a file called manual_XX.po (replace XX by your language code) yo
 `$ cp manual.pot manual_XX.po `
 (replace XX by your language code)
 
-Now you can open your .po file in your favorite .po file editor ([lokalize](http://userbase.kde.org/Lokalize) (previously 'kbabel', [Gtranslator](https://wiki.gnome.org/Apps/Gtranslator), [PoEdit](http://www.poedit.net/) to name just a few) and start translating
+Now you can open your .po file in your favorite .po file editor : [lokalize](http://userbase.kde.org/Lokalize) (previously 'kbabel'), [Gtranslator](https://wiki.gnome.org/Apps/Gtranslator), [PoEdit](http://www.poedit.net/) to name just a few, and start translating
 (For the tutorial you need to work with the tutorial_XX.po files)
 
 
