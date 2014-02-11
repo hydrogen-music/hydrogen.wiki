@@ -15,7 +15,8 @@ Open a terminal, create a new dir for the code, cd into that dir and get the cod
 
 ### 3 - Join the mailing list and forum
 
-Development and documentation information flows back and forth on the mailing list, so you'll want to be subscribed. Patches can also be submitted to the list. You can find information on joining the mailing list as well as a link to the archives  here.
+Development and documentation information flows back and forth on the mailing list, so you'll want to be subscribed. Patches can also be submitted to the list. 
+[Subscribe to the dev mailing list](https://lists.sourceforge.net/lists/listinfo/hydrogen-devel)
 
 ### 4 - Read the documentation
 
