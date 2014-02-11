@@ -237,7 +237,8 @@ this will generate a html so you can see the result of your work
 
 **5) send us your work**
 
-You can email the *.po file to the [devel mailing list](https://lists.sourceforge.net/lists/listinfo/hydrogen-devel).**
+You can email the .po file to the [devel mailing list](https://lists.sourceforge.net/lists/listinfo/hydrogen-devel).
+
 If you are comfortable with git and github, please create a git pull request.
 
 
