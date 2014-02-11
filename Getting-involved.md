@@ -9,7 +9,9 @@ This document describes how one can get involved with hydrogen as a developer. B
 
 ### 2 - Download the development sources
 
-git clone git://github.com/hydrogen-music/hydrogen.git
+Open a terminal, create a new dir for the code, cd into that dir and get the code :
+
+`git clone git://github.com/hydrogen-music/hydrogen.git`
 
 ### 3 - Join the mailing list and forum
 
