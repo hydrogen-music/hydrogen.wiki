@@ -18,8 +18,19 @@ Welcome to the hydrogen wiki!
 
 
 ##Development 
-### Building Hydrogen from Source
-* [Linux](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(LINUX))
-* [Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(MAC-OSX))
+### General
+*  [Getting involved](https://github.com/hydrogen-music/hydrogen/wiki/Getting-involved)
+*  [Hydrogen song format](https://github.com/hydrogen-music/hydrogen/wiki/Song-format)
+*  [Hydrogen drumkit format](https://github.com/hydrogen-music/hydrogen/wiki/Drumkit-format)
+*  [Soundlibrary download feature](https://github.com/hydrogen-music/hydrogen/wiki/Soundlibrary-download-feature)
+*  [Distribute your own Sondlibraries via HTTP](https://github.com/hydrogen-music/hydrogen/wiki/Distribute-your-own-Soundlibraries-via-HTTP)
 
-### [Translator instructions](https://github.com/hydrogen-music/hydrogen/wiki/Translator-instructions)
+### Coding
+* [Building Hydrogen from source : Linux](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(LINUX))
+* [Building Hydrogen from source : Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(MAC-OSX))
+
+*  [Packaging Hydrogen for Linux](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-LINUX)
+*  [Packaging Hydrogen for Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-MAC-OSX)
+*  [Packaging Hydrogen for Windows](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-Windows)
+
+*  [Translator instructions](https://github.com/hydrogen-music/hydrogen/wiki/Translator-instructions)
