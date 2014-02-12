@@ -26,8 +26,8 @@ Welcome to the hydrogen wiki!
 *  [Distribute your own Sondlibraries via HTTP](https://github.com/hydrogen-music/hydrogen/wiki/Distribute-your-own-Soundlibraries-via-HTTP)
 
 ### Coding
-* [Building Hydrogen from source : Linux](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(LINUX))
-* [Building Hydrogen from source : Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(MAC-OSX))
+*  [Building Hydrogen from source : Linux](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(LINUX))
+*  [Building Hydrogen from source : Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(MAC-OSX))
 
 *  [Packaging Hydrogen for Linux](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-LINUX)
 *  [Packaging Hydrogen for Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-MAC-OSX)
