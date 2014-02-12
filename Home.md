@@ -6,7 +6,7 @@ Welcome to the hydrogen wiki!
 *  [New features in Hydrogen 0.9.4](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-0.9.4)
 
 ## Documentation
-*  [screen recorders](https://github.com/hydrogen-music/hydrogen/wiki/Screen-recorders)
+*  [Screen recorders](https://github.com/hydrogen-music/hydrogen/wiki/Screen-recorders)
 *  [How to sync Hydrogen with other apps](https://github.com/hydrogen-music/hydrogen/wiki/Syncing-hydrogen-with-other-applications)
 *  [How to contrubute drumkits](https://github.com/hydrogen-music/hydrogen/wiki/Contributing-drumkits)
 
