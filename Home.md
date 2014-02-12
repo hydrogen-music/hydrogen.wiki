@@ -7,16 +7,14 @@ Welcome to the hydrogen wiki!
 
 ## Documentation
 *  [screen recorders](https://github.com/hydrogen-music/hydrogen/wiki/Screen-recorders)
-
 *  [How to sync Hydrogen with other apps](https://github.com/hydrogen-music/hydrogen/wiki/Syncing-hydrogen-with-other-applications)
-
 *  [How to contrubute drumkits](https://github.com/hydrogen-music/hydrogen/wiki/Contributing-drumkits)
 
 
 ## Press / Reviews
 
- Linux Journal: [An Introduction to Hydrogen](http://www.linuxjournal.com/article/7846)
- [5-star rating for Hydrogen on Softpedia](http://www.softpedia.com/reviews/linux/Hydrogen-Review-18300.shtml)
+* Linux Journal: [An Introduction to Hydrogen](http://www.linuxjournal.com/article/7846)
+* [5-star rating for Hydrogen on Softpedia](http://www.softpedia.com/reviews/linux/Hydrogen-Review-18300.shtml)
 
 
 ##Development 
