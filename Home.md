@@ -14,7 +14,7 @@ Welcome to the hydrogen wiki!
 ## Press / Reviews
 
 * Linux Journal: [An Introduction to Hydrogen](http://www.linuxjournal.com/article/7846)
-* [5-star rating for Hydrogen on Softpedia](http://www.softpedia.com/reviews/linux/Hydrogen-Review-18300.shtml)
+* Softpedia : [5-star rating for Hydrogen](http://www.softpedia.com/reviews/linux/Hydrogen-Review-18300.shtml)
 
 
 ##Development 
