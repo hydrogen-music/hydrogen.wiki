@@ -31,4 +31,6 @@ Welcome to the hydrogen wiki!
 *  [Packaging Hydrogen for Linux](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-LINUX)
 *  [Packaging Hydrogen for Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-MAC-OSX)
 *  [Packaging Hydrogen for Windows](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-Windows)
+
+### Hydrogen translation (GUI and Manual)
 *  [Translator instructions](https://github.com/hydrogen-music/hydrogen/wiki/Translator-instructions)
