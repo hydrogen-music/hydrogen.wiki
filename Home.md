@@ -28,9 +28,7 @@ Welcome to the hydrogen wiki!
 ### Coding
 *  [Building Hydrogen from source : Linux](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(LINUX))
 *  [Building Hydrogen from source : Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(MAC-OSX))
-
 *  [Packaging Hydrogen for Linux](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-LINUX)
 *  [Packaging Hydrogen for Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-MAC-OSX)
 *  [Packaging Hydrogen for Windows](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-Windows)
-
 *  [Translator instructions](https://github.com/hydrogen-music/hydrogen/wiki/Translator-instructions)
