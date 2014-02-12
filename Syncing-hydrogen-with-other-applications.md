@@ -1,5 +1,3 @@
-## Syncing Hydrogen with other applications
-
 by Alexandre Prokoudine, v0.2, 20th, March 2005
 
 While proprietary software for musicians tends to become all-in-one swiss army knife, open source software follows the so called UNIX way, when one application does one thing, but does it well, so that execution of a task requires just to line up several tools. Can it be still efficient for a musician with either Windows or Mac OS background? Is it worth trying to do drum section in a separate application like Hydrogen and all the rest tracks in a sequencer or a DAW? The answer is “yes”, if the musician knows how to use JACK transport -- the magic glue between JACK clients.
