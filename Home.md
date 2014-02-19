@@ -1,4 +1,8 @@
 Welcome to the hydrogen wiki!
+Here you will be able to find all info you need to contribute to the Hydrogen project.
+
+Please let us know if you have any remarks/ideas or if you found incorrect or outdated info.  The best way to do this is via the Hydrogen development mailing list.
+
 
 ## Changelog
 *  [New features in Hydrogen 0.9.6](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-0.9.6)
