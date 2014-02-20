@@ -16,9 +16,21 @@ You can browse the repo and download any file you like or you can clone the repo
 
 
 ### Exporting a pattern
-Make sure that all info about your pattern is accurate (also think about the licencing) 
-* 
 
+**Important notes :**
+You can edit pattern info by right clicking the pattern name (in the song editor) and cliking Properties
+Make sure that all info about your pattern is accurate !! 
+
+A good pattern file contains this info :
+* the drumkit used to created the pattern
+* the license type 
+* pattern genre : salsa, blues, hiphop, techno, jazz, punk and so on
+* optionally a sub-category like fills, breaks and so on
+* beat : 4/4, 3/4 ...
+* number of measures
+* ...
+
+**Export a pattern**
 
 * Open hydrogen
 * Select the pattern you want to export (click on it in the song editor so the pattern is shown in the pattern editor)
@@ -33,11 +45,3 @@ If you dont have write access on the git repo you can mail your pattern file(s) 
 Please don't upload every pattern you have ever created, but make a selection of your best work.
 It's more interesting for other users to get a complete collection with standard drum licks that are well organised and documented that 
 
-A good pattern file contains this info :
-* the drumkit used to created the pattern
-* the license type 
-* pattern genre : salsa, blues, hiphop, techno, jazz, punk and so on
-* optionally a sub-category like fills, breaks and so on
-* beat : 4/4, 3/4 ...
-* number of measures
-* ...
