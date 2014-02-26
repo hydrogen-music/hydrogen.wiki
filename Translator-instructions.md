@@ -162,7 +162,7 @@ If you are comfortable with git and github, please create a git pull request.
 <table>
 <tr> <td>language</td> <td>0.9.4 translators              </td> <td>0.9.5/6 translators           </td></tr>
 <tr> <td>it      </td> <td>Alessandro Cominu & Journeyman </td> <td>	                          </td></tr>
-<tr> <td>es      </td> <td>Daniel Tonda C & Daryl O'Hara  </td> <td>Chema Martin & Daryl O'Hara   </td></tr>
+<tr> <td>es      </td> <td>Daniel Tonda C & Daryl Hanlon  </td> <td>Chema Martin & Daryl Hanlon   </td></tr>
 <tr> <td>ru      </td> <td>Alexandre Prokoudine           </td> <td>Alexandre Prokoudine & Nitro  </td></tr>
 <tr> <td>fr      </td> <td>Yan Morin                      </td> <td>Olivier Humbert & DYP         </td></tr>
 <tr> <td>pt_BR   </td> <td>	-                         </td> <td>                              </td></tr>
