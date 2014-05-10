@@ -7,7 +7,11 @@ This document describes how one can get involved with hydrogen as a developer. B
     C/C++ coding experience
     QT (used only in the user interface) 
 
-### 2 - Download the development sources
+### 2a - get a Github account (optional)
+
+    Creating a Github account is free and it allows you 
+
+### 2b - Download the development sources
 
 Open a terminal, create a new dir for the code, cd into that dir and get the code :
 
@@ -37,7 +41,7 @@ Simple huh? Backup the source code then hack one copy around until you've fixed 
 
 ### 7 - Generate a patch
 
-Once you've got your fix working clean it up so theres no debugging code left in etc, then when its nice and clean run:
+Once you've got your fix working clean it up so there is no debugging code left in etc, then when its nice and clean run:
 
 `git diff > my_first_patch.diff` 
 
