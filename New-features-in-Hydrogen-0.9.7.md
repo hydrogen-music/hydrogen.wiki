@@ -6,4 +6,9 @@ Hydrogen is now able to support midi hihat pedals which are using cc midi comman
 #### Coloring of Song editor squares
 
 It is now possible to specify a custom coloring for the "squares" of the song editor. 
+
+
+#### Non session manager
+
+Hydrogen supports the basic functions of the non session manager.
  
