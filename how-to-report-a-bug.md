@@ -8,7 +8,8 @@ Before you start make sure you read the tips below.  This will ensure that your 
 
  
 
-_Step 1:_ please go trough the manual before you continue
+
+# Step 1: please go trough the manual before you continue
 
 Step 2: check out the FAQ 
 
