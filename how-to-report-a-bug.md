@@ -9,20 +9,19 @@ Before you start make sure you read the tips below.  This will ensure that your 
  
 
 
-#### Step 1: 
-Check out the FAQ.
+#### Step 1: FAQ
+Check out the FAQ, there is a big chance that your problem/remark (and the solution for it) is already described there
 
 
-#### Step 2:
+#### Step 2: Manual
 Please go trough the manual to make sure that the problem you found is indeed a bug, and not a configuration or usage problem
 
 
-#### Step 3:
-Check out our Github issue tracker to see if someone else has already reported the issue you encountered  If you do find a ticket that describes the problem that you found, feel free to add additional info to the ticket
+#### Step 3: Already reported ?
+Check out our Github issue tracker to see if someone else has already reported the issue you encountered.  If you do find a ticket that describes the problem that you found, please add additional info (or 'this affects me too') to the ticket
 
 
-#### Step 4:
-Report the problem
+#### Step 4: Report it
 
 If you create a report in the bugtracker this info _must_ be included :
 
