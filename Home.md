@@ -24,6 +24,7 @@ Please let us know if you have any remarks/ideas or if you found incorrect or ou
 
 ##Development 
 ### General
+*  [How to report a bug](https://github.com/hydrogen-music/hydrogen/wiki/how-to-report-a-bug)
 *  [Getting involved](https://github.com/hydrogen-music/hydrogen/wiki/Getting-involved)
 *  [Hydrogen song format](https://github.com/hydrogen-music/hydrogen/wiki/Song-format)
 *  [Hydrogen drumkit format](https://github.com/hydrogen-music/hydrogen/wiki/Drumkit-format)
