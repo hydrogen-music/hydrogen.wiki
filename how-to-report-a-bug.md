@@ -10,15 +10,18 @@ Before you start make sure you read the tips below.  This will ensure that your 
 
 
 #### Step 1: 
-Please go trough the manual before you continue
+Check out the FAQ.
+
 
 #### Step 2:
-Check out the FAQ 
+Please go trough the manual to make sure that the problem you found is indeed a bug, and not a configuration or usage problem
+
 
 #### Step 3:
-Check out our Github issue tracker to see if someone else has already reported the issue you encountered  If you do find a ticket that describes the problem that you foud, feel free to add additional info to the ticket
+Check out our Github issue tracker to see if someone else has already reported the issue you encountered  If you do find a ticket that describes the problem that you found, feel free to add additional info to the ticket
 
-#### Step 5:
+
+#### Step 4:
 Report the problem
 
 If you create a report in the bugtracker this info _must_ be included :
