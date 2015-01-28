@@ -20,7 +20,7 @@ These are the instructions for compiling the Hydrogen versions 0.9.6 (all based 
 
     apt-get install git-core libqt4-dev g++ libasound2-dev libjack-dev liblrdf0-dev libtar-dev libsndfile1-dev 
 **NOTE:** get QT version 4.7 or higher
-
+**NOTE:** depending on the jack server version you have installed you might have to install libjack-jackd2-dev iso libjack-dev
 **NOTE:** if you want JackSession support you will need a recent Jack version (1.9.7 or more)
 
 If you want to use lash, install additionally:
