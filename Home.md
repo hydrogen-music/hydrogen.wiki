@@ -32,7 +32,7 @@ Please let us know if you have any remarks/ideas or if you found incorrect or ou
 *  [Distribute your own Sondlibraries via HTTP](https://github.com/hydrogen-music/hydrogen/wiki/Distribute-your-own-Soundlibraries-via-HTTP)
 
 ### Coding
-*  [Checklist with manual tests] https://github.com/hydrogen-music/hydrogen/wiki/Test-checklist
+*  [Checklist with manual tests](https://github.com/hydrogen-music/hydrogen/wiki/Test-checklist)
 *  [Building Hydrogen from source : Linux](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(LINUX))
 *  [Building Hydrogen from source : Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(MAC-OSX))
 *  [Packaging Hydrogen for Linux](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-LINUX)
