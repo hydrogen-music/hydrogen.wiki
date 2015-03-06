@@ -6,7 +6,7 @@
 **Tools used:**
 
 * TortoiseSVN  http://tortoisesvn.net/downloads
-* QT4 / mingw bundle  http://www.qtsoftware.com/downloads/sdk-windows-cpp
+* QT4 / mingw bundle  http://download.qt.io/archive/qt/
 * NSIS  http://nsis.sourceforge.net
 * libarchive  http://gnuwin32.sourceforge.net/packages/libarchive.htm
 * libsndfile  http://www.mega-nerd.com/libsndfile/#Download
