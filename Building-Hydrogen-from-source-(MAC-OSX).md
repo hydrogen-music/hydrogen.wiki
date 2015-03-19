@@ -30,7 +30,7 @@ Building Hydrogen on osx is not difficult but involves some preparation. Three m
 ## Method 1. Building everything with MacPorts
 **Preparing your system**
 
-1) Install the MacOSX XCode Developer tools for your system (from install DVD or download from Apple at  http://developer.apple.com/technology/xcode.html - requires an account). Be sure to choose Unix tools as well when installing.
+1) Install the MacOSX XCode Developer tools for your system (https://developer.apple.com/xcode/downloads/). Be sure to choose Unix tools as well when installing.
 
 2) Download and install MacPorts from http://www.macports.org/install.php;
 
