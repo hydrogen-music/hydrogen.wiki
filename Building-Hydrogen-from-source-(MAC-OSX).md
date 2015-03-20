@@ -8,20 +8,20 @@ The following instructions are based on MacPorts.
 
 1) Install the MacOSX XCode Developer tools for your system (https://developer.apple.com/xcode/downloads/). Be sure to choose Unix tools as well when installing.
 
-2) Download and install MacPorts from http://www.macports.org/install.php;
+2) Download and install MacPorts from http://www.macports.org/install.php
 
 3) Open a terminal and install hydrogen with `sudo port install hydrogen` (sudo will ask for your administrative password). At [2015-03-21] the macports build of hydrogen is outdated, so compilated will fail. But now you got all necessary stuff...
 
 4) Download the Hydrogen sources from git:
 
-    `$ git clone https://github.com/hydrogen-music/hydrogen.git`
+    $ git clone https://github.com/hydrogen-music/hydrogen.git
 
 5) Make sure that cmake is installed:
 
-    `$ sudo port install cmake`
+    $ sudo port install cmake
 
 6) Go to the root folder of the git repository. Now start the build process:
-    `$ ./build.sh m`
+    $ ./build.sh m
 
 7) Start hydrogen with: 
      `$ ./build/src/gui/hydrogen.app/Contents/MacOS/hydrogen`
