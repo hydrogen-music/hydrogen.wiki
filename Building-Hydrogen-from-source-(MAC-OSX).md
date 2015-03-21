@@ -21,10 +21,12 @@ The following instructions are based on MacPorts.
     $ sudo port install cmake
 
 **6)** Go to the root folder of the git repository. Now start the build process:
+
     $ ./build.sh m
 
-**7)** Start hydrogen with: 
-     `$ ./build/src/gui/hydrogen.app/Contents/MacOS/hydrogen`
+**7)** After the build has finished, there should be now a hydrogen application bundle at the root level of your directory. You can start hydrogen by double-clicking the file. If you want to use the command line, you can start hydrogen with: 
+    
+    $ ./hydrogen.app/Contents/MacOS/hydrogen
 
 ***
 ### ! WARNING : the following content of this page is out of date. It is only here for archival..
