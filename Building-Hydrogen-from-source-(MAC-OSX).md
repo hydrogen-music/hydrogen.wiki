@@ -10,7 +10,7 @@ The following instructions are based on MacPorts.
 
 **2)** Download and install MacPorts from http://www.macports.org/install.php
 
-**3)** Open a terminal and install hydrogen with `sudo port install hydrogen` (sudo will ask for your administrative password). At [2015-03-21] the macports build of hydrogen is outdated, so compilated will fail. But now you got all necessary stuff...
+**3)** Open a terminal and install hydrogen with `sudo port install hydrogen` (sudo will ask for your administrative password). At the moment [2015-03-21] the macports build of hydrogen is outdated, so compilation will fail. But now you got all necessary stuff...
 
 **4)** Download the Hydrogen sources from git:
 
