@@ -4,7 +4,7 @@ Building Hydrogen on osx is not difficult, since all depended libraries can be c
 
 We recommend to build all dependencies via [MacPorts](http://www.macports.org/install.php) or [Fink](http://finkproject.org/), and build hydrogen afterwards on your own.
 
-The following instructions are based on MacPorts. 
+The following instructions are based on MacPorts and were tested with OS X Yosemite (10.10). 
 
 **1)** Install the MacOSX XCode Developer tools for your system (https://developer.apple.com/xcode/downloads/). Be sure to choose Unix tools as well when installing.
 
