@@ -16,4 +16,4 @@ Hydrogen supports the basic functions of the non session manager.
 #### Support for "components"
 
 Hydrogen now supports instruments which have multiple components. Components represent containers for layers and can be used to model several aspects of one instrument, for example different microphone positions of a drum. 
-Different components of an instrument can be mixed are playing simultaneously.
+Different components of an instrument can be mixed while playing simultaneously.
