@@ -78,5 +78,24 @@ This page describes how you can contribute code to the Hydrogen project using Gi
    #	modified:   src/gui/src/SongEditor/SongEditorPanelTagWidget_UI.ui
    #
 ```
+ as you can see the file has been added to the repo but this addition still needs to be committed : 
+
+```
+    me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git commit -m "set the tag column header to stretch over the whole window"
+    [master 625945a] set the tag column header to stretch over the whole window
+     Committer: tvanseve <tvanseve@tvanseve-ThinkPad-W530.(none)>
+    Your name and email address were configured automatically based
+    on your username and hostname. Please check that they are accurate.
+    You can suppress this message by setting them explicitly:
+
+        git config --global user.name "Your Name"
+        git config --global user.email you@example.com
+
+    After doing this, you may fix the identity used for this commit with:
+
+        git commit --amend --reset-author
+```
+
+
 
 
