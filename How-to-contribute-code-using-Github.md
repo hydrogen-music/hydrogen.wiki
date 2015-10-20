@@ -39,8 +39,11 @@ This page describes how you can contribute code to the Hydrogen project using Gi
 ```
 
 4) build hydrogen (see [this wiki page](https://github.com/hydrogen-music/hydrogen/wiki#coding))
+
 5) fix a bug or create your own new Hydrogen feature
+
 6) build hydrogen and test your new feature
+
 7) commit your changes
 * using the git status command you can see what files have been modified
 
