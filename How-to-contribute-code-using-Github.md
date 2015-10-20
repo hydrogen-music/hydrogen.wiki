@@ -109,3 +109,24 @@ This page describes how you can contribute code to the Hydrogen project using Gi
        71e9ed5..625945a  master -> master
 ```
 
+9) verify that your new commit is now available in your github repo:
+* goto your github account (https://github.com/yourname/hydrogen)
+* on the repositories tab click the Hydrogen repo
+* on the commits tab you should now see your commit :
+
+![check your commit](images/checkCommit.png)
+
+
+10) create a pull request
+Your code has now been uploaded to your Github repo, but it has not been merged into the main Hydrogen repo. To do this you need to make a 'pull request'.
+A pull request is basically asking the Hydrogen Github repo responsible to have a look at the code you created (or modified) and (if your work looks good) merge it into the Hydrogen repo.
+
+* go to your main github page (https://github.com/yourname/hydrogen)
+* click the 'Compare & review' button : ![compare and review](images/compareReview.png)
+* you are now presented with the folowing screen :
+
+![compare changes](images/compareChanges.png)
+
+
+
+
