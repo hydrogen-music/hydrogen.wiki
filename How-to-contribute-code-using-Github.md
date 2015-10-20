@@ -19,7 +19,7 @@ This page describes how you can contribute code to the Hydrogen project using Gi
 * open a terminal and cd to the directory you just created
 * now enter 'git clone git@github.com:thijz/hydrogen.git'
 
-      `$ **git clone git@github.com:thijz/hydrogen.git**`
+      **`$ git clone git@github.com:thijz/hydrogen.git`**
       `Cloning into 'hydrogen'...`
       `remote: Counting objects: 28218, done.`
       `remote: Compressing objects: 100% (16/16), done.`
