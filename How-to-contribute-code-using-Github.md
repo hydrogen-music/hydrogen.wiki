@@ -38,7 +38,10 @@ This page describes how you can contribute code to the Hydrogen project using Gi
     nothing to commit (working directory clean)
 ```
 
-
+* build hydrogen (see [this wiki page](https://github.com/hydrogen-music/hydrogen/wiki#coding))
+* fix a bug or create your own new Hydrogen feature
+* build hydrogen and test your new feature
+* commit your changes
 
 
 
