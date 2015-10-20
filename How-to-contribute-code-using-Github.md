@@ -47,12 +47,12 @@ This page describes how you can contribute code to the Hydrogen project using Gi
     Resolving deltas: 100% (19189/19189), done.
 ```
 
-$ git clone git@github.com:thijz/hydrogen.git
+```$ git clone git@github.com:thijz/hydrogen.git
 Cloning into 'hydrogen'...
 remote: Counting objects: 28218, done.
 remote: Compressing objects: 100% (16/16), done.
 remote: Total 28218 (delta 8), reused 0 (delta 0), pack-reused 28202
 Receiving objects: 100% (28218/28218), 15.39 MiB | 2.94 MiB/s, done.
-Resolving deltas: 100% (19189/19189), done.
+Resolving deltas: 100% (19189/19189), done.```
 
 
