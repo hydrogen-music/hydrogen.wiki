@@ -61,13 +61,13 @@ This page describes how you can contribute code to the Hydrogen project using Gi
     no changes added to commit (use "git add" and/or "git commit -a")
 ```
 
-* first you will have to add these files to your local repo :
+* first you will have to add these files to your local repo using '**git add**':
 
 ```bash
    me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git add src/gui/src/SongEditor/SongEditorPanelTagWidget_UI.ui
 ```   
 
-* now lets check the git status again :
+* now lets check the git status again using '**git status**' :
 
 ```bash
    me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git status
@@ -78,7 +78,7 @@ This page describes how you can contribute code to the Hydrogen project using Gi
    #	modified:   src/gui/src/SongEditor/SongEditorPanelTagWidget_UI.ui
    #
 ```
- as you can see the file has been added to the repo but this addition still needs to be committed : 
+ as you can see the file has been added to the repo but this addition still needs to be committed with the '**git commit -m "my comment"**' command : 
 
 ```
     me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git commit -m "set the tag column header to stretch over the whole window"
@@ -96,7 +96,7 @@ This page describes how you can contribute code to the Hydrogen project using Gi
         git commit --amend --reset-author
 ```
 
-8) push the changes from your local repo (on your PC) to your remote github repo (on the Github server)
+8) push the changes from your local repo (on your PC) to your remote github repo (on the Github server) using '**git push**' : 
 
 ```bash
     me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git push
