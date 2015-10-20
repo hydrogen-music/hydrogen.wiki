@@ -17,9 +17,7 @@ This page describes how you can contribute code to the Hydrogen project using Gi
 * copy the URL using the clipboard icon next to it
 * on your pc create a directory that will hold your local repo
 * open a terminal and cd to the directory you just created
-* now enter '**git clone git@github.com:thijz/hydrogen.git**'
-
-
+* now enter '**git clone git@github.com:thijz/hydrogen.git**' :
 
 ```bash
     $ git clone git@github.com:thijz/hydrogen.git
@@ -30,3 +28,19 @@ This page describes how you can contribute code to the Hydrogen project using Gi
     Receiving objects: 100% (28218/28218), 15.39 MiB | 2.94 MiB/s, done.
     Resolving deltas: 100% (19189/19189), done.
 ```
+
+* cd to the new Hydrogen subdir that was created and check the git status with '**git status**' :
+
+```bash
+    me@mypc:~/Git/Hydrogen/thijz$ cd hydrogen
+    me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git status
+    # On branch master
+    nothing to commit (working directory clean)
+```
+
+
+
+
+
+
+
