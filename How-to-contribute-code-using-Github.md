@@ -96,6 +96,16 @@ This page describes how you can contribute code to the Hydrogen project using Gi
         git commit --amend --reset-author
 ```
 
+8) push the changes from your local repo (on your PC) to your remote github repo (on the Github server)
 
-
+```bash
+    me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git push
+    Counting objects: 13, done.
+    Delta compression using up to 8 threads.
+    Compressing objects: 100% (7/7), done.
+    Writing objects: 100% (7/7), 713 bytes, done.
+    Total 7 (delta 5), reused 0 (delta 0)
+    To git@github.com:thijz/hydrogen.git
+       71e9ed5..625945a  master -> master
+```
 
