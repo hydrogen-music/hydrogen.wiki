@@ -15,10 +15,10 @@ This page describes how you can contribute code to the Hydrogen project using Gi
 ![clone URL](images/cloneUrl.png)
 
 * copy the URL using the clipboard icon next to it
-* on your pc create a directory that will hold your repo
+* on your pc create a directory that will hold your local repo
 * open a terminal and cd to the directory you just created
 * now enter 'git clone git@github.com:thijz/hydrogen.git'
-* now enter **'git clone git@github.com:thijz/hydrogen.git'**
+* now enter '**git clone git@github.com:thijz/hydrogen.git**'
 
 
 
