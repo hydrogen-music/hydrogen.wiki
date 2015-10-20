@@ -1,6 +1,8 @@
 This page describes how you can contribute code to the Hydrogen project using Github
 
-1) goto github.com and create a Gihub account
+1) goto github.com 
+* create a Gihub account
+* [upload your public key](https://help.github.com/enterprise/11.10.340/admin/articles/adding-an-ssh-key-for-shell-access/) (for SSH access)
 
 2) clone the hydrogen repo : 
 * goto https://github.com/hydrogen-music/hydrogen
