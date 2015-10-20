@@ -8,7 +8,7 @@ This page describes how you can contribute code to the Hydrogen project using Gi
 * goto https://github.com/hydrogen-music/hydrogen
 * click the 'fork' button (upper right) : ![fork repo](images/fork.png)
 * wait
-* now you have made a clone of the hydrogen repo that can be accessed via https://github.com/yourname/hydrogen
+* now you have created a clone of the hydrogen repo in your Github repo that can be accessed via https://github.com/yourname/hydrogen
 
 3) clone the code from your Github repo to your PC
 * on your github repo page you will see a 'SSH clone URL' box : 
