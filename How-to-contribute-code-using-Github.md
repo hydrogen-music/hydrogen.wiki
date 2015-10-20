@@ -118,6 +118,7 @@ This page describes how you can contribute code to the Hydrogen project using Gi
 
 
 10) create a pull request
+
 Your code has now been uploaded to your Github repo, but it has not been merged into the main Hydrogen repo. To do this you need to make a 'pull request'.
 A pull request is basically asking the Hydrogen Github repo responsible to have a look at the code you created (or modified) and (if your work looks good) merge it into the Hydrogen repo.
 
@@ -128,5 +129,15 @@ A pull request is basically asking the Hydrogen Github repo responsible to have 
 ![compare changes](images/compareChanges.png)
 
 
+* note that the 'base fork' (the original Hydrogen repo) and 'head fork' (your repo) are automatically filled in (but you can manually change this if needed)
+* also note that github has already checked if the 2 branches can be merged
+* now click the 'create pull request' button and enter some info about this pull request
+
+![open a pull request](images/pullRequest.png)
+
+
+Your pull request has now been submitted to the maintainers of the main hydrogen repo.
+
+Your pull request will now be listed on the [pull request pqge](https://github.com/hydrogen-music/hydrogen/pulls) of the Hydrogen repo
 
 
