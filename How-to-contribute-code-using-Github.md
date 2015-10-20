@@ -59,7 +59,7 @@ This page describes how you can contribute code to the Hydrogen project using Gi
     #	modified:   src/gui/src/SongEditor/SongEditorPanelTagWidget_UI.ui
     #
     no changes added to commit (use "git add" and/or "git commit -a")
-'''
+```
 
 * first you will have to add these files to your local repo :
 
