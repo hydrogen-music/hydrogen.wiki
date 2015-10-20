@@ -45,7 +45,7 @@ This page describes how you can contribute code to the Hydrogen project using Gi
 6) build hydrogen and test your new feature
 
 7) commit your changes
-* using the git status command you can see what files have been modified
+* using the '**git status**' command you can see what files have been modified : 
 
 ```bash
     me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git status
@@ -61,7 +61,7 @@ This page describes how you can contribute code to the Hydrogen project using Gi
     no changes added to commit (use "git add" and/or "git commit -a")
 ```
 
-* first you will have to add these files to your local repo using '**git add**':
+* first you will have to add these files to your local repo using '**git add**' :
 
 ```bash
    me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git add src/gui/src/SongEditor/SongEditorPanelTagWidget_UI.ui
