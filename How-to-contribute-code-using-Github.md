@@ -1,18 +1,16 @@
 This page describes how you can contribute code to the Hydrogen project using Github
 
-# 1) Goto github.com 
-## 1) Goto github.com 
 ### 1) Goto github.com 
 * [Create a Gihub account](http://github.com/join)
 * [Upload your public key](https://help.github.com/enterprise/11.10.340/admin/articles/adding-an-ssh-key-for-shell-access/) ``for SSH access
 
-2) Clone the hydrogen repo : 
+### 2) Clone the hydrogen repo : 
 * Goto https://github.com/hydrogen-music/hydrogen
 * Click the 'fork' button (upper right) : ![fork repo](images/fork.png)
 * Wait
 * Now you have created a clone of the hydrogen repo in your Github repo that can be accessed via https://github.com/yourname/hydrogen
 
-3) Clone the code from your Github repo to your PC
+### 3) Clone the code from your Github repo to your PC
 * On your github repo page you will see a 'SSH clone URL' box : 
 ![clone URL](images/cloneUrl.png)
 
@@ -40,13 +38,13 @@ This page describes how you can contribute code to the Hydrogen project using Gi
     nothing to commit (working directory clean)
 ```
 
-4) Build hydrogen (see [this wiki page](https://github.com/hydrogen-music/hydrogen/wiki#coding))
+### 4) Build hydrogen (see [this wiki page](https://github.com/hydrogen-music/hydrogen/wiki#coding))
 
-5) Fix a bug or create your own new Hydrogen feature
+### 5) Fix a bug or create your own new Hydrogen feature
 
-6) Build hydrogen and test your new feature
+### 6) Build hydrogen and test your new feature
 
-7) Commit your changes
+### 7) Commit your changes
 * Use the '**git status**' command to see what files have been modified : 
 
 ```bash
@@ -98,7 +96,7 @@ This page describes how you can contribute code to the Hydrogen project using Gi
         git commit --amend --reset-author
 ```
 
-8) Push the changes from your local repo (on your PC) to your remote github repo (on the Github server) using '**git push**' : 
+### 8) Push the changes from your local repo (on your PC) to your remote github repo (on the Github server) using '**git push**' : 
 
 ```bash
     me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git push
@@ -111,7 +109,7 @@ This page describes how you can contribute code to the Hydrogen project using Gi
        71e9ed5..625945a  master -> master
 ```
 
-9) Verify that your new commit is now available in your github repo:
+### 9) Verify that your new commit is now available in your github repo:
 * Goto your github account (https://github.com/yourname/hydrogen)
 * On the repositories tab click the Hydrogen repo
 * On the commits tab you should now see your commit :
@@ -119,7 +117,7 @@ This page describes how you can contribute code to the Hydrogen project using Gi
 ![check your commit](images/checkCommit.png)
 
 
-10) Create a pull request
+### 10) Create a pull request
 
 Your code has now been uploaded to your Github repo, but it has not been merged into the main Hydrogen repo yet. To do this you need to make a 'pull request'.
 A pull request is basically asking the Hydrogen Github repo responsible to have a look at the code you created (or modified) and (if your work looks good) merge it into the Hydrogen repo.
@@ -141,16 +139,16 @@ At this point it is very likely that you will be asked for some more info, or to
 
 * Click the 'Create pull request' button and your pull request will be submitted to the maintainers of the main hydrogen repo.
 
-11) Check your pull request && wait
+### 11) Check your pull request && wait
 
 Your pull request will now be listed on the [pull request pqge](https://github.com/hydrogen-music/hydrogen/pulls) of the Hydrogen repo
 
 ![pull request has been submitted](images/pullRequestSubmitted.png)
 
-12) Pull request is accepted
+### 12) Pull request is accepted
 
 Once your pull request is accepted your code will be merged in to the main Hydrogen repo and your pull request will be updated : 
 
 ![pull request merged](images/merged.png)
 
-13) Goto step 5 ;-)
+### 13) Goto step 5 ;-)
