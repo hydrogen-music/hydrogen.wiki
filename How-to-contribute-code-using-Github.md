@@ -5,11 +5,11 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 * [Create a Gihub account](http://github.com/join)
 * [Upload your public key](https://help.github.com/enterprise/11.10.340/admin/articles/adding-an-ssh-key-for-shell-access/) for SSH access
 
-### 2) Clone the hydrogen repo
+### 2) Clone the Hydrogen repo
 * Goto https://github.com/hydrogen-music/hydrogen
 * Click the 'fork' button (upper right) : ![fork repo](images/fork.png)
 * Wait
-* Now you have created a clone of the hydrogen repo in your Github repo that can be accessed via https://github.com/yourname/hydrogen
+* Now you have created a clone of the Hydrogen repo in your Github repo that can be accessed via https://github.com/yourname/hydrogen
 
 ### 3) Clone the code from your Github repo to your PC
 * On your github repo page you will see a 'SSH clone URL' box : 
@@ -39,11 +39,11 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
     nothing to commit (working directory clean)
 ```
 
-### 4) Build hydrogen (see [this wiki page](https://github.com/hydrogen-music/hydrogen/wiki#coding))
+### 4) Build Hydrogen (see [this wiki page](https://github.com/hydrogen-music/hydrogen/wiki#coding))
 
 ### 5) Fix a bug or create your own new Hydrogen feature
 
-### 6) Build hydrogen and test your new feature
+### 6) Build Hydrogen and test your new feature
 
 ### 7) Commit your changes
 * Use the '**git status**' command to see what files have been modified : 
@@ -138,7 +138,7 @@ At this point it is very likely that you will be asked for some more info, or to
 ![open a pull request](images/pullRequest.png)
 
 
-* Click the 'Create pull request' button and your pull request will be submitted to the maintainers of the main hydrogen repo.
+* Click the 'Create pull request' button and your pull request will be submitted to the maintainers of the main Hydrogen repo.
 
 ### 11) Check your pull request && wait
 
