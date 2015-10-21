@@ -5,7 +5,7 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 * [Create a Gihub account](http://github.com/join)
 * [Upload your public key](https://help.github.com/enterprise/11.10.340/admin/articles/adding-an-ssh-key-for-shell-access/) for SSH access
 
-### 2) Clone the hydrogen repo : 
+### 2) Clone the hydrogen repo
 * Goto https://github.com/hydrogen-music/hydrogen
 * Click the 'fork' button (upper right) : ![fork repo](images/fork.png)
 * Wait
@@ -97,7 +97,7 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
         git commit --amend --reset-author
 ```
 
-### 8) Push the changes from your local repo (on your PC) to your remote github repo (on the Github server) using '**git push**' : 
+### 8) Push the changes from your local repo (on your PC) to your remote github repo (on the Github server) using '**git push**'
 
 ```bash
     me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git push
@@ -110,7 +110,7 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
        71e9ed5..625945a  master -> master
 ```
 
-### 9) Verify that your new commit is now available in your github repo:
+### 9) Verify that your new commit is now available in your github repo
 * Goto your github account (https://github.com/yourname/hydrogen)
 * On the repositories tab click the Hydrogen repo
 * On the commits tab you should now see your commit :
