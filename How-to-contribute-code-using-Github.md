@@ -1,6 +1,8 @@
 This page describes how you can contribute code to the Hydrogen project using Github
 
-1) Goto github.com 
+# 1) Goto github.com 
+## 1) Goto github.com 
+### 1) Goto github.com 
 * [Create a Gihub account](http://github.com/join)
 * [Upload your public key](https://help.github.com/enterprise/11.10.340/admin/articles/adding-an-ssh-key-for-shell-access/) ``for SSH access
 
@@ -150,3 +152,5 @@ Your pull request will now be listed on the [pull request pqge](https://github.c
 Once your pull request is accepted your code will be merged in to the main Hydrogen repo and your pull request will be updated : 
 
 ![pull request merged](images/merged.png)
+
+13) Goto step 5 ;-)
