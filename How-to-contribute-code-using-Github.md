@@ -1,4 +1,5 @@
 This page describes how you can contribute code to the Hydrogen project using Github
+The page is mainly aimed at Linux users, but should contain enough info for Mac and Windows users
 
 ### 1) Goto github.com 
 * [Create a Gihub account](http://github.com/join)
