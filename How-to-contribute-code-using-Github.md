@@ -137,8 +137,16 @@ At this point it is very likely that you will be asked for some more info, or to
 ![open a pull request](images/pullRequest.png)
 
 
-Your pull request has now been submitted to the maintainers of the main hydrogen repo.
+* Click the 'Create pull request' button and your pull request will be submitted to the maintainers of the main hydrogen repo.
+
+11) Check your pull request && wait
 
 Your pull request will now be listed on the [pull request pqge](https://github.com/hydrogen-music/hydrogen/pulls) of the Hydrogen repo
 
+![pull request has been submitted](images/pullRequestSubmitted.png)
 
+12) Pull request is accepted
+
+Once your pull request is accepted your code will be merged in to the main Hydrogen repo and your pull request will be updated : 
+
+![pull request merged](images/merged.png)
