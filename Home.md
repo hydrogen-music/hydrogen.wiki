@@ -13,7 +13,7 @@ Please let us know if you have any remarks/ideas or if you found incorrect or ou
 ## Documentation
 *  [Screen recorders](https://github.com/hydrogen-music/hydrogen/wiki/Screen-recorders)
 *  [How to sync Hydrogen with other apps](https://github.com/hydrogen-music/hydrogen/wiki/Syncing-hydrogen-with-other-applications)
-*  [How to contrubute drumkits](https://github.com/hydrogen-music/hydrogen/wiki/Contributing-drumkits)
+*  [How to contribute drumkits](https://github.com/hydrogen-music/hydrogen/wiki/Contributing-drumkits)
 
 
 ## Press / Reviews
