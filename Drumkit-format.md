@@ -2,6 +2,17 @@
 ### ! WARNING : the content of this page may be out of date (it will be updated soon) !
 ***
 
+### Upgrade after 0.9.6-beta2
+
+Between 0.9.6-beta2 and 0.9.6-beta3, a significant change was made in the format of the drumkits.
+Warnings:
+- there is no upgrade path for the drumkits downloaded in the oldest version to the newest version.
+- in the newest version, the drumkits available for download from the official server, still correspond to the older format.
+See https://github.com/hydrogen-music/hydrogen/issues/348 and https://github.com/hydrogen-music/hydrogen/issues/349 for discussion and more details.
+
+The newest format can be found within the source code at data/xsd/drumkit.xsd.
+
+
 ### Drumkit File Format
 
 The .h2drumkit files are tarballs (gzip compressed tar files) with a directory structure like this:
