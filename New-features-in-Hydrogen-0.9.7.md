@@ -1,4 +1,6 @@
-### Midi hihat support & Cymbol choke
+# New features
+
+#### Midi hihat support & Cymbol choke
 
 Hydrogen is now able to support midi hihat pedals which are using cc midi commands to communicate velocity information. In addition, it interprets aftertouch messages to emulate the choking of cymbals.
 
@@ -19,7 +21,7 @@ Hydrogen now supports instruments which have multiple components. Components rep
 Different components of an instrument can be mixed while playing simultaneously.
 
 
-# FIXES
+# BUGFIXES
 **Show song name in window top bar**
 - https://github.com/hydrogen-music/hydrogen/pull/351
 - https://github.com/hydrogen-music/hydrogen/issues/314
