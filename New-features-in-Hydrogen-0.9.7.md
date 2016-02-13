@@ -22,7 +22,7 @@ Different components of an instrument can be mixed while playing simultaneously.
 
 #### Lilypond export
 
-Initial support for Lilypond export given there is no triplet and the song is made of GM Kit.
+Initial support for Lilypond export given there is no triplet and the song is made of GM Kit. Tempo change is not supported yet.
 See https://github.com/hydrogen-music/hydrogen/pull/343
 
 
