@@ -22,6 +22,3 @@ Different components of an instrument can be mixed while playing simultaneously.
 
 
 # BUGFIXES
-**Show song name in window top bar**
-- https://github.com/hydrogen-music/hydrogen/pull/351
-- https://github.com/hydrogen-music/hydrogen/issues/314
