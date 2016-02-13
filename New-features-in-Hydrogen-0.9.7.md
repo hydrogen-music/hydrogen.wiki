@@ -20,5 +20,10 @@ Hydrogen supports the basic functions of the non session manager.
 Hydrogen now supports instruments which have multiple components. Components represent containers for layers and can be used to model several aspects of one instrument, for example different microphone positions of a drum. 
 Different components of an instrument can be mixed while playing simultaneously.
 
+#### Lilypond export
+
+Initial support for Lilypond export given there is no triplet and the song is made of GM Kit.
+See https://github.com/hydrogen-music/hydrogen/pull/343
+
 
 # BUGFIXES
