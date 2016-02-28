@@ -23,4 +23,7 @@ A new MIDI action is now here: SELECT_PREV_PATTERN_RELATIVE
 #### Windows
 New windows cross compilation script
 
+#### Make the hihat instrument a group one
+See : https://github.com/hydrogen-music/hydrogen/pull/294 and https://github.com/hydrogen-music/hydrogen/issues/295
+
 # BUGFIXES
