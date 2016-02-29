@@ -19,3 +19,6 @@ If you leave the script unconfigured it will deliver all informations about song
 ### Using your server: 
 Start hydrogen and select "Instruments->Import Soundlibrary". Choose "Edit server list" and add your server. The entry has to start with " http://" !! 
 For example:  http://www.example.org/hydrogen.php
+
+### Third party servers:
+https://musical-artifacts.com/hydrogen_drumkits.xml (see http://hydrogen.popez.org/hcms/node/16662 )
