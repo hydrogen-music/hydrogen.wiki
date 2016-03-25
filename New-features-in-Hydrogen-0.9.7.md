@@ -27,3 +27,4 @@ New windows cross compilation script
 See : https://github.com/hydrogen-music/hydrogen/pull/294 and https://github.com/hydrogen-music/hydrogen/issues/295
 
 # BUGFIXES
+windows : https://github.com/hydrogen-music/hydrogen/issues/326
