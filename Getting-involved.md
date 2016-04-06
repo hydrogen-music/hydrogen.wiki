@@ -39,33 +39,21 @@ You can create a bug report on our [Github bugtracker](https://github.com/hydrog
 
 Simple huh? Backup the source code then hack one copy around until you've fixed the bug. If you make a complete hash of things restore from your backup and start again, we all do it.
 
-### 7 - Generate a patch
+### 7 - Send us a pull request
 
-Once you've got your fix working clean it up so there is no debugging code left in etc, then when its nice and clean run:
+Create a pull request for your changes as it described [here](https://github.com/hydrogen-music/hydrogen/wiki/How-to-contribute-code-using-Github).
 
-`git diff > my_first_patch.diff` 
-
-### 8 - Test your patch
-
-Get the latest version of the source, test it to make sure your bug is still there then apply the patch and test it again to make sure the patch works and fixes the bug properly. To apply the patch run:
-
-`patch -i my_first_patch.diff` 
-
-### 9 - Submit your patch
-
-Create a pull request, or email your patch to the list as an attachment with [PATCH] in the subject so we know what it is. Make sure you describe what the problem is and how you've fixed it, a few lines is generally enough.
-
-### 10 - Sit back and wait
+### 8 - Sit back and wait
 
 It may take a while for someone to try your patch out and commit it. We have lives and jobs too. We will get to it.
 
-### 11 - Don't take offence
+### 9 - Don't take offence
 
 Sometimes patches get rejected. Read why it was rejected, learn the lessons, try again. It took me three attempts to get my first patch accepted but it was a lot better by take 3 then it had been at the start.
 
 After you've had a few patches accepted you will be given commit access. There is no hard and fast rule on when this happens but keep submitting good quality patches and it will happen.
 
-### 12 - Getting Help
+### 10 - Getting Help
 
 Remember that mailing list you joined.... If you're stuck, or want to understand why things are done one way and not another, or if somebodies already working on something, or any other question, or you just want to tell us how much we rock, send us a mail via hydrogen-devel@lists.sourceforge.net.
 
