@@ -1,7 +1,7 @@
-# Compiling Hydrogen V0.9.6
+# Compiling Hydrogen V0.9.6 / V0.9.7
 ## Linux
 
-These are the instructions for compiling the Hydrogen versions 0.9.6 (all based on QT4) on a debian-based distribution. Hydrogen runs on all kinds of linux distribution, but then the package names and installation tools will differ.
+These are the instructions for compiling the Hydrogen versions 0.9.6 & 0.9.7 (all based on QT4) on a debian-based distribution. Hydrogen runs on all kinds of linux distribution, but then the package names and installation tools will differ.
 
 ### Required libraries
 
@@ -15,6 +15,8 @@ These are the instructions for compiling the Hydrogen versions 0.9.6 (all based 
     ZLIB	: zlib1g-dev
 
 ### Build steps
+
+**NOTE** : for 0.9.7 you need gcc version 4.7 or higher
 
 **1. Install the required libraries:**
 
