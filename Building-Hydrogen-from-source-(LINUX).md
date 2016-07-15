@@ -16,8 +16,6 @@ These are the instructions for compiling the Hydrogen versions 0.9.6 & 0.9.7 (al
 
 ### Build steps
 
-**NOTE** : for 0.9.7 you need gcc version 4.7 or higher
-
 **1. Install the required libraries:**
 
     apt-get install git-core libqt4-dev g++ libasound2-dev libjack-dev liblrdf0-dev libtar-dev libsndfile1-dev zlib1g-dev
@@ -63,6 +61,8 @@ Now install the build system "cmake".
 if the patches dir is empty this simply means that there are no patches to apply
 
 **4. Compile and install hydrogen:**
+
+**NOTE** : for 0.9.7 you need gcc version 4.7 or higher
 
     cd /usr/src/hydrogen
     ./build.sh m
