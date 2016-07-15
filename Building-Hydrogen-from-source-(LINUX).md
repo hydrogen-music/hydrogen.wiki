@@ -49,13 +49,13 @@ Now install the build system "cmake".
 
 
 **2. Get the sourcecode:**
-
-    cd /usr/src
+create a directory where you have rw rights and get the hydrogen sourcecode from git : 
+    cd <your directory>
     git clone git://github.com/hydrogen-music/hydrogen.git
 
 **3. Apply portaudio / portmidi patches** (only if you want to use portaudio / portmidi v19)
 
-    cd /usr/src/hydrogen
+    cd <your directory>/hydrogen
     patch -p0 < patches/portaudio.patch 
     patch -p0 < patches/portmidi.patch
 if the patches dir is empty this simply means that there are no patches to apply
@@ -64,13 +64,13 @@ if the patches dir is empty this simply means that there are no patches to apply
 
 **NOTE** : for 0.9.7 you need gcc version 4.7 or higher
 
-    cd /usr/src/hydrogen
+    cd <your directory>/hydrogen
     ./build.sh m
 **5. Build a debian package**
 
 As an alternative you can build a debian package. This makes it easier to remove hydrogen from your system.
 
     apt-get install fakeroot debhelper build-essential
-    cd /usr/src/hydrogen/linux
+    cd <your directory>/hydrogen/linux
     fakeroot dpkg-buildpackage
-The package appears in /usr/src/hydrogen and can be installed with dpkg (_dpkg -i package_name_)
+The package appears in <your directory>/hydrogen and can be installed with dpkg (_dpkg -i package_name_)
