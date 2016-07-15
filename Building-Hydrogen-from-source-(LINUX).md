@@ -49,7 +49,10 @@ Now install the build system "cmake".
 
 
 **2. Get the sourcecode:**
-create a directory where you have rw rights and get the hydrogen sourcecode from git : 
+
+Create a directory where you want to store the source code (make sure you have rw rights there) and get the hydrogen sourcecode from git : 
+
+    mkdir <your directory>
     cd <your directory>
     git clone git://github.com/hydrogen-music/hydrogen.git
 
