@@ -33,7 +33,7 @@ Users can now choose between different sample selection algorithms. The current 
 See : https://github.com/hydrogen-music/hydrogen/pull/294 and https://github.com/hydrogen-music/hydrogen/issues/295
 
 #### Apply Velocity
-Apply (or not) velocity to a sample : https://github.com/hydrogen-music/hydrogen/pull/359
+Apply (or not) velocity to a sample. See https://github.com/hydrogen-music/hydrogen/pull/359
 
 
 
