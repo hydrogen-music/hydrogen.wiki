@@ -1,5 +1,8 @@
 # NEW FEATURES
 
+#### Fixed midi mapping
+See https://github.com/hydrogen-music/hydrogen/pull/371 .
+
 #### Midi hihat support & Cymbol choke
 Hydrogen is now able to support midi hihat pedals which are using cc midi commands to communicate velocity information (pressure control). In addition, it interprets aftertouch messages to emulate the choking of cymbals.
 
