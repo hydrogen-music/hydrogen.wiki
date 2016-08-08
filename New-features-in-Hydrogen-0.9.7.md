@@ -1,7 +1,7 @@
 # NEW FEATURES
 
 #### Fixed midi mapping
-See https://github.com/hydrogen-music/hydrogen/pull/371 .
+See: https://github.com/hydrogen-music/hydrogen/pull/371 .
 
 #### Midi hihat support & Cymbol choke
 Hydrogen is now able to support midi hihat pedals which are using cc midi commands to communicate velocity information (pressure control). In addition, it interprets aftertouch messages to emulate the choking of cymbals.
@@ -18,7 +18,7 @@ Different components of an instrument can be mixed while playing simultaneously.
 
 #### Lilypond export
 Initial support for Lilypond export given there is no triplet and the song is made of GM Kit. Tempo change is not supported yet.
-See https://github.com/hydrogen-music/hydrogen/pull/343
+See: https://github.com/hydrogen-music/hydrogen/pull/343 .
 
 #### MIDI action
 A new MIDI action is now here: SELECT_PREV_PATTERN_RELATIVE
@@ -31,12 +31,14 @@ Hydrogen now supports the use of images in sound libraries.
 
 #### Choice of sample selection algorithms
 Users can now choose between different sample selection algorithms. The current algorithms describe how Hydrogen selects between samples that are defined for the same velocity.
+See: https://github.com/hydrogen-music/hydrogen/issues/247 .
 
 #### Make the hihat instrument a group one
-See : https://github.com/hydrogen-music/hydrogen/pull/294 and https://github.com/hydrogen-music/hydrogen/issues/295
+See: https://github.com/hydrogen-music/hydrogen/pull/294 and https://github.com/hydrogen-music/hydrogen/issues/295 .
 
 #### Apply Velocity
-Apply (or not) velocity to a sample. See https://github.com/hydrogen-music/hydrogen/pull/359
+Apply (or not) velocity to a sample.
+See: https://github.com/hydrogen-music/hydrogen/pull/359 .
 
 
 
