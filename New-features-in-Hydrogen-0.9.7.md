@@ -31,6 +31,7 @@ Hydrogen now supports the use of images in sound libraries.
 
 #### Choice of sample selection algorithms
 Users can now choose between different sample selection algorithms. The current algorithms describe how Hydrogen selects between samples that are defined for the same velocity.
+On an user perspective, this feature helps a huge lot in providing a more natural (read: human-made) sounds with a drumkit.
 See: https://github.com/hydrogen-music/hydrogen/issues/247 .
 
 #### Make the hihat instrument a group one
