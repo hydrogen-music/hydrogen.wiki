@@ -35,4 +35,7 @@ Users can now choose between different sample selection algorithms. The current 
 See : https://github.com/hydrogen-music/hydrogen/pull/294 and https://github.com/hydrogen-music/hydrogen/issues/295
 
 # BUGFIXES
-windows : https://github.com/hydrogen-music/hydrogen/issues/326
+
+**Windows :**
+* Path issues for drumkits on Windows - https://github.com/hydrogen-music/hydrogen/issues/326
+* FX not showing up in 0.9.7 - https://github.com/hydrogen-music/hydrogen/issues/341
