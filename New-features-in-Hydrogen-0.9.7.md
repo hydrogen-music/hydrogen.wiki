@@ -1,5 +1,8 @@
 # NEW FEATURES
 
+#### The drumkits can now have a describing image
+See: https://github.com/hydrogen-music/hydrogen/pull/339 .
+
 #### Fixed midi mapping
 See: https://github.com/hydrogen-music/hydrogen/pull/371 .
 
