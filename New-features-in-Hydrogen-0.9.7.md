@@ -4,7 +4,7 @@
 See: https://github.com/hydrogen-music/hydrogen/issues/362 .
 
 #### The drumkits can now have a describing image
-See: https://github.com/hydrogen-music/hydrogen/pull/339 .
+See: https://github.com/hydrogen-music/hydrogen/pull/339 and https://github.com/hydrogen-music/hydrogen/issues/212 .
 
 #### Fixed midi mapping
 See: https://github.com/hydrogen-music/hydrogen/pull/371 .
