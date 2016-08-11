@@ -52,6 +52,7 @@ See: https://github.com/hydrogen-music/hydrogen/pull/359 .
 # BUGFIXES
 
 **All platforms**
+
 Alt + P / Alt + J to open a project / show the preferences dialog.
 See: https://github.com/hydrogen-music/hydrogen/issues/393 .
 
