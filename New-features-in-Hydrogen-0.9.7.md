@@ -51,6 +51,10 @@ See: https://github.com/hydrogen-music/hydrogen/pull/359 .
 
 # BUGFIXES
 
+**All platforms**
+Alt + P / Alt + J to open a project / show the preferences dialog.
+See: https://github.com/hydrogen-music/hydrogen/issues/393 .
+
 **Windows :**
 * Path issues for drumkits on Windows - https://github.com/hydrogen-music/hydrogen/issues/326
 * FX not showing up in 0.9.7 - https://github.com/hydrogen-music/hydrogen/issues/341
