@@ -18,7 +18,7 @@ These are the instructions for compiling the Hydrogen versions 0.9.6 & 0.9.7 (al
 
 **1. Install the required libraries:**
 
-    apt-get install git-core libqt4-dev g++ libasound2-dev libjack-dev liblrdf0-dev libtar-dev libsndfile1-dev zlib1g-dev
+    apt-get install cmake git-core libqt4-dev g++ libasound2-dev libjack-dev liblrdf0-dev libtar-dev libsndfile1-dev zlib1g-dev
 **NOTE:** get QT version 4.7 or higher
 
 **NOTE:** depending on the jack server version you have installed you might have to install libjack-jackd2-dev iso libjack-dev
@@ -42,11 +42,6 @@ For portaudio / portmidi:
 If you're using portaudio / portmidi v19, make sure you apply the portaudio/portmidi patches (see below).
 
 This is just an example for debian based systems. The package names may vary for other distributions.
-
-Now install the build system "cmake".
-
-    apt-get install cmake  
-
 
 **2. Get the sourcecode:**
 
