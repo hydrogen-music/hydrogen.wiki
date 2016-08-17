@@ -53,6 +53,7 @@ See: https://github.com/hydrogen-music/hydrogen/pull/359 .
 
 **All platforms**
 * Alt + P / Alt + J to open a project / show the preferences dialog - https://github.com/hydrogen-music/hydrogen/issues/393 .
+* Jack Transport buttons are now shown when "auto" engine is used (and when it selects JACK) - https://github.com/hydrogen-music/hydrogen/issues/392
 
 **Windows :**
 * Path issues for drumkits on Windows - https://github.com/hydrogen-music/hydrogen/issues/326
