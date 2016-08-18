@@ -58,4 +58,4 @@ See: https://github.com/hydrogen-music/hydrogen/pull/359 .
 ## Windows
 * Path issues for drumkits on Windows - https://github.com/hydrogen-music/hydrogen/issues/326
 * FX not showing up in 0.9.7 - https://github.com/hydrogen-music/hydrogen/issues/341
-* Was opening an unnecessary CMD window - https://github.com/hydrogen-music/hydrogen/issues/372
+* Was possibly opening an unnecessary CMD window - https://github.com/hydrogen-music/hydrogen/issues/372
