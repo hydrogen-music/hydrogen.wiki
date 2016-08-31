@@ -52,6 +52,7 @@ See: https://github.com/hydrogen-music/hydrogen/pull/359 .
 # BUGFIXES
 
 ## All platforms
+* on 0.9.5, it was possible to send CC messages to Hydrogen without play the notes. Since then, this option has somehow disappears. It's back on 0.9.7 - https://github.com/hydrogen-music/hydrogen/issues/195
 * Alt + P / Alt + J to open a project / show the preferences dialog - https://github.com/hydrogen-music/hydrogen/issues/393 .
 * Jack Transport buttons are now shown when "auto" engine is used (and when it selects JACK) - https://github.com/hydrogen-music/hydrogen/issues/392
 * The general mixer's MUTE button wasn't indicating if it's muted or not (while it was or not) - https://github.com/hydrogen-music/hydrogen/issues/233
