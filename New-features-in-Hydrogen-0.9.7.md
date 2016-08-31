@@ -41,7 +41,7 @@ On an user perspective, this feature helps a huge lot in providing a more natura
 See: https://github.com/hydrogen-music/hydrogen/issues/247 .
 
 #### Make the hihat instrument a group one
-See: https://github.com/hydrogen-music/hydrogen/pull/294 and https://github.com/hydrogen-music/hydrogen/issues/295 .
+See: https://github.com/hydrogen-music/hydrogen/pull/294 , https://github.com/hydrogen-music/hydrogen/issues/295 and https://github.com/hydrogen-music/hydrogen/issues/246.
 
 #### Apply Velocity
 Apply velocity check-box which can disable the relationship between the velocity of a note and the volume of the corresponding sample. 
