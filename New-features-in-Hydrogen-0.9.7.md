@@ -44,7 +44,7 @@ See: https://github.com/hydrogen-music/hydrogen/issues/247 .
 See: https://github.com/hydrogen-music/hydrogen/pull/294 and https://github.com/hydrogen-music/hydrogen/issues/295 .
 
 #### Apply Velocity
-Apply (or not) velocity to a sample.
+Apply velocity check-box which can disable the relationship between the velocity of a note and the volume of the corresponding sample. 
 See: https://github.com/hydrogen-music/hydrogen/pull/359 .
 
 
