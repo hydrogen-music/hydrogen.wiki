@@ -59,6 +59,7 @@ See: https://github.com/hydrogen-music/hydrogen/pull/359 .
 * Fixes Raptor2 compile issue - https://github.com/hydrogen-music/hydrogen/pull/395 & https://github.com/hydrogen-music/hydrogen/issues/342
 * The translation were including the full license which was an overkill stuff since no translator translated these. This license part has been removed from the translation *.tr files - https://github.com/hydrogen-music/hydrogen/issues/149
 * Loading drumkit does not clean up previous drumkit - https://github.com/hydrogen-music/hydrogen/pull/338 and https://github.com/hydrogen-music/hydrogen/issues/332
+* "About" ML links update - https://github.com/hydrogen-music/hydrogen/pull/405
 
 ## Windows
 * Path issues for drumkits on Windows - https://github.com/hydrogen-music/hydrogen/issues/326
