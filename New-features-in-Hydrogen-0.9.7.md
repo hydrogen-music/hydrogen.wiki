@@ -12,7 +12,7 @@ See: https://github.com/hydrogen-music/hydrogen/pull/371 .
 #### Midi hihat support & Cymbol choke
 Hydrogen is now able to support midi hihat pedals which are using cc midi commands to communicate velocity information (pressure control). In addition, it interprets aftertouch messages to emulate the choking of cymbals.
 
-#### Coloring of Song editor squares
+#### Coloring of Song pattern squares
 It is now possible to specify a custom coloring for the "squares" of the song editor. You can choose between different coloring methods in the Preferences dialog ("Coloring method for Song editor elements" on the last tab). 
 
 #### Non session manager
