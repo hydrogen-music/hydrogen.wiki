@@ -5,6 +5,7 @@ Please let us know if you have any remarks/ideas or if you found incorrect or ou
 
 
 ## Changelog
+*  [New features in Hydrogen 1.0](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-1.0)
 *  [New features in Hydrogen 0.9.7](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-0.9.7)
 *  [New features in Hydrogen 0.9.6](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-0.9.6)
 *  [New features in Hydrogen 0.9.5](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-0.9.5)
