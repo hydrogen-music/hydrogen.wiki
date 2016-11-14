@@ -14,6 +14,6 @@ See: https://github.com/hydrogen-music/hydrogen/pull/358
 
 #### Menu redesign
 
-A new menu organisation.
+Improvements to the menu organisation.
 
 See: https://github.com/hydrogen-music/hydrogen/pull/330
