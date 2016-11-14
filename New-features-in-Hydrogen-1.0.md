@@ -11,3 +11,9 @@ See: https://github.com/hydrogen-music/hydrogen/pull/409
 Each note has now a probability property (in addition to velocity, lead/lag etc.) which can be manipulated via the note properties editor. The property offers way to define that a note is not played always, but with a certain probability.  
 
 See: https://github.com/hydrogen-music/hydrogen/pull/358
+
+#### Menu redesign
+
+A new menu organisation.
+
+See: https://github.com/hydrogen-music/hydrogen/pull/330
