@@ -21,3 +21,7 @@ See: https://github.com/hydrogen-music/hydrogen/pull/330
 #### Full screen mode
 
 You can now view Hydrogen in Full screen mode (via the View menu).
+
+#### SVG Icon
+
+Hydrogen installs now an SVG icon (on non-windows, non-mac systems) to /usr/share/pixmaps.
