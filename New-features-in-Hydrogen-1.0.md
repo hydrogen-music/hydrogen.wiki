@@ -17,3 +17,7 @@ See: https://github.com/hydrogen-music/hydrogen/pull/358
 Improvements to the menu organisation.
 
 See: https://github.com/hydrogen-music/hydrogen/pull/330
+
+#### Full screen mode
+
+You can now view Hydrogen in Full screen mode (via the View menu).
