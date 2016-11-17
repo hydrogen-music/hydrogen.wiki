@@ -29,4 +29,7 @@ Hydrogen installs now an SVG icon (on non-windows, non-mac systems) to /usr/shar
 
 # Updates/fixes
 
-#### Updates French translation
+#### Update for the French translation
+
+The French translation of the GUI has been updated.
+
