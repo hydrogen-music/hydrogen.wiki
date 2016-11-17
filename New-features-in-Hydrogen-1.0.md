@@ -1,3 +1,5 @@
+The development of Hydrogen 1.0 has started the 6th of November 2016.
+
 # NEW FEATURES
 
 #### Support for QT5
@@ -36,4 +38,6 @@ See: https://github.com/hydrogen-music/hydrogen/commit/b5b9cb902e84917753899eb3d
 #### Update for the French translation
 
 The French translation of the GUI has been updated.
+
+See: https://github.com/hydrogen-music/hydrogen/commit/067803394bf8dcc1e400de4c76e54622b8bb07e4
 
