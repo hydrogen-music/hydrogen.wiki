@@ -6,7 +6,7 @@ The development of Hydrogen 1.0 has started the 6th of November 2016.
 
 Hydrogen uses now QT5 by default.
 
-See: https://github.com/hydrogen-music/hydrogen/pull/409 
+See: https://github.com/hydrogen-music/hydrogen/pull/409 and https://github.com/hydrogen-music/hydrogen/pull/430
 
 #### Probability note property
 
