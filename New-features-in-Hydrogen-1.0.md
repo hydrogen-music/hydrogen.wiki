@@ -41,3 +41,6 @@ The French translation of the GUI has been updated.
 
 See: https://github.com/hydrogen-music/hydrogen/commit/067803394bf8dcc1e400de4c76e54622b8bb07e4
 
+#### Allow more space for translated strings ####
+
+See: https://github.com/hydrogen-music/hydrogen/pull/431
