@@ -35,12 +35,16 @@ See: https://github.com/hydrogen-music/hydrogen/commit/b5b9cb902e84917753899eb3d
 
 # Updates/fixes
 
-#### Update for the French translation
-
-The French translation of the GUI has been updated.
-
-See: https://github.com/hydrogen-music/hydrogen/commit/067803394bf8dcc1e400de4c76e54622b8bb07e4
-
 #### Allow more space for translated strings ####
 
 See: https://github.com/hydrogen-music/hydrogen/pull/431
+
+#### Fix for the triplet position
+
+See: https://github.com/hydrogen-music/hydrogen/pull/403 , https://github.com/hydrogen-music/hydrogen/pull/434 and https://github.com/hydrogen-music/hydrogen/issues/366
+
+# Translations
+
+#### French translation updated
+
+GUI: https://github.com/hydrogen-music/hydrogen/commit/067803394bf8dcc1e400de4c76e54622b8bb07e4
