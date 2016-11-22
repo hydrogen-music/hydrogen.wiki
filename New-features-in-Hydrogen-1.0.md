@@ -32,6 +32,10 @@ Hydrogen installs now an SVG icon (on non-windows, non-mac systems) to /usr/shar
 
 See: https://github.com/hydrogen-music/hydrogen/commit/b5b9cb902e84917753899eb3d10d70b6df82dc24
 
+#### Added Rename function to instrument context menu
+
+See: https://github.com/hydrogen-music/hydrogen/pull/438
+
 
 # Updates/fixes
 
@@ -47,4 +51,6 @@ See: https://github.com/hydrogen-music/hydrogen/pull/403 , https://github.com/hy
 
 #### French translation updated
 
-GUI: https://github.com/hydrogen-music/hydrogen/commit/067803394bf8dcc1e400de4c76e54622b8bb07e4
+GUI:
+* https://github.com/hydrogen-music/hydrogen/commit/067803394bf8dcc1e400de4c76e54622b8bb07e4
+* https://github.com/hydrogen-music/hydrogen/pull/437
