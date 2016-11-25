@@ -17,6 +17,7 @@ It is now possible to specify a custom coloring for the "squares" of the song ed
 
 #### Non session manager
 Hydrogen supports the basic functions of the non session manager.
+See: https://github.com/hydrogen-music/hydrogen/issues/32
 
 #### Support for instrument "components"
 Hydrogen now supports instruments which have multiple components. Components represent containers for layers and can be used to model several aspects of one instrument, for example different microphone positions of a drum. 
