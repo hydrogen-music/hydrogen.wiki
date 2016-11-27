@@ -47,7 +47,7 @@ See: https://github.com/hydrogen-music/hydrogen/pull/431
 
 See: https://github.com/hydrogen-music/hydrogen/pull/403 , https://github.com/hydrogen-music/hydrogen/pull/434 and https://github.com/hydrogen-music/hydrogen/issues/366
 
-### Fix for the MIDI note number
+#### Fix for the MIDI note number
 
 See: https://github.com/hydrogen-music/hydrogen/issues/307
 
