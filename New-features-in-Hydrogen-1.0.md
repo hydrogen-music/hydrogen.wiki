@@ -51,6 +51,10 @@ See: https://github.com/hydrogen-music/hydrogen/pull/403 , https://github.com/hy
 
 See: https://github.com/hydrogen-music/hydrogen/issues/307
 
+#### NSM fix for session with no-ASCII characters
+
+See: https://github.com/hydrogen-music/hydrogen/issues/420
+
 # Translations
 
 #### French translation updated
