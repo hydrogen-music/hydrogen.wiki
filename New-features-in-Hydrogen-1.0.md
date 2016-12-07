@@ -58,6 +58,10 @@ See: https://github.com/hydrogen-music/hydrogen/issues/307
 
 See: https://github.com/hydrogen-music/hydrogen/issues/420
 
+#### NetBSD fix
+
+See: https://github.com/hydrogen-music/hydrogen/pull/444
+
 # Translations
 
 #### French translation updated
