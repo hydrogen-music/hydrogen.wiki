@@ -41,7 +41,10 @@ See: https://github.com/hydrogen-music/hydrogen/pull/438
 
 #### Allow more space for translated strings ####
 
-See: https://github.com/hydrogen-music/hydrogen/pull/431
+See:
+* https://github.com/hydrogen-music/hydrogen/pull/431
+* https://github.com/hydrogen-music/hydrogen/pull/446
+* https://github.com/hydrogen-music/hydrogen/issues/397
 
 #### Fix for the triplet position
 
