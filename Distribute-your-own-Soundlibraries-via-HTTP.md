@@ -22,3 +22,4 @@ For example:  http://www.example.org/hydrogen.php
 
 ### Example of third party servers (add yours):
 * https://musical-artifacts.com/hydrogen_drumkits.xml (see http://hydrogen.popez.org/hcms/node/16662 )
+* http://www.belofilms.com/H2drumkits/Feeds/BELO-list.xml (see http://www.belofilms.com/?p=319 )
