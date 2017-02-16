@@ -129,7 +129,7 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 
 ### 10) Create a pull request
 
-Your code has now been uploaded to your Github repo, but it has not been merged into the main Hydrogen repo yet. To do this you need to make a 'pull request'.
+Your code has now been uploaded to your personal Github repo, but it has not been merged into the main Hydrogen repo yet. To do this you need to make a 'pull request'.
 
 A pull request is basically asking the Hydrogen Github repo responsible to have a look at the code you created (or modified) and (if your work looks good) merge it into the Hydrogen repo.
 
