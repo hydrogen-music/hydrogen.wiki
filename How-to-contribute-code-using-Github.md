@@ -13,6 +13,7 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 
 ### 3) Clone the code from your Github repo to your PC
 * On your github repo page you will see a 'SSH clone URL' box : 
+
 ![clone URL](images/cloneUrl.png)
 
 * Copy the URL using the clipboard icon next to it
