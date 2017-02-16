@@ -3,7 +3,7 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 
 ### 1) Goto github.com 
 * [Create a Gihub account](http://github.com/join)
-* [Upload your public key](https://help.github.com/enterprise/11.10.340/admin/articles/adding-an-ssh-key-for-shell-access/) for SSH access
+* [Upload your SSH key via this page](https://github.com/settings/keys)
 
 ### 2) Clone the Hydrogen repo
 * Goto https://github.com/hydrogen-music/hydrogen
