@@ -12,7 +12,7 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 * Now you have created a clone of the Hydrogen repo in your Github repo that can be accessed via https://github.com/yourname/hydrogen
 
 ### 3) Clone the code from your Github repo to your PC
-* On your github repo page you will see a 'SSH clone URL' box : 
+* On your github repo page you will see a 'Clone or download' button, click it and you will see the 'Clone with SSH' box : 
 
 ![clone URL](images/cloneUrl.png)
 
