@@ -19,10 +19,10 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 * Copy the URL using the clipboard icon next to it
 * On your pc create a directory that will hold your local repo
 * Open a terminal and cd to the directory you just created
-* Now enter '**git clone git@github.com:thijz/hydrogen.git**' :
+* Now enter '**git clone git@github.com:yourname/hydrogen.git**' :
 
 ```bash
-    $ git clone git@github.com:thijz/hydrogen.git
+    $ git clone git@github.com:yourname/hydrogen.git
     Cloning into 'hydrogen'...
     remote: Counting objects: 28218, done.
     remote: Compressing objects: 100% (16/16), done.
@@ -34,8 +34,8 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 * Cd to the new Hydrogen subdir that was created and check the git status with '**git status**' :
 
 ```bash
-    me@mypc:~/Git/Hydrogen/thijz$ cd hydrogen
-    me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git status
+    me@mypc:~/Git/Hydrogen/yourname$ cd hydrogen
+    me@mypc:~/Git/Hydrogen/yourname/hydrogen$ git status
     # On branch master
     nothing to commit (working directory clean)
 ```
@@ -50,7 +50,7 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 * Use the '**git status**' command to see what files have been modified : 
 
 ```bash
-    me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git status
+    me@mypc:~/Git/Hydrogen/yourname/hydrogen$ git status
     # On branch master
     # Your branch is behind 'origin/master' by 1 commits, and can be fast-forwarded.
     #
@@ -66,13 +66,13 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 * First you have to add these files to your local repo using '**git add**' :
 
 ```bash
-   me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git add src/gui/src/SongEditor/SongEditorPanelTagWidget_UI.ui
+   me@mypc:~/Git/Hydrogen/yourname/hydrogen$ git add src/gui/src/SongEditor/SongEditorPanelTagWidget_UI.ui
 ```   
 
 * Lets check the git status again using '**git status**' :
 
 ```bash
-   me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git status
+   me@mypc:~/Git/Hydrogen/yourname/hydrogen$ git status
    # On branch master
    # Changes to be committed:
    #   (use "git reset HEAD <file>..." to unstage)
@@ -83,9 +83,9 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
  As you can see the file has been added to the repo but this addition still needs to be committed with the '**git commit -m "my comment"**' command : 
 
 ```
-    me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git commit -m "set the tag column header to stretch over the whole window"
+    me@mypc:~/Git/Hydrogen/yourname/hydrogen$ git commit -m "set the tag column header to stretch over the whole window"
     [master 625945a] set the tag column header to stretch over the whole window
-     Committer: tvanseve <tvanseve@tvanseve-ThinkPad-W530.(none)>
+     Committer: yourname <yourname@yourpc.(none)>
     Your name and email address were configured automatically based
     on your username and hostname. Please check that they are accurate.
     You can suppress this message by setting them explicitly:
@@ -101,13 +101,13 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 ### 8) Push the changes from your local repo (on your PC) to your remote github repo (on the Github server) using '**git push**'
 
 ```bash
-    me@mypc:~/Git/Hydrogen/thijz/hydrogen$ git push
+    me@mypc:~/Git/Hydrogen/yourname/hydrogen$ git push
     Counting objects: 13, done.
     Delta compression using up to 8 threads.
     Compressing objects: 100% (7/7), done.
     Writing objects: 100% (7/7), 713 bytes, done.
     Total 7 (delta 5), reused 0 (delta 0)
-    To git@github.com:thijz/hydrogen.git
+    To git@github.com:yourname/hydrogen.git
        71e9ed5..625945a  master -> master
 ```
 
