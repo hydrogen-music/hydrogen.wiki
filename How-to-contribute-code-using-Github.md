@@ -40,6 +40,14 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
     nothing to commit (working directory clean)
 ```
 
+* Now tell Git your email and name : 
+
+```bash
+    me@mypc:~/Git/Hydrogen/yourname/hydrogen$git config --global user.email "thijsvanseveren@gmail.com"
+    me@mypc:~/Git/Hydrogen/yourname/hydrogen$git config --global user.name "Thijs Van Severen"
+```
+... and you are all set !
+
 ### 4) Build Hydrogen (see [this wiki page](https://github.com/hydrogen-music/hydrogen/wiki#coding))
 
 ### 5) Fix a bug or create your own new Hydrogen feature
