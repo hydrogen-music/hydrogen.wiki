@@ -19,7 +19,7 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 * Copy the URL using the clipboard icon next to it
 * On your pc create a directory that will hold your local repo
 * Open a terminal and cd to the directory you just created
-* Now enter '**git clone git@github.com:yourname/hydrogen.git**' :
+* Now enter '**git clone**' and paste the URL you copied above.  This should look like this : '**git clone git@github.com:yourname/hydrogen.git**' :
 
 ```bash
     $ git clone git@github.com:yourname/hydrogen.git
