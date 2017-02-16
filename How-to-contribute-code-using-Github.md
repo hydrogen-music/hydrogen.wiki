@@ -8,7 +8,7 @@ The page is mainly aimed at Linux users, but should contain enough info for Mac 
 ### 2) Clone the Hydrogen repo
 * Goto https://github.com/hydrogen-music/hydrogen
 * Click the 'fork' button (upper right) : ![fork repo](images/fork.png)
-* Wait
+* Select your github account to fork to and wait
 * Now you have created a clone of the Hydrogen repo in your Github repo that can be accessed via https://github.com/yourname/hydrogen
 
 ### 3) Clone the code from your Github repo to your PC
