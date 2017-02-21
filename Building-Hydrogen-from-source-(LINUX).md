@@ -22,7 +22,7 @@ These are the instructions for compiling the Hydrogen versions 0.9.6 & 0.9.7 (al
 
 **NOTE:** depending on the jack server version you have installed you might have to install libjack-jackd2-dev iso libjack-de
 
-**1.1 all H2 0.x.x versions (uses QT4 version 4.7 or higher) : 
+**1.1 all H2 0.x.x versions (uses QT4 version 4.7 or higher):**
 
     apt-get install libqt4-dev
 
