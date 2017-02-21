@@ -16,14 +16,20 @@ These are the instructions for compiling the Hydrogen versions 0.9.6 & 0.9.7 (al
 
 ### Build steps
 
-**1. Install the required libraries:**
+**1. Install the required libraries (all H2 versions):**
 
-    apt-get install cmake git-core libqt4-dev g++ libasound2-dev libjack-dev liblrdf0-dev libtar-dev libsndfile1-dev zlib1g-dev
-**NOTE:** get QT version 4.7 or higher
-H2 v 1.0 and up (uses QT5 iso QT4) : 
+    apt-get install cmake git-core g++ libasound2-dev libjack-dev liblrdf0-dev libtar-dev libsndfile1-dev zlib1g-dev
+
+**NOTE:** depending on the jack server version you have installed you might have to install libjack-jackd2-dev iso libjack-de
+
+**1.1 all H2 0.x.x versions (uses QT4 version 4.7 or higher) : 
+
+    apt-get install libqt4-dev
+
+**1.2 H2 v 1.x.x and up (uses QT5 iso QT4):**
+
     apt-get install qt5-default libqt5xmlpatterns5-dev 
 
-**NOTE:** depending on the jack server version you have installed you might have to install libjack-jackd2-dev iso libjack-dev
 
 **NOTE:** if you want JackSession support you will need a recent Jack version (1.9.7 or more)
 
