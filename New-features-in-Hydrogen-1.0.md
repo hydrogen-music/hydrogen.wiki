@@ -36,6 +36,10 @@ See: https://github.com/hydrogen-music/hydrogen/commit/b5b9cb902e84917753899eb3d
 
 See: https://github.com/hydrogen-music/hydrogen/pull/438
 
+#### Velocity automation
+
+See: https://github.com/hydrogen-music/hydrogen/pull/356
+
 
 # Updates/fixes
 
