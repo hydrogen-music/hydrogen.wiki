@@ -74,6 +74,10 @@ See: https://github.com/hydrogen-music/hydrogen/pull/360
 
 See: https://github.com/hydrogen-music/hydrogen/issues/462
 
+#### Fixes for the Export dialog
+
+See: https://github.com/hydrogen-music/hydrogen/issues/465 
+See: https://github.com/hydrogen-music/hydrogen/issues/468 
 
 
 # Translations
