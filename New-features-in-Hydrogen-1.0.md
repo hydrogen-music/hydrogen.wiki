@@ -62,7 +62,7 @@ See: https://github.com/hydrogen-music/hydrogen/issues/420
 
 See: https://github.com/hydrogen-music/hydrogen/pull/444
 
-### Use variable velocity when playing sample when clicking on instrument list
+#### Use variable velocity when playing sample when clicking on instrument list
 
 See: https://github.com/hydrogen-music/hydrogen/pull/360
 
