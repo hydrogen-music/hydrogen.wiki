@@ -78,7 +78,11 @@ See: https://github.com/hydrogen-music/hydrogen/issues/462
 
 See:
 * https://github.com/hydrogen-music/hydrogen/issues/465 
-* https://github.com/hydrogen-music/hydrogen/issues/468 
+* https://github.com/hydrogen-music/hydrogen/issues/468
+
+#### a part of the screen is blacked when starting hydrogen
+
+See: https://github.com/hydrogen-music/hydrogen/issues/297
 
 
 # Translations
