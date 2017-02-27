@@ -70,6 +70,11 @@ See: https://github.com/hydrogen-music/hydrogen/pull/444
 
 See: https://github.com/hydrogen-music/hydrogen/pull/360
 
+#### Small issues with exporting to WAV as separate tracks
+
+See: https://github.com/hydrogen-music/hydrogen/issues/462
+
+
 
 # Translations
 
