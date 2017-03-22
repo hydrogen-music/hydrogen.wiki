@@ -84,7 +84,7 @@ See:
 
 See: https://github.com/hydrogen-music/hydrogen/issues/297
 
-#### MacOS : use CoreMIDI driver to send outcoming MIDI messages #488 
+#### MacOS : use CoreMIDI driver to send outcoming MIDI messages
 
 See : https://github.com/hydrogen-music/hydrogen/pull/488
 
