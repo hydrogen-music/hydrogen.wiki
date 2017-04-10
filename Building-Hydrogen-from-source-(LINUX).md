@@ -22,6 +22,7 @@ These are the instructions for compiling the Hydrogen versions 0.9.6 & 0.9.7 (al
 
 **NOTE:** depending on the jack server version you have installed you might have to install libjack-jackd2-dev iso libjack-de
 
+**NOTE:** depending on the distro you are using, `git-core` may be the same like the default `git` package in newer setups. (2017-04-10) [Debian package comment on this](https://packages.debian.org/en/sid/git-core)
 
 **NOTE:** if you want JackSession support you will need a recent Jack version (1.9.7 or more)
 
