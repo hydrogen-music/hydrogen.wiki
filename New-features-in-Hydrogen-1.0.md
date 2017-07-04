@@ -51,6 +51,7 @@ All midi actions are now also available for OSC. See https://github.com/mauser/H
 #### MIDI feedback support
 
 Some midi actions are now able to provide midi feedback.
+See https://github.com/hydrogen-music/hydrogen/issues/265
 
 
 # Smaller features and improvements
