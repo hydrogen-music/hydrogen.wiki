@@ -40,6 +40,22 @@ See: https://github.com/hydrogen-music/hydrogen/pull/438
 
 See: https://github.com/hydrogen-music/hydrogen/pull/356
 
+#### Playback track
+
+See: https://github.com/hydrogen-music/hydrogen/issues/381
+
+#### OSC support
+
+All midi actions are now also available for OSC. See https://github.com/mauser/HydrogenOSCPresets for some client examples.. 
+
+#### MIDI feedback support
+
+Some midi actions are now able to provide midi feedback.
+
+
+# Smaller features and improvements
+ * Open window indicators
+
 
 # Updates/fixes
 
