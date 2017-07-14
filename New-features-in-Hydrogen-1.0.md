@@ -56,6 +56,7 @@ See https://github.com/hydrogen-music/hydrogen/issues/265
 
 # Smaller features and improvements
  * Open window indicators
+ * Additional ladspa search path: ~.hydrogen/data/plugins
 
 
 # Updates/fixes
