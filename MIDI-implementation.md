@@ -6,20 +6,10 @@
 - using 'jack_midi_dump -r' and 'GMIDImonitor' to monitor midi output
   - example output :  +6144 : 90 0c 65 note on  (channel  0): pitch  12, velocity 101
     - col1 (+6144) : relative time since previous midi messge
-    - col2 (90 0c 65) : midi hex data
-
-
-
-Command	Meaning	# parameters	param 1	param 2
-0x80	Note-off	2	key	velocity
-0x90	Note-on	2	key	veolcity
-0xA0	Aftertouch	2	key	touch
-0xB0	Continuous controller	2	controller #	controller value
-0xC0	Patch change	2	instrument #	
-0xD0	Channel Pressure	1	pressure
-0xE0	Pitch bend	2	lsb (7 bits)	msb (7 bits)
-0xF0	(non-musical commands)
-
+    - col2 (90) : midi command (80=note off, 90=note on)
+    - col3 (0c) : midi key
+    - col4 (65) : velocity
+    
 
 ## Test setup : 
 - default drumkit
