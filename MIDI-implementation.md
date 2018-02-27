@@ -9,15 +9,15 @@
     - col2 (90 0c 65) : midi hex data
 
 
-> Command	Meaning	# parameters	param 1	param 2
-> 0x80	Note-off	2	key	velocity
-> 0x90	Note-on	2	key	veolcity
-> 0xA0	Aftertouch	2	key	touch
-> 0xB0	Continuous controller	2	controller #	controller value
-> 0xC0	Patch change	2	instrument #	
-> 0xD0	Channel Pressure	1	pressure
-> 0xE0	Pitch bend	2	lsb (7 bits)	msb (7 bits)
-> 0xF0	(non-musical commands)
+`> Command	Meaning	# parameters	param 1	param 2`
+`> 0x80	Note-off	2	key	velocity`
+`> 0x90	Note-on	2	key	veolcity`
+`> 0xA0	Aftertouch	2	key	touch`
+`> 0xB0	Continuous controller	2	controller #	controller value`
+`> 0xC0	Patch change	2	instrument #	`
+`> 0xD0	Channel Pressure	1	pressure`
+`> 0xE0	Pitch bend	2	lsb (7 bits)	msb (7 bits)`
+`> 0xF0	(non-musical commands)`
 
 
 ## Test setup : 
