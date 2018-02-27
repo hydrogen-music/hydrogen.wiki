@@ -4,7 +4,7 @@
   - 'bar-note' = note with well defined duration (black bar)
 - using jack audio server (jackdmp 1.9.11)
 - using 'jack_midi_dump -r' to monitor midi output
-  - example output :  +6144 : 90 0c 65 note on  (channel  0): pitch  12, velocity 101
+  - example output :  **+6144 : 90 0c 65 note on  (channel  0): pitch  12, velocity 101**
     - col1 (+6144) : relative time since previous midi messge
     - col2 (90 0c 65) : midi hex data
     - col3 (note on ... ) : human readable midi message
