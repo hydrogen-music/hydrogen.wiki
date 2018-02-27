@@ -39,10 +39,10 @@ GMIDImonitor reports '1' > OK
 ### Test 2 : hit 'play' (pattern only plays 1 time since loop mode is off)
 **MIDI output**
 
-+52210: 80 0c 00 note off (channel  0): pitch  12, velocity   0      
-    +1: 90 0c 65 note on  (channel  0): pitch  12, velocity 101
-+19455: 80 0c 00 note off (channel  0): pitch  12, velocity   0
-+64512: 80 24 00 note off (channel  0): pitch  36, velocity   0
+`+52210: 80 0c 00 note off (channel  0): pitch  12, velocity   0      `
+    `+1: 90 0c 65 note on  (channel  0): pitch  12, velocity 101`
+`+19455: 80 0c 00 note off (channel  0): pitch  12, velocity   0`
+`+64512: 80 24 00 note off (channel  0): pitch  36, velocity   0`
 
 **Remarks:**
 
