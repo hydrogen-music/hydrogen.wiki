@@ -47,6 +47,14 @@ GMIDImonitor reports '1' > OK
 
 `+64512: 80 24 00 note off (channel  0): pitch  36, velocity   0`
 
+```
++52210: 80 0c 00 note off (channel  0): pitch  12, velocity   0
+    +1: 90 0c 65 note on  (channel  0): pitch  12, velocity 101
++19455: 80 0c 00 note off (channel  0): pitch  12, velocity   0
++64512: 80 24 00 note off (channel  0): pitch  36, velocity   0
+```
+
+
 
 **Remarks:**
 
