@@ -131,6 +131,7 @@ hit play, wait for sample to play completely, hit pause and finally hit play and
 1)       0: 80 0c 00 note off (channel  0): pitch  12, velocity   0
 2)  +53248: 80 24 00 note off (channel  0): pitch  36, velocity   0
 3) +224256: 80 24 00 note off (channel  0): pitch  36, velocity   0
+```
 
 **Remarks setup C & D:**
 
