@@ -173,7 +173,7 @@ hit play, wait for sample to play completely, hit pause and finally hit play and
 ***
 ### Test 5 : hit F12 (mute all sounds)
 
-**MIDI output (Setup A-C)**
+**MIDI output (Setup A-D)**
 ```
 1)     0: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
