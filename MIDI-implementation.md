@@ -72,9 +72,9 @@ Each testcase consists of
 4) +64512: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
-**Remarks:**
+**  Remarks Setup A:**
 
-- message 1 and 2 are simultaneous when hitting 'play'
+  - message 1 and 2 are simultaneous when hitting 'play'
 - message 3 is sent at the end of the sample
 - message 4 is sent when the song ends
 
@@ -86,7 +86,7 @@ Each testcase consists of
 4) +121856: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
-**Remarks:**
+**Remarks Setup B:**
 
 - message 1 and 2 are simultaneous when hitting 'play'
 - message 3 is sent at the end of the 'bar-note'
@@ -98,7 +98,7 @@ Each testcase consists of
 2) +126976: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
-**Remarks:**
+**Remarks Setup C:**
 
 - message 1 is generated when hitting 'play'
 - message 2 is sent when the song ends
