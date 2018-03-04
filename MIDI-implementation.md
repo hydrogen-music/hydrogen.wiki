@@ -51,7 +51,7 @@ Each testcase consists of
 
 `+11264: 80 24 00 note off (channel  0): pitch  36, velocity   0`
 
-**Remarks:**
+***Remarks:***
 
 - Configured MIDI channel in H2 is '1' but here we see '0' > Seems that jack_midi_dump uses 0-based midi channels
 - GMIDImonitor reports '1' so this seems to confirm the above remark
