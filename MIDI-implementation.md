@@ -15,11 +15,28 @@ This wiki page was created to list the complete midi behaviour of H2 and address
 ***
 
 
-## Test setup : 
+## Test setup A : 
 - default drumkit
 - 1 dot-note on the kick on beat '1'
 - midi channel for Kick instrument = 1
 - instrument 'midi note' = 36 (=default value)
+- 1 pattern in the song, H2 in 'song mode', 'loop song' = off
+- lower tempo to 80
+
+## Test setup B : 
+- default drumkit
+- 1 'bar-note' on the kick on beat '1'
+- midi channel for Kick instrument = 1
+- instrument 'midi note' = 36 (=default value)
+- 1 pattern in the song, H2 in 'song mode', 'loop song' = off
+- lower tempo to 80
+
+## Test setup C : 
+- default drumkit
+- create a new instrument, do not load any sample for it (= a 'empty' instrument)
+- 1 dot-note on this new instrument on beat '1'
+- midi channel for new instrument = 1
+- set instrument 'midi note' to 36
 - 1 pattern in the song, H2 in 'song mode', 'loop song' = off
 - lower tempo to 80
 
