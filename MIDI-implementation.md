@@ -67,7 +67,7 @@ Each testcase consists of
 4) +64512: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
-**Remarks Setup A:**
+***Remarks Setup A:***
 
 - message 1 and 2 are simultaneous when hitting 'play'
 - message 3 is sent at the end of the sample
@@ -81,7 +81,7 @@ Each testcase consists of
 4) +121856: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
-**Remarks Setup B:**
+***Remarks Setup B:***
 
 - message 1 and 2 are simultaneous when hitting 'play'
 - message 3 is sent at the end of the 'bar-note'
@@ -93,7 +93,7 @@ Each testcase consists of
 2) +126976: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
-**Remarks Setup C & D:**
+***Remarks Setup C & D:***
 
 - message 1 is generated when hitting 'play'
 - message 2 is sent when the song ends
@@ -118,7 +118,7 @@ hit play, wait for sample to play completely, hit pause and finally hit play and
 5) +14848: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
-**Remarks setup A & B:**
+***Remarks setup A & B:***
 
 - message 1 and 2 are simultaneous when hitting 'play'
 - message 3 is sent at the end of the sample (or bar-note for Setup B)
@@ -133,7 +133,7 @@ hit play, wait for sample to play completely, hit pause and finally hit play and
 3) +224256: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
-**Remarks setup C & D:**
+***Remarks setup C & D:***
 
 - message 1 is generated when hitting 'play'
 - message 2 is sent when you hit 'pause'
@@ -155,7 +155,7 @@ hit play, wait for sample to play completely, hit pause and finally hit play and
 3) +19455: 80 0c 00 note off (channel  0): pitch  12, velocity   0
 ```
 
-**Remarks for setup A & B:**
+***Remarks for setup A & B:***
 
 - message 1 and 2 are sent out simultaneously when you place the 'dot-note'
 - message 3 is sent out when the sample stops playing
@@ -178,19 +178,10 @@ hit play, wait for sample to play completely, hit pause and finally hit play and
 1)     0: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
-**Remarks:**
+***Remarks:***
 none
 
 **Possible issues:**
 none
 
 ***
-### Test x : <description>
-
-**MIDI output**
-
-
-**Remarks:**
-
-
-**Possible issues:**
