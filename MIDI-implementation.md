@@ -24,23 +24,18 @@ This wiki page was created to list the complete midi behaviour of H2 and address
 - lower tempo to 80
 
 ## Test setup B : 
-- default drumkit
+- same as setup A, but with these modifications :
 - pattern editor resolution : 32
-- 1 'bar-note' on the Ride on beat '1', duration : 1/32th
+- 1 'bar-note' on the Kick on beat '1', duration : 1/32th
   > this is the shortest 'bar-note' length possible and this is shorter that the duration of the Kick sample
-- set midi channel for Kick instrument to 1
-- instrument 'midi note' = 36 (=default value)
-- 1 pattern in the song, H2 in 'song mode', 'loop song' = off
-- lower tempo to 80
 
 ## Test setup C : 
-- default drumkit
+- same as setup A, but with these modifications :
 - delete all samples (=all layers) of the Kick instruments making it a 'empty' instrument
-- place 1 dot-note on the Kick instrument on beat '1'
-- midi channel for new instrument = 1
-- set instrument 'midi note' to 36 (= default value)
-- 1 pattern in the song, H2 in 'song mode', 'loop song' = off
-- lower tempo to 80
+
+## Test setup D : 
+- same as setup C, but with these modifications :
+- replace the 'dot-note' with a 'bar-note' with a duration if 1/32th note
 
 ***
 
@@ -52,7 +47,7 @@ Each testcase consists of
 
 ***
 ### Test 1 : hit 'stop'
-**MIDI output Setup A, B, C**
+**MIDI output Setup A, B, C, D**
 
 `+11264: 80 24 00 note off (channel  0): pitch  36, velocity   0`
 
@@ -66,21 +61,21 @@ Each testcase consists of
 **MIDI output Setup A**
 
 ```
-1) +52210: 80 0c 00 note off (channel  0): pitch  12, velocity   0
+1)      0: 80 0c 00 note off (channel  0): pitch  12, velocity   0
 2)     +1: 90 0c 65 note on  (channel  0): pitch  12, velocity 101
 3) +19455: 80 0c 00 note off (channel  0): pitch  12, velocity   0
 4) +64512: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
-**  Remarks Setup A:**
+**Remarks Setup A:**
 
-  - message 1 and 2 are simultaneous when hitting 'play'
+- message 1 and 2 are simultaneous when hitting 'play'
 - message 3 is sent at the end of the sample
 - message 4 is sent when the song ends
 
 **MIDI output Setup B**
 ```
-1)  +19968: 80 0c 00 note off (channel  0): pitch  12, velocity   0
+1)       0: 80 0c 00 note off (channel  0): pitch  12, velocity   0
 2)      +1: 90 0c 65 note on  (channel  0): pitch  12, velocity 101
 3)   +5119: 80 0c 00 note off (channel  0): pitch  12, velocity   0
 4) +121856: 80 24 00 note off (channel  0): pitch  36, velocity   0
@@ -92,13 +87,13 @@ Each testcase consists of
 - message 3 is sent at the end of the 'bar-note'
 - message 4 is sent when the song ends
 
-**MIDI output Setup C**
+**MIDI output Setup C & D**
 ```
-1) +252928: 80 0c 00 note off (channel  0): pitch  12, velocity   0
+1)       0: 80 0c 00 note off (channel  0): pitch  12, velocity   0
 2) +126976: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
-**Remarks Setup C:**
+**Remarks Setup C & D:**
 
 - message 1 is generated when hitting 'play'
 - message 2 is sent when the song ends
@@ -112,10 +107,10 @@ Each testcase consists of
 ### Test 3 : play/pauze
 hit play, wait for sample to play completely, hit pause and finally hit play and let the song finish
 
-**MIDI output**
+**MIDI output Setup A & B**
 
 ```
-1)       : 80 0c 00 note off (channel  0): pitch  12, velocity   0
+1)      0: 80 0c 00 note off (channel  0): pitch  12, velocity   0
 2)     +1: 90 0c 65 note on  (channel  0): pitch  12, velocity 101
 3) +19455: 80 0c 00 note off (channel  0): pitch  12, velocity   0  (for setup A)
 3)  +5119: 80 0c 00 note off (channel  0): pitch  12, velocity   0  (for Setup B)
@@ -123,37 +118,54 @@ hit play, wait for sample to play completely, hit pause and finally hit play and
 5) +14848: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
-**Remarks:**
+**Remarks setup A & B:**
 
 - message 1 and 2 are simultaneous when hitting 'play'
 - message 3 is sent at the end of the sample (or bar-note for Setup B)
 - message 4 is sent when you hit 'pause'
 - message 5 is sent when the song ends
 
+**MIDI output Setup C & D**
+
+```
+1)       0: 80 0c 00 note off (channel  0): pitch  12, velocity   0
+2)  +53248: 80 24 00 note off (channel  0): pitch  36, velocity   0
+3) +224256: 80 24 00 note off (channel  0): pitch  36, velocity   0
+
+**Remarks setup C & D:**
+
+- message 1 is generated when hitting 'play'
+- message 2 is sent when you hit 'pause'
+- message 3 is sent when the song ends
+
 **Possible issues:**
 
-- Same remarks as test 2: incorrect note 36<>12 for first 3 messages
+- incorrect note 36<>12 for first 3 messages
 - the messages that are triggered by the transport buttons use the correct note 36
 
 ***
 ### Test 4 : place 'dot-note' on pattern editor by clicking on the Kick sequence line in the pattern editor
 
-**MIDI output**
+**MIDI output setup A & B**
 
 ```
-1)       : 80 0c 00 note off (channel  0): pitch  12, velocity   0
+1)      0: 80 0c 00 note off (channel  0): pitch  12, velocity   0
 2)     +1: 90 0c 65 note on  (channel  0): pitch  12, velocity 101
 3) +19455: 80 0c 00 note off (channel  0): pitch  12, velocity   0
 ```
 
-**Remarks:**
+**Remarks for setup A & B:**
 
 - message 1 and 2 are sent out simultaneously when you place the 'dot-note'
 - message 3 is sent out when the sample stops playing
 - the same midi output is generated when you play the note using the PC keyboard (key Z for Kick)
 
+**MIDI output setup C & D**
+```
+  : 80 0c 00 note off (channel  0): pitch  12, velocity   0
+```
 
-**Possible issues:**
+**Possible issues for all setups:**
 
 - wrong note (should be 36)
 
@@ -162,7 +174,7 @@ hit play, wait for sample to play completely, hit pause and finally hit play and
 
 **MIDI output (Setup A-C)**
 ```
-+50176: 80 24 00 note off (channel  0): pitch  36, velocity   0
+1)     0: 80 24 00 note off (channel  0): pitch  36, velocity   0
 ```
 
 **Remarks:**
