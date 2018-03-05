@@ -9,7 +9,9 @@
 2) [Test Cases](#testcases)
 * [Test 1 - 'stop'](#test-1--hit-stop)
 * [Test 2 - 'play'](#test-2--hit-play)
-* [Test 3 - 'play/stop'](#test-3--play-pauze)
+* [Test 3 - 'play/stop'](#test-3--playpauze)
+
+Test 4 : place 'dot-note
 
 
 ### How it should work : 
@@ -167,7 +169,8 @@ hit play, wait for sample to play completely, hit pause and finally hit play and
 - the messages that are triggered by the transport buttons use the correct note 36
 
 ***
-### Test 4 : place 'dot-note' on pattern editor by clicking on the Kick sequence line in the pattern editor
+### Test 4 : place 'dot-note'
+Place a 'dot-note' on the Kick by clicking on the Kick sequence line in the pattern editor
 
 **MIDI output setup A & B**
 
