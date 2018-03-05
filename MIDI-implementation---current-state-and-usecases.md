@@ -2,10 +2,10 @@
 
 ### Testing the current implementation : 
 1) [Test Setups](#testing-current-implementation)
-* [Test Setup A](#test-setup-a-)
-* [Test Setup B](#test-setup-b-)
-* [Test Setup C](#test-setup-c-)
-* [Test Setup D](#test-setup-d-)
+* [Test Setup A - 'dot-note' on Kick](#test-setup-a-)
+* [Test Setup B - 'bar-note' on the Kick](#test-setup-b-)
+* [Test Setup C - 'dot-note' on empty instrument](#test-setup-c-)
+* [Test Setup D - 'bar-note' on empty instrument](#test-setup-d-)
 2) [Test Cases](#testcases)
 * [Test 1 - hit 'stop'](#test-1--hit-stop)
 * [Test 2 - hit 'play'](#test-2--hit-play)
