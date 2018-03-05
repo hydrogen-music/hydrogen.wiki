@@ -10,6 +10,8 @@
 * [Test 1 - hit 'stop'](#test-1--hit-stop)
 * [Test 2 - hit 'play'](#test-2--hit-play)
 
+* [Test 1](#test-1--hit-stop)
+
 
 ### How it should work : 
 [Use cases - how it should work](#use-cases)
@@ -78,6 +80,7 @@ Each testcase consists of
 ***
 ### Test 2 : hit 'play' 
 (pattern only plays 1 time since loop mode is off)
+
 **MIDI output Setup A**
 
 ```
