@@ -21,9 +21,9 @@ This wiki page was created to list the complete midi behaviour of H2 and address
     
 
 ***
+## Test Setups
 
-
-## Test setup A : 
+### Test setup A : 
 - default drumkit
 - 1 dot-note on the kick on beat '1'
 - set midi channel for Kick instrument to 1
@@ -31,17 +31,17 @@ This wiki page was created to list the complete midi behaviour of H2 and address
 - 1 pattern in the song, H2 in 'song mode', 'loop song' = off
 - lower tempo to 80
 
-## Test setup B : 
+### Test setup B : 
 - same as setup A, but with these modifications :
 - pattern editor resolution : 32
 - 1 'bar-note' on the Kick on beat '1', duration : 1/32th
   > this is the shortest 'bar-note' length possible and this is shorter that the duration of the Kick sample
 
-## Test setup C : 
+### Test setup C : 
 - same as setup A, but with these modifications :
 - delete all samples (=all layers) of the Kick instruments making it a 'empty' instrument
 
-## Test setup D : 
+### Test setup D : 
 - same as setup C, but with these modifications :
 - replace the 'dot-note' with a 'bar-note' with a duration if 1/32th note
 
