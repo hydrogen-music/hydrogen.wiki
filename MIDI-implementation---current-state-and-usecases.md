@@ -10,8 +10,7 @@
 * [Test 1 - 'stop'](#test-1--hit-stop)
 * [Test 2 - 'play'](#test-2--hit-play)
 * [Test 3 - 'play/stop'](#test-3--playpauze)
-
-Test 4 : place 'dot-note
+* [Test 4 - place 'dot-note'](#test-4--place-dot-note)
 
 
 ### How it should work : 
