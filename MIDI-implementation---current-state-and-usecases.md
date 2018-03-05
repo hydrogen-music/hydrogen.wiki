@@ -7,8 +7,8 @@
 * [Test Setup C](#test-setup-c-)
 * [Test Setup D](#test-setup-d-)
 2) [Test Cases](#testcases)
-[Test 1](#test-1---hit--stop)
-Test 2 : hit 'play' (pattern only plays 1 time since loop mode is off)
+* [Test 1 - hit 'stop'](#test-1--hit-stop)
+* [Test 2 - hit 'play'](#test-2--hit-play)
 
 
 ### How it should work : 
