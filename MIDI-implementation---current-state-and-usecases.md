@@ -1,3 +1,5 @@
+This wiki page was created to list the complete midi behaviour of H2 and address the questions found in https://github.com/hydrogen-music/hydrogen/issues/63
+
 ## **Table of content**
 
 ### Testing the current implementation : 
@@ -21,7 +23,7 @@
 ***
 # Testing current implementation
 ## Notes
-This wiki page was created to list the complete midi behaviour of H2 and address the questions found in https://github.com/hydrogen-music/hydrogen/issues/63
+
 
 - sequencer notation : 
   - 'dot-note' = the classic drum note (black dot)
