@@ -1,6 +1,11 @@
 TOC
 
+Testing the current implementation : 
 [Current implementation - Test Setups](#testing-current-implementation)
+
+[Current implementation - Test Setups](#test-setups)
+
+[Current implementation - Test Setup B](#test-setup-B-:)
 
 [Use cases - how it should work](#use-cases)
 
