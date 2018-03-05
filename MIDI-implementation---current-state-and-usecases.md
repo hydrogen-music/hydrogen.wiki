@@ -11,6 +11,7 @@
 * [Test 2 - 'play'](#test-2--hit-play)
 * [Test 3 - 'play/stop'](#test-3--playpauze)
 * [Test 4 - place 'dot-note'](#test-4--place-dot-note)
+* [Test 5 - F12](#test-5--hit-f12)
 
 
 ### How it should work : 
@@ -195,7 +196,8 @@ Place a 'dot-note' on the Kick by clicking on the Kick sequence line in the patt
 - wrong note (should be 36)
 
 ***
-### Test 5 : hit F12 (mute all sounds)
+### Test 5 : hit F12
+Hitting F12 pauses playback and should mute all playing sounds
 
 **MIDI output (Setup A-D)**
 ```
