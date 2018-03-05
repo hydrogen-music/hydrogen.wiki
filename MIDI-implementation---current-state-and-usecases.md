@@ -1,11 +1,12 @@
 ## **Table of content**
 
 ### Testing the current implementation : 
-* [Current implementation - Test Setups](#testing-current-implementation)
+1) [Current implementation - Test Setups](#testing-current-implementation)
 * [Test Setup A](#test-setup-a-)
 * [Test Setup B](#test-setup-b-)
 * [Test Setup C](#test-setup-c-)
 * [Test Setup D](#test-setup-d-)
+2) [Current implementation - Test Cases](#testcases)
 
 ### How it should work : 
 [Use cases - how it should work](#use-cases)
