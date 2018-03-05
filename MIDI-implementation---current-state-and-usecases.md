@@ -1,5 +1,6 @@
-[create an anchor](#notes)
-[test anker]
+TOC
+[Current implementation - Test Setups](#testing-current-implementation)
+[Use cases - how it should work](#use-cases)
 
 ***
 # Testing current implementation
@@ -190,3 +191,8 @@ none
 none
 
 ***
+# Use cases
+## H2 as pure sequencer (Elpescado)
+My use case is using Hydrogen as pure sequencer in tandem with external sampler, so sound is generated solely by second application. In that case, I'd like to create a drumkit, assign MIDI notes to instruments but not load any sample sounds.
+
+However, Hydrogen refuses to play MIDI notes unless there's at leas one sample assigned to instrument.
