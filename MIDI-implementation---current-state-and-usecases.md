@@ -4,10 +4,10 @@ Testing the current implementation :
 [Current implementation - Test Setups](#testing-current-implementation)
 
 [Current implementation - Test Setups](#test-setups)
-* [Current implementation - Test Setup A](#test-setup-A-)
-* [Current implementation - Test Setup B](#test-setup-B-)
-* [Current implementation - Test Setup C](#test-setup-C-)
-* [Current implementation - Test Setup D](#test-setup-D-)
+* [Current implementation - Test Setup A](#test-setup-a-)
+* [Current implementation - Test Setup B](#test-setup-b-)
+* [Current implementation - Test Setup C](#test-setup-c-)
+* [Current implementation - Test Setup D](#test-setup-d-)
 
 [Use cases - how it should work](#use-cases)
 
