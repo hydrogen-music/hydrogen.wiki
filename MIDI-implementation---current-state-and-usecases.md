@@ -1,14 +1,15 @@
-TOC
+## **Table of content**
 
-Testing the current implementation : 
+### Testing the current implementation : 
 * [Current implementation - Test Setups](#testing-current-implementation)
-* [Current implementation - Test Setups](#test-setups)
-* [ - Current implementation - Test Setup A](#test-setup-a-)
-* [ - Current implementation - Test Setup B](#test-setup-b-)
-* [ - Current implementation - Test Setup C](#test-setup-c-)
-* [ - Current implementation - Test Setup D](#test-setup-d-)
+* [Test Setup A](#test-setup-a-)
+* [Test Setup B](#test-setup-b-)
+* [Test Setup C](#test-setup-c-)
+* [Test Setup D](#test-setup-d-)
 
+### How it should work : 
 [Use cases - how it should work](#use-cases)
+
 
 ***
 # Testing current implementation
