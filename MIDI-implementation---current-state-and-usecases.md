@@ -1,5 +1,7 @@
 TOC
+
 [Current implementation - Test Setups](#testing-current-implementation)
+
 [Use cases - how it should work](#use-cases)
 
 ***
