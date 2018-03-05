@@ -7,10 +7,9 @@
 * [Test Setup C - 'dot-note' on empty instrument](#test-setup-c-)
 * [Test Setup D - 'bar-note' on empty instrument](#test-setup-d-)
 2) [Test Cases](#testcases)
-* [Test 1 - hit 'stop'](#test-1--hit-stop)
-* [Test 2 - hit 'play'](#test-2--hit-play)
-
-* [Test 1](#test-1--hit-stop)
+* [Test 1 - 'stop'](#test-1--hit-stop)
+* [Test 2 - 'play'](#test-2--hit-play)
+* [Test 3 - 'play/stop'](#test-3--play-pauze)
 
 
 ### How it should work : 
