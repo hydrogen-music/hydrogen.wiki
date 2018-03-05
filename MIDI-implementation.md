@@ -1,4 +1,4 @@
-[create an anchor](#Notes)
+[create an anchor](#notes)
 [test anker]
 
 ## Notes
