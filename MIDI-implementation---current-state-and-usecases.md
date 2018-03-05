@@ -1,12 +1,15 @@
 ## **Table of content**
 
 ### Testing the current implementation : 
-1) [Current implementation - Test Setups](#testing-current-implementation)
+1) [Test Setups](#testing-current-implementation)
 * [Test Setup A](#test-setup-a-)
 * [Test Setup B](#test-setup-b-)
 * [Test Setup C](#test-setup-c-)
 * [Test Setup D](#test-setup-d-)
-2) [Current implementation - Test Cases](#testcases)
+2) [Test Cases](#testcases)
+[Test 1](#test-1---hit--stop)
+Test 2 : hit 'play' (pattern only plays 1 time since loop mode is off)
+
 
 ### How it should work : 
 [Use cases - how it should work](#use-cases)
@@ -73,7 +76,8 @@ Each testcase consists of
 - GMIDImonitor reports '1' so this seems to confirm the above remark
 
 ***
-### Test 2 : hit 'play' (pattern only plays 1 time since loop mode is off)
+### Test 2 : hit 'play' 
+(pattern only plays 1 time since loop mode is off)
 **MIDI output Setup A**
 
 ```
