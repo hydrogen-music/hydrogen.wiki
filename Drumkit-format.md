@@ -16,7 +16,7 @@ The newest format can be found within the source code at data/xsd/drumkit.xsd.
 
 ### Drumkit File Format
 
-The .h2drumkit files are tarballs (gzip compressed tar files) with a directory structure like this:
+The `.h2drumkit` files are tarballs (gzip compressed tar files) with a directory structure like this:
 
       drumkit_name
       |-- 11385_atomwrath_KD-BD.flac
@@ -34,12 +34,13 @@ The .h2drumkit files are tarballs (gzip compressed tar files) with a directory s
       |-- 13254_ianhall_splash.flac
       `-- drumkit.xml
 
-Example: You have a folder called "drumkit_name" which holds all your files. Now type tar -czvf drumkit_name.h2drumkit drumkit_name/ to convert your folder into a hydrogen drumkit file.
+Example: You have a folder called "drumkit_name" which holds all your files. Now type `tar -czvf drumkit_name.h2drumkit drumkit_name/` to convert your folder into a hydrogen drumkit file.
 
 ### drumkit.xml Format
 
 ### drumkit.xml Example
 
+```
 <drumkit_info>
     <name>Drumset-0.1</name>
     <author>Some Guy</author>
@@ -143,3 +144,4 @@ Example: You have a folder called "drumkit_name" which holds all your files. Now
     </instrumentList>
 
 </drumkit_info>
+```
