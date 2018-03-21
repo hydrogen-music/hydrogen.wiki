@@ -6,7 +6,9 @@ The development of Hydrogen 1.0 has started the 6th of November 2016.
 
 Hydrogen uses now QT5 by default.
 
-See: https://github.com/hydrogen-music/hydrogen/pull/409 and (windows specific) https://github.com/hydrogen-music/hydrogen/pull/430
+See:
+* https://github.com/hydrogen-music/hydrogen/pull/409
+* (windows specific) https://github.com/hydrogen-music/hydrogen/pull/430
 
 #### Probability note property
 
@@ -70,7 +72,10 @@ See:
 
 #### Fix for the triplet position
 
-See: https://github.com/hydrogen-music/hydrogen/pull/403 , https://github.com/hydrogen-music/hydrogen/pull/434 and https://github.com/hydrogen-music/hydrogen/issues/366
+See:
+* https://github.com/hydrogen-music/hydrogen/pull/403
+* https://github.com/hydrogen-music/hydrogen/pull/434
+* https://github.com/hydrogen-music/hydrogen/issues/366
 
 #### Fix for the MIDI note number
 
@@ -112,8 +117,4 @@ See : https://github.com/hydrogen-music/hydrogen/pull/488
 
 # Translations
 
-#### French translation updated
-
-GUI:
-* https://github.com/hydrogen-music/hydrogen/commit/067803394bf8dcc1e400de4c76e54622b8bb07e4
-* https://github.com/hydrogen-music/hydrogen/pull/437
+French, Spanish, Serbian, and Ukrainian translations updated
