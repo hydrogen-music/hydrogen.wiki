@@ -74,7 +74,10 @@ See: https://github.com/hydrogen-music/hydrogen/pull/403 , https://github.com/hy
 
 #### Fix for the MIDI note number
 
-See: https://github.com/hydrogen-music/hydrogen/issues/307
+See:
+* https://github.com/hydrogen-music/hydrogen/issues/307
+* https://github.com/hydrogen-music/hydrogen/pull/450
+* https://github.com/hydrogen-music/hydrogen/issues/484
 
 #### NSM fix for session with no-ASCII characters
 
