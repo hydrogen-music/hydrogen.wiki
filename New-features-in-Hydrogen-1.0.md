@@ -129,5 +129,5 @@ See : https://github.com/hydrogen-music/hydrogen/pull/488
 
 ### misc
 * new translation in Ukrainian (Олександр "lxlalexlxl" Пилипчук)
-* fixes a bug which was leaving apart the Canadian translation
+* fixes a bug which was left apart the Canadian translation
 
