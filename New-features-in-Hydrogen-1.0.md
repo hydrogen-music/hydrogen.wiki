@@ -67,7 +67,11 @@ See https://github.com/hydrogen-music/hydrogen/issues/265
 
 # Updates/fixes
 
-#### Allow more space for translated strings ####
+#### Crashes when dragging an instrument
+See: https://github.com/hydrogen-music/hydrogen/issues/478
+
+
+#### Allow more space for translated strings
 
 See:
 * https://github.com/hydrogen-music/hydrogen/pull/431
