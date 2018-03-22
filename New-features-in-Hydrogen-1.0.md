@@ -117,4 +117,6 @@ See : https://github.com/hydrogen-music/hydrogen/pull/488
 
 # Translations
 
-French, Spanish, Serbian, and Ukrainian translations updated
+* French, Spanish, and Serbian, translations updated
+* new translation in Ukrainian
+
