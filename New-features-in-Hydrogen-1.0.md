@@ -44,7 +44,10 @@ See: https://github.com/hydrogen-music/hydrogen/pull/356
 
 #### Playback track
 
-See: https://github.com/hydrogen-music/hydrogen/issues/381
+See: 
+* https://github.com/hydrogen-music/hydrogen/issues/381
+* https://github.com/hydrogen-music/hydrogen/commit/fb64b7f7bef11264a9f5970aaa66e8e9e4d691a3
+* https://github.com/hydrogen-music/hydrogen/pull/509
 
 #### OSC support
 
@@ -58,7 +61,8 @@ See https://github.com/hydrogen-music/hydrogen/issues/265
 
 # Smaller features and improvements
  * Open window indicators
- * Additional ladspa search path: ~.hydrogen/data/plugins
+ * Additional LADSPA search path: ~.hydrogen/data/plugins
+ * removes h2synth - see https://github.com/hydrogen-music/hydrogen/commit/0f7e4996fdc99bfdb27d543d42a1bfb9ebec317e and https://github.com/hydrogen-music/hydrogen/commit/2eaa8194828e74c0633508279d0a6251e2e45f0d
 
 
 # Updates/fixes
@@ -115,8 +119,9 @@ See: https://github.com/hydrogen-music/hydrogen/issues/297
 See : https://github.com/hydrogen-music/hydrogen/pull/488
 
 
-# Translations
+# GUI Translations
 
-* French, Spanish, and Serbian, translations updated
-* new translation in Ukrainian
+* French (Olivier "trebmuh" Humbert), Spanish (Daryl Hanlon), Serbian (Jay Alexander Fleming), German (theGreatWhiteShark) translations updated
+* new translation in Ukrainian (Олександр "lxlalexlxl" Пилипчук)
+* fixes a bug which was leaving appart the Canadian translation
 
