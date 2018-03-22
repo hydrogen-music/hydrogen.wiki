@@ -63,6 +63,7 @@ See https://github.com/hydrogen-music/hydrogen/issues/265
  * Open window indicators
  * Additional LADSPA search path: ~.hydrogen/data/plugins
  * removes h2synth - see https://github.com/hydrogen-music/hydrogen/commit/0f7e4996fdc99bfdb27d543d42a1bfb9ebec317e and https://github.com/hydrogen-music/hydrogen/commit/2eaa8194828e74c0633508279d0a6251e2e45f0d
+ * the _Tag editor / director_ has been reworked and a few bugs have been fixed
 
 
 # Updates/fixes
