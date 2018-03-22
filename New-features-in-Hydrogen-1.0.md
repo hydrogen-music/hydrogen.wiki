@@ -144,7 +144,9 @@ See : https://github.com/hydrogen-music/hydrogen/pull/488
 * Serbian (Jay Alexander Fleming),
 * German (theGreatWhiteShark).
 
+### new translation
+* Ukrainian (Олександр "lxlalexlxl" Пилипчук)
+
 ### misc
-* new translation in Ukrainian (Олександр "lxlalexlxl" Пилипчук)
 * fixes a bug which was leaving apart the Canadian translation
 
