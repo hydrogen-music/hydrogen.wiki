@@ -119,9 +119,15 @@ See: https://github.com/hydrogen-music/hydrogen/issues/297
 See : https://github.com/hydrogen-music/hydrogen/pull/488
 
 
-# GUI Translations
+# GUI translations
 
-* French (Olivier "trebmuh" Humbert), Spanish (Daryl Hanlon), Serbian (Jay Alexander Fleming), German (theGreatWhiteShark) translations updated
+### translations updates
+* French (Olivier "trebmuh" Humbert),
+* Spanish (Daryl Hanlon),
+* Serbian (Jay Alexander Fleming),
+* German (theGreatWhiteShark).
+
+### misc
 * new translation in Ukrainian (Олександр "lxlalexlxl" Пилипчук)
 * fixes a bug which was leaving appart the Canadian translation
 
