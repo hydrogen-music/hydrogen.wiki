@@ -2,6 +2,14 @@ The development of Hydrogen 1.0 has started the 6th of November 2016.
 
 # NEW FEATURES
 
+#### New default kit
+
+Hydrogen switched from GMkit to the new GMRockKit as a default drumkit.
+
+See:
+* https://github.com/hydrogen-music/hydrogen/pull/548
+* https://github.com/hydrogen-music/hydrogen/commit/07b7c6a9f7854fb2f1d93100e0e3e0f904ffa1f0
+
 #### Support for QT5
 
 Hydrogen uses now QT5 by default.
