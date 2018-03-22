@@ -80,6 +80,10 @@ See https://github.com/hydrogen-music/hydrogen/issues/265
 See: https://github.com/hydrogen-music/hydrogen/issues/478
 
 
+#### Crashes when using rubberband
+See: https://github.com/hydrogen-music/hydrogen/issues/474
+
+
 #### Allow more space for translated strings
 
 See:
