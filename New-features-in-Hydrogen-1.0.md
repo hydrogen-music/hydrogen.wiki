@@ -72,68 +72,23 @@ See https://github.com/hydrogen-music/hydrogen/issues/265
  * Additional LADSPA search path: ~.hydrogen/data/plugins
  * removes h2synth - see https://github.com/hydrogen-music/hydrogen/commit/0f7e4996fdc99bfdb27d543d42a1bfb9ebec317e and https://github.com/hydrogen-music/hydrogen/commit/2eaa8194828e74c0633508279d0a6251e2e45f0d
  * the _Tag editor / director_ has been reworked and a few bugs have been fixed
+ * the playlists can now be saved with a relative PATH, an option (between relative and full path) is available ine the preference window) - see https://github.com/hydrogen-music/hydrogen/issues/362
 
 
 # Updates/fixes
 
-#### Crashes when dragging an instrument
-See: https://github.com/hydrogen-music/hydrogen/issues/478
-
-
-#### Crashes when using rubberband
-See: https://github.com/hydrogen-music/hydrogen/issues/474
-
-
-#### Allow more space for translated strings
-
-See:
-* https://github.com/hydrogen-music/hydrogen/pull/431
-* https://github.com/hydrogen-music/hydrogen/pull/446
-* https://github.com/hydrogen-music/hydrogen/issues/397
-
-#### Fix for the triplet position
-
-See:
-* https://github.com/hydrogen-music/hydrogen/pull/403
-* https://github.com/hydrogen-music/hydrogen/pull/434
-* https://github.com/hydrogen-music/hydrogen/issues/366
-
-#### Fix for the MIDI note number
-
-See:
-* https://github.com/hydrogen-music/hydrogen/issues/307
-* https://github.com/hydrogen-music/hydrogen/pull/450
-* https://github.com/hydrogen-music/hydrogen/issues/484
-
-#### NSM fix for session with no-ASCII characters
-
-See: https://github.com/hydrogen-music/hydrogen/issues/420
-
-#### NetBSD fix
-
-See: https://github.com/hydrogen-music/hydrogen/pull/444
-
-#### Use variable velocity when playing sample when clicking on instrument list
-
-See: https://github.com/hydrogen-music/hydrogen/pull/360
-
-#### Small issues with exporting to WAV as separate tracks
-
-See: https://github.com/hydrogen-music/hydrogen/issues/462
-
-#### Fixes for the Export dialog
-
-See:
-* https://github.com/hydrogen-music/hydrogen/issues/465 
-* https://github.com/hydrogen-music/hydrogen/issues/468
-
-#### a part of the screen is blacked when starting hydrogen
-
-See: https://github.com/hydrogen-music/hydrogen/issues/297
-
-#### MacOS : use CoreMIDI driver to send outcoming MIDI messages
-
-See : https://github.com/hydrogen-music/hydrogen/pull/488
+* Crashes when dragging an instrument - see: https://github.com/hydrogen-music/hydrogen/issues/478
+* Crashes when using rubberband - see: https://github.com/hydrogen-music/hydrogen/issues/474
+* Fix for the triplet position - see: https://github.com/hydrogen-music/hydrogen/pull/403, https://github.com/hydrogen-music/hydrogen/pull/434, and https://github.com/hydrogen-music/hydrogen/issues/366
+* Fix for the MIDI note number - see: https://github.com/hydrogen-music/hydrogen/issues/307, https://github.com/hydrogen-music/hydrogen/pull/450, and https://github.com/hydrogen-music/hydrogen/issues/484
+* NSM fix for session with no-ASCII characters - see: https://github.com/hydrogen-music/hydrogen/issues/420
+* NetBSD fix - see: https://github.com/hydrogen-music/hydrogen/pull/444
+* Use variable velocity when playing sample when clicking on instrument list - see: https://github.com/hydrogen-music/hydrogen/pull/360
+* Small issues with exporting to WAV as separate tracks - see: https://github.com/hydrogen-music/hydrogen/issues/462
+* Fixes for the Export dialog - https://github.com/hydrogen-music/hydrogen/issues/465, and https://github.com/hydrogen-music/hydrogen/issues/468
+* a part of the screen is blacked when starting hydrogen - see: https://github.com/hydrogen-music/hydrogen/issues/297
+* MacOS : use CoreMIDI driver to send outcoming MIDI messages - see : https://github.com/hydrogen-music/hydrogen/pull/488
+* instrument volume not saved - see: https://github.com/hydrogen-music/hydrogen/issues/337
 
 
 # GUI translations
@@ -149,4 +104,4 @@ See : https://github.com/hydrogen-music/hydrogen/pull/488
 
 ### misc
 * fixes a bug which was leaving apart the Canadian translation
-
+* allow more space for translated strings - see: https://github.com/hydrogen-music/hydrogen/pull/431, https://github.com/hydrogen-music/hydrogen/pull/446, and https://github.com/hydrogen-music/hydrogen/issues/397
