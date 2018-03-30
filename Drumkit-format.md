@@ -145,3 +145,7 @@ Example: You have a folder called "drumkit_name" which holds all your files. Now
 
 </drumkit_info>
 ```
+
+
+### Misc
+Read at [this thread](https://github.com/hydrogen-music/hydrogen/issues/212) which contains some information about the drumkit format.
