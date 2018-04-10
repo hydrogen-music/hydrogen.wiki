@@ -99,7 +99,7 @@ See https://github.com/hydrogen-music/hydrogen/issues/265
 * Serbian (Jay Alexander Fleming),
 * German (theGreatWhiteShark).
 
-### new translation
+### new translations
 * Ukrainian (Олександр "lxlalexlxl" Пилипчук)
 * Portuguese from Brazil (heitor)
 
