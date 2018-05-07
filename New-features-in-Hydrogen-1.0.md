@@ -101,7 +101,7 @@ See https://github.com/hydrogen-music/hydrogen/issues/265
 
 ### new translations
 * Ukrainian (Олександр "lxlalexlxl" Пилипчук)
-* Portuguese from Brazil (heitor)
+* Portuguese from Brazil (Heitor da Rocha)
 
 ### misc
 * fixes a bug which was leaving apart the Canadian translation
