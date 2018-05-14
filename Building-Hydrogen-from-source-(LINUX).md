@@ -52,7 +52,7 @@ This is just an example for debian based systems. The package names may vary for
 
 **1.2 H2 v 1.x.x and up (uses QT5 iso QT4):**
 
-    apt-get install qt5-default libqt5xmlpatterns5-dev 
+    apt install qtbase5-dev qtbase5-dev-tools qttools5-dev qttools5-dev-tools libqt5xmlpatterns5-dev
 
 
 **2. Get the sourcecode:**
