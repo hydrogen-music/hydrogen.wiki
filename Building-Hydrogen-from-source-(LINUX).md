@@ -5,12 +5,12 @@ These are the instructions for compiling the Hydrogen versions 0.9.6 & 0.9.7 (al
 
 ### Required libraries
 
-    QT4		: libqt4-dev
+    QT4	: libqt4-dev
     ALSA	: libasound-dev
     SndFile	: libsndfile-dev
     JACK	: libjack-dev
     LRDF	: liblrdf-dev
-    TAR	 	: libtar-dev
+    TAR	: libtar-dev
     LASH	: liblash-dev
     ZLIB	: zlib1g-dev
 
