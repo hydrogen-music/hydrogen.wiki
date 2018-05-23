@@ -61,6 +61,12 @@ This wiki page was created to list the complete midi behaviour of H2 and address
 - same as setup C, but with these modifications :
 - replace the 'dot-note' with a 'bar-note' with a duration if 1/32th note
 
+### Test setup E : 
+- create a song with 1 pattern (song mode, not looped)
+- use a long sample (crash works fine)
+- place a dot on beat 1, and a second dot on beat 2 
+  > it is important that 'dot 2' is placed right after dot 1 so dot 2 can 'choke' the first dot
+
 ***
 
 ## Testcases
@@ -211,6 +217,25 @@ none
 
 **Possible issues:**
 none
+
+***
+### Test 6 : test 'auto stop note' function
+Hit play.  the song (containing only 1 pattern) plays and stops at the end of the song.
+
+**MIDI output (Setup E)**
+```
+1)     0: 80 24 00 note off (channel  0): pitch  36, velocity   0
+```
+
+***Remarks:***
+none
+
+**Possible issues:**
+none
+
+
+- testing 'auto stop note' function
+
 
 ***
 # Use cases
