@@ -8,12 +8,14 @@ This wiki page was created to list the complete midi behaviour of H2 and address
 * [Test Setup B - 'bar-note' on the Kick](#test-setup-b-)
 * [Test Setup C - 'dot-note' on empty instrument](#test-setup-c-)
 * [Test Setup D - 'bar-note' on empty instrument](#test-setup-d-)
+* [Test Setup E - 'auto-stop-note' test](#test-setup-e-)
 2) [Test Cases](#testcases)
 * [Test 1 - 'stop'](#test-1--hit-stop)
 * [Test 2 - 'play'](#test-2--hit-play)
 * [Test 3 - 'play/stop'](#test-3--playpauze)
 * [Test 4 - place 'dot-note'](#test-4--place-dot-note)
 * [Test 5 - F12](#test-5--hit-f12)
+* [Test 6 - 'auto stop note'](#test-6--test--auto-stop-note--function
 
 
 ### How it should work : 
@@ -66,6 +68,9 @@ This wiki page was created to list the complete midi behaviour of H2 and address
 - use a long sample (crash works fine)
 - place a dot on beat 1, and a second dot on beat 2 
   > it is important that 'dot 2' is placed right after dot 1 so dot 2 can 'choke' the first dot
+  > using 'piano roll editor' you can change the pitch of the second dot.  
+    that makes it easier to hear the difference between the 2 notes.  also make the pitch of dot1 higher than dot 2.
+    this ensures that the second note is longer than the first
 
 ***
 
@@ -224,18 +229,28 @@ Hit play.  the song (containing only 1 pattern) plays and stops at the end of th
 
 **MIDI output (Setup E)**
 ```
-1)     0: 80 24 00 note off (channel  0): pitch  36, velocity   0
+1)       : 80 19 00 note off (channel  0): pitch  25, velocity   0
+2)     +1: 90 19 65 note on  (channel  0): pitch  25, velocity 101
+3)  +5375: 80 18 00 note off (channel  0): pitch  24, velocity   0
+4)     +1: 90 18 65 note on  (channel  0): pitch  24, velocity 101
+5) +93695: 80 19 00 note off (channel  0): pitch  25, velocity   0
+6) +11520: 80 18 00 note off (channel  0): pitch  24, velocity   0
+7) +61952: 80 31 00 note off (channel  0): pitch  49, velocity   0
 ```
 
 ***Remarks:***
-none
+- dot note 1 = pitch 25, dot note 2 = pitch 24
+- message 1 and 2 are sent out simultaneously when you hit play
+- message 3 and 4 are sent out simultaneously when dot note 2 is played
+- message 5 = dot note 1 end
+- message 6 = dot note 2 end
+- message 7 = song end
 
 **Possible issues:**
-none
-
-
-- testing 'auto stop note' function
-
+- there is no difference in output if you check 'auto stop note' or not
+- expected is to see a note off for dot note 1 when dot note 2 is played > this is not the case
+  (or simply a 'mute all' on that midi channel just before a new note is played to ensure that 
+   all samples stop playing)
 
 ***
 # Use cases
