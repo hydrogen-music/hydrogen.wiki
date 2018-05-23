@@ -15,7 +15,7 @@ This wiki page was created to list the complete midi behaviour of H2 and address
 * [Test 3 - 'play/stop'](#test-3--playpauze)
 * [Test 4 - place 'dot-note'](#test-4--place-dot-note)
 * [Test 5 - F12](#test-5--hit-f12)
-* [Test 6 - 'auto stop note'](#test-6--test--auto-stop-note--function
+* [Test 6 - 'auto stop note'](#test-6--test--auto-stop-note--function)
 
 
 ### How it should work : 
