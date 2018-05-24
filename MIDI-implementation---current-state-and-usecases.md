@@ -67,7 +67,8 @@ This wiki page was created to list the complete midi behaviour of H2 and address
 - create a song with 1 pattern (song mode, not looped)
 - use a long sample (crash works fine)
 - place a dot on beat 1, and a second dot on beat 2 
-* it is important that 'dot 2' is placed right after dot 1 so dot 2 can 'choke' the first dotusing 'piano roll editor' you can change the pitch of the second dot.  This makes it easier to hear the difference between the 2 notes.  
+* it is important that 'dot 2' is placed right after dot 1 so dot 2 can 'choke' the first dot
+* using 'piano roll editor' you can change the pitch of the second dot.  This makes it easier to hear the difference between the 2 notes.  
 * Also make the pitch of dot1 higher than dot 2.  This ensures that the second note is longer than the first
 
 ***
