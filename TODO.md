@@ -6,3 +6,4 @@
 * clean up Preferences (use XMLDoc:: )
 * kill LocalFileMng
 * audit src/core/src/basics/ (meth_machine methMachine ?) set some documentation
+* #629, #364, #627
