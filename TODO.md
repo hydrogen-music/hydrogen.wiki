@@ -6,4 +6,7 @@
 * clean up Preferences (use XMLDoc:: )
 * kill LocalFileMng
 * audit src/core/src/basics/ (meth_machine methMachine ?) set some documentation
+* /usr/share/hydrogen/data/ -> /usr/share/hydrogen/
+* .hydrogen/ -> ~/.config/hydrogen.conf and ~/.local/hydrogen/
+* drumkit_pattern.xsd -> pattern.xsd
 * #629, #364, #627, #482
