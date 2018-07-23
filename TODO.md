@@ -9,4 +9,4 @@
 * /usr/share/hydrogen/data/ -> /usr/share/hydrogen/
 * .hydrogen/ -> ~/.config/hydrogen.conf and ~/.local/hydrogen/
 * drumkit_pattern.xsd -> pattern.xsd
-* #629, #364, #627, #482
+* #629, #364, #627, #482, #632
