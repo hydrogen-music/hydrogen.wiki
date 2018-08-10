@@ -4,7 +4,7 @@
 * kill SongReader (Song:: uses XMLDoc::, Pattern:: … )
 * clean up Playlist (singleton, really ?)
 * clean up Preferences (use XMLDoc:: )
-* kill LocalFileMng
+* kill LocalFileMng (#357)
 * audit src/core/src/basics/ (meth_machine methMachine ?) set some documentation
 * /usr/share/hydrogen/data/ -> /usr/share/hydrogen/
 * .hydrogen/ -> ~/.config/hydrogen.conf and ~/.local/hydrogen/
