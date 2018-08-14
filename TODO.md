@@ -8,5 +8,6 @@
 * audit src/core/src/basics/ (meth_machine methMachine ?) set some documentation
 * /usr/share/hydrogen/data/ -> /usr/share/hydrogen/
 * .hydrogen/ -> ~/.config/hydrogen.conf and ~/.local/hydrogen/
+  (https://www.reddit.com/r/linux/comments/971m0z/im_tired_of_folders_littering_my_home_directory)
 * drumkit_pattern.xsd -> pattern.xsd
 * #629, #364, #627, #482, #632, #535, #547
