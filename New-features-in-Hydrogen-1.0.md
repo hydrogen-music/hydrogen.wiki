@@ -97,7 +97,8 @@ See https://github.com/hydrogen-music/hydrogen/issues/265
 * French (Olivier "trebmuh" Humbert),
 * Spanish (Daryl Hanlon),
 * Serbian (Jay Alexander Fleming),
-* German (theGreatWhiteShark).
+* German (theGreatWhiteShark),
+* Greek (nikoss).
 
 ### new translations
 * Ukrainian (Олександр "lxlalexlxl" Пилипчук)
