@@ -1,5 +1,8 @@
 ## Howto build Hydrogen on Mac OS X
 
+**You'll will find [here](https://github.com/hydrogen-music/hydrogen/issues/657) infromation needed to build Hydrogen using [Homebrew](https://brew.sh)** (macOS Sierra 10.12.6, Sept 2018).
+
+
 Building Hydrogen on osx is not difficult, since all depended libraries can be compiled without problems on OS X.
 
 We recommend to build all dependencies via [MacPorts](http://www.macports.org/install.php) or [Fink](http://finkproject.org/), and build hydrogen afterwards on your own.
