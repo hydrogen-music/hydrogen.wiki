@@ -1,5 +1,7 @@
 This wiki page was created to list the complete midi behaviour of H2 and address the questions found in https://github.com/hydrogen-music/hydrogen/issues/63
 
+_Note that the MIDI-related feature-requests/bugs/... can be listed with the [MIDI related label](https://github.com/hydrogen-music/hydrogen/labels/MIDI%20related)._
+
 ## **Table of content**
 
 ### Testing the current implementation : 
