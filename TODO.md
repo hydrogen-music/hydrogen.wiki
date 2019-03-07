@@ -11,6 +11,7 @@
   (https://www.reddit.com/r/linux/comments/971m0z/im_tired_of_folders_littering_my_home_directory
    https://wiki.archlinux.org/index.php/XDG_Base_Directory_support)
 * drumkit_pattern.xsd -> pattern.xsd
+* midi output on-off instead of off-on-off #411 (use aseqdump)
 * #364, #627, #482, #535, #547
 * ADRS
     * ADSR should be set using a visual gui based on the SampleEditor
