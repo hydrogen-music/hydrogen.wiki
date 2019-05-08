@@ -1,35 +1,25 @@
-## Howto build Hydrogen on Mac OS X
+## Howto build Hydrogen on macOS
 
-**You'll will find [here](https://github.com/hydrogen-music/hydrogen/issues/657) infromation needed to build Hydrogen using [Homebrew](https://brew.sh)** (macOS Sierra 10.12.6, Sept 2018).
+**You'll will find [here](https://github.com/hydrogen-music/hydrogen/issues/657) information needed to build Hydrogen using [Homebrew](https://brew.sh)** (macOS Sierra 10.12.6, Sept 2018).
 
 
-Building Hydrogen on osx is not difficult, since all depended libraries can be compiled without problems on OS X.
+Building Hydrogen on macOS is not difficult, since all depended libraries can be compiled without problems on macOS.
 
-We recommend to build all dependencies via [MacPorts](http://www.macports.org/install.php) or [Fink](http://finkproject.org/), and build hydrogen afterwards on your own.
+We recommend to build all dependencies via [MacPorts](https://www.macports.org/install.php) or [Fink](http://finkproject.org/), and build hydrogen afterwards on your own.
 
-The following instructions are based on MacPorts and were tested with OS X Yosemite (10.10). 
+The following instructions are based on MacPorts and were tested with macOS Mojave (10.14). 
 
-**1)** Install the MacOSX XCode Developer tools for your system (https://developer.apple.com/xcode/downloads/). Be sure to choose Unix tools as well when installing.
+**1)** Install the macOS XCode Developer tools for your system (https://developer.apple.com/xcode/downloads/). Also install the command line tools.
 
-**2)** Download and install MacPorts from http://www.macports.org/install.php
+    xcode-select --install
 
-**3)** Open a terminal and install hydrogen with `sudo port install hydrogen` (sudo will ask for your administrative password). At the moment [2015-03-21] the macports build of hydrogen is outdated, so compilation will fail. But now you got all necessary stuff...
+**2)** Download and install MacPorts from https://www.macports.org/install.php
 
-**4)** Download the Hydrogen sources from git:
+**3)** Open a terminal and install hydrogen with `sudo port install hydrogen` (sudo will ask for your administrative password). 
 
-    $ git clone https://github.com/hydrogen-music/hydrogen.git
-
-**5)** Make sure that cmake is installed:
-
-    $ sudo port install cmake
-
-**6)** Go to the root folder of the git repository. Now start the build process:
-
-    $ ./build.sh m
-
-**7)** After the build has finished, there should be now a hydrogen application bundle at the root level of your directory. You can start hydrogen by double-clicking the file. If you want to use the command line, you can start hydrogen with: 
+**4)** After the build has finished, there should be now a hydrogen application bundle located at /Applications/Macports. You can start hydrogen by double-clicking the file. If you want to use the command line, you can start hydrogen with: 
     
-    $ ./hydrogen.app/Contents/MacOS/hydrogen
+    $ /Applications/Macports/hydrogen.app/Contents/MacOS/hydrogen
 
 ***
 ### ! WARNING : the following content of this page is out of date. It is only here for archival..
