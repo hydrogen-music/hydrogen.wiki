@@ -17,7 +17,7 @@ The following instructions are based on MacPorts and were tested with macOS Moja
 
 **3)** Open a terminal and install hydrogen with `sudo port install hydrogen` (sudo will ask for your administrative password). 
 
-By default Hydrogen on Mac does not come with [Jack](http://jackaudio.org/).
+By default Hydrogen on Mac does not support [Jack](http://jackaudio.org/).
 
 If you wish to enable it, install Hydrogen with:
 
