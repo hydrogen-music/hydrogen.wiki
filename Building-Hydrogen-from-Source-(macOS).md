@@ -1,6 +1,7 @@
 When it comes to macOS the term *building* is a little bit ambiguous. It can refer to either configuring, compiling, and installing the software on your own or to ask a package management programme, like [MacPorts](https://macports.org/), [Homebrew](https://brew.sh/), or [Fink](http://www.finkproject.org/), to perform all of this steps for you. The latter, which will be called *installing* from now on, is much faster and convenient but, on the other hand, does not allow you access the most recent, cutting edge versions of Hydrogen.
 
-## How to install Hydrogen on macOS (tested on macOS Mojave (10.14))
+## How to install Hydrogen on macOS
+[Tested on macOS Mojave (10.14)]
 
 1. Install the macOS XCode Developer tools for your system (https://developer.apple.com/xcode/downloads/) as well as the corresponding the command line tools. This step sets up various compilers and language supports in macOS necessart for your package management software to compile the Hydrogen source code and all its dependencies.
 
@@ -10,7 +11,7 @@ xcode-select --install
 
 2. Download and install your favorite package managing programme. If you have no horse this race (yet), we would recommend using [MacPorts](https://www.macports.org/install.php).
 
-3. Open a terminal and install Hydrogen (sudo will ask for your administrative password) with **MacPorts**
+3. Open a terminal and install Hydrogen (sudo will ask for your administrative password) with **MacPorts** (installs version 1.0.0-beta1)
 
 ``` bash
 sudo port install hydrogen
@@ -46,6 +47,120 @@ After the build has finished there should be now a Hydrogen application bundle l
 ``` bash
 $ /Applications/Macports/hydrogen.app/Contents/MacOS/hydrogen
 ```
+
+## How to build Hydrogen from source
+
+Another option is to retrieve the source code from Github and build Hydrogen on your own. The configuration and building itself is straight forward and will be outlined in the next lines of code. But in order to do so you have to ensure **all dependencies have to be installed beforehand**. This will topic will be covered in the next sections.
+
+``` bash
+git clone https://github.com/hydrogen-music/hydrogen.git
+cd hydrogen
+mkdir build
+cd build
+cmake ..
+make
+```
+
+If you intend to get involved in the development of Hydrogen, we would recommend you to use the `build.sh` script for more convenience (see [INSTALL.md](https://github.com/hydrogen-music/hydrogen/blob/master/INSTALL.md)).
+
+### Installing all required dependencies
+
+Unfortunately we do not have a dedicated Mac expert in our team right now and can only provide setups for selected versions of OSX using selected package managers. If you feel suited for this task, just edit/fix this wiki page and empower other Mac users to run the latest Hydrogen versions as well.
+
+Please note that these different options are not mutually exclusive. It's probably worth trying some of them if you have problems with the build process.
+
+#### macOS Mojave 10.14 with MacPorts
+
+For macOS 10.14 this version is the only one the author was able to get running.
+
+``` bash
+sudo port install cmake libsndfile jack cppunit libarchive qwt-qt5 qt5-qtxmlpatterns liblo liblrdf rubberband
+
+cmake ..
+make
+```
+
+#### macOS Sierra 10.12.6 with Homebrew
+
+(Contributed via [#657](https://github.com/hydrogen-music/hydrogen/issues/657))
+
+``` bash
+brew install cmake
+brew install jack
+brew install tar
+brew install libtar
+brew install libarchive
+brew install libsndfile
+brew install qt
+
+export Qt5XmlPatterns_DIR=/usr/local/opt/qt/lib/cmake/Qt5XmlPatterns
+export Qt5Xml_DIR=/usr/local/opt/qt/lib/cmake/Qt5Xml
+export Qt5Widgets_DIR=/usr/local/opt/qt/lib/cmake/Qt5Widgets
+export Qt5LinguistTools_DIR=/usr/local/opt/qt/lib/cmake/Qt5LinguistTools
+export LIBSNDFILE_PATH=/usr/local/opt/libsndfile/include
+export CMAKE_OSX_SYSROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk
+export SDKROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk
+export PATH="/usr/local/Cellar/jack/0.125.0_2/bin:/usr/local/opt/libarchive/bin:/usr/local/opt/libsndfile/include:$PATH"
+export LIBARCHIVE_INCLUDE_DIRS=/usr/local/opt/libarchive/lib/pkgconfig:/usr/local/opt/libarchive/lib:/usr/local/opt/libarchive/include
+
+./build.sh r && ./build.sh m
+```
+
+At this point failures to compile,
+
+> ./src/core/include/hydrogen/basics/sample.h:27:10: fatal error: 'sndfile.h' file not found
+
+So:
+
+``` bash
+cp /usr/local/opt/libsndfile/include/sndfile.hh ./src/core/include/hydrogen/sndfile.hh
+cp /usr/local/opt/libsndfile/include/sndfile.h ./src/core/include/hydrogen/sndfile.h
+
+vi ./src/core/include/hydrogen/basics/sample.h # change include
+#include <hydrogen/sndfile.h>
+:wq
+```
+
+At this point still fails to compile,
+
+``` bash
+./build.sh m
+```
+> ./src/core/include/hydrogen/IO/JackAudioDriver.h:34:10: fatal error: 'jack/jack.h' file not found
+
+So:
+
+``` bash
+vi ./build/CMakeCache.txt # and change these:
+PC_JACK_jack_INCLUDEDIR:INTERNAL=/usr/local/Cellar/jack/0.125.0_2/include
+PC_JACK_jack_LIBDIR:INTERNAL=/usr/local/Cellar/jack/0.125.0_2/lib
+:wq
+
+vi ./build/src/gui/CMakeFiles/hydrogen.dir/flags.make # and add missing jack include
+CXX_INCLUDES = -I/usr/local/Cellar/jack/0.125.0_2/include  #...
+:wq
+```
+
+Finally this worked:
+
+``` bash
+./build.sh m
+open hydrogen.app
+```
+
+### macOS 10.10 using Homebrew
+
+``` bash
+sudo ln -s /usr/local /opt/local
+brew update
+brew install qt5 libarchive libsndfile jack pulseaudio cppunit
+export CMAKE_PREFIX_PATH="$(brew --prefix qt5)"
+export PKG_CONFIG_PATH="$(brew --prefix libarchive)/lib/pkgconfig"
+mkdir build && cd build && cmake -DWANT_LASH=1 -DWANT_LRDF=1 -DWANT_RUBBERBAND=1 .. && make
+```
+
+For reference you might also take a look into the older versions of this page:
+
 ***
 ### ! WARNING : the following content of this page is out of date. It is only here for archival..
 ***
