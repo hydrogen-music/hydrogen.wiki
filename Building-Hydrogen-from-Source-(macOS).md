@@ -1,32 +1,51 @@
-## Howto build Hydrogen on macOS
+When it comes to macOS the term *building* is a little bit ambiguous. It can refer to either configuring, compiling, and installing the software on your own or to ask a package management programme, like [MacPorts](https://macports.org/), [Homebrew](https://brew.sh/), or [Fink](http://www.finkproject.org/), to perform all of this steps for you. The latter, which will be called *installing* from now on, is much faster and convenient but, on the other hand, does not allow you access the most recent, cutting edge versions of Hydrogen.
 
-**You'll will find [here](https://github.com/hydrogen-music/hydrogen/issues/657) information needed to build Hydrogen using [Homebrew](https://brew.sh)** (macOS Sierra 10.12.6, Sept 2018).
+## How to install Hydrogen on macOS (tested on macOS Mojave (10.14))
 
+1. Install the macOS XCode Developer tools for your system (https://developer.apple.com/xcode/downloads/) as well as the corresponding the command line tools. This step sets up various compilers and language supports in macOS necessart for your package management software to compile the Hydrogen source code and all its dependencies.
 
-Building Hydrogen on macOS is not difficult, since all depended libraries can be compiled without problems on macOS.
+``` bash
+xcode-select --install
+```
 
-We recommend to build all dependencies via [MacPorts](https://www.macports.org/install.php) or [Fink](http://finkproject.org/), and build hydrogen afterwards on your own.
+2. Download and install your favorite package managing programme. If you have no horse this race (yet), we would recommend using [MacPorts](https://www.macports.org/install.php).
 
-The following instructions are based on MacPorts and were tested with macOS Mojave (10.14). 
+3. Open a terminal and install Hydrogen (sudo will ask for your administrative password) with **MacPorts**
 
-**1)** Install the macOS XCode Developer tools for your system (https://developer.apple.com/xcode/downloads/). Also install the command line tools.
+``` bash
+sudo port install hydrogen
+```
 
-    xcode-select --install
+or **Homebrew**
 
-**2)** Download and install MacPorts from https://www.macports.org/install.php
+``` bash
+brew install hydrogen
+```
 
-**3)** Open a terminal and install hydrogen with `sudo port install hydrogen` (sudo will ask for your administrative password). 
+### Further options
 
-By default Hydrogen on Mac does not support [Jack](http://jackaudio.org/).
+With **MacPorts** you also have some additional *variants* [available](https://github.com/macports/macports-ports/blob/master/audio/hydrogen/Portfile). They compile the source code with some further libraries and enable additional features (but also use up a little bit more storage on your hard drive).
 
-If you wish to enable it, install Hydrogen with:
+Enable debugging in the resulting binary:
+``` bash
+sudo port install hydrogen +debug
+```
+Enable support for the [JACK audio server](http://jackaudio.org/):
+``` bash
+sudo port install hydrogen +jack
+```
+Enable support for manipulating the RDF files describing LADSPA plugins. Note, this will only take effect if LADSPA support is properly installed on your system.
 
-`sudo port install hydrogen +jack`
+``` bash
+sudo port install hydrogen +lrdf
+```
 
-**4)** After the build has finished, there should be now a hydrogen application bundle located at /Applications/Macports. You can start hydrogen by double-clicking the file. If you want to use the command line, you can start hydrogen with: 
-    
-    $ /Applications/Macports/hydrogen.app/Contents/MacOS/hydrogen
+### Starting Hydrogen
 
+After the build has finished there should be now a Hydrogen application bundle located at e.g /Applications/Macports. You can start Hydrogen by double-clicking the file. If you want to use the command line, start it using 
+``` bash
+$ /Applications/Macports/hydrogen.app/Contents/MacOS/hydrogen
+```
 ***
 ### ! WARNING : the following content of this page is out of date. It is only here for archival..
 ***
