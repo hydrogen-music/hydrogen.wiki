@@ -80,6 +80,37 @@ cmake ..
 make
 ```
 
+#### MacOS Catalina 10.15.4 with Homebrew (update to Sierra instructions below)
+
+**Still partly broken!** (Could not build with `CoreAudio` and `CoreMIDI` support)
+
+The H2 binary doesn't seem to work with `JACK2` and `qjackctl` if these are installed from the "official" binaries. See [#840](https://github.com/hydrogen-music/hydrogen/issues/840) for the encountered problem.
+
+Therefore, it appears necessary to build all three (`hydrogen`, `jackd` (JACK2) and `qjackctl`) from source.
+Proceed in this order (2 is optional but highly useful):
+1. build `jackd` from [source](https://github.com/jackaudio/jack2/releases/download/v1.9.14/v1.9.14.tar.gz)
+  (Building `jack` was relatively straightforward, just clone and execute `./waf configure` and `./waf build`. I had to install `aften` before it worked with `brew install aften`, generally just check your prerequisites according to any warnings from `./waf configure`.)
+2. build `qjackctl` from [source](https://github.com/rncbc/qjackctl) (see [here](https://github.com/rncbc/qjackctl/wiki/Build-from-source))
+3. build `hydrogen`
+
+Building `hydrogen` as described below for "Sierra" works mostly, but needs some tweaks (at least for me):
+
+The paths for building can be included in `build.sh` (somewhere near the top) for convenience, please be sure to modify for your actual version of `Qt`.
+``` bash
+export Qt5XmlPatterns_DIR=/usr/local/Cellar/qt/5.14.1/lib/cmake/Qt5XmlPatterns
+export Qt5Xml_DIR=/usr/local/Cellar/qt/5.14.1/lib/cmake/Qt5Xml
+export Qt5Widgets_DIR=/usr/local/Cellar/qt/5.14.1/lib/cmake/Qt5Widgets
+export Qt5LinguistTools_DIR=/usr/local/Cellar/qt/5.14.1/lib/cmake/Qt5LinguistTools
+export LIBSNDFILE_PATH=/usr/local/opt/libsndfile/include
+export CMAKE_OSX_SYSROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk
+export SDKROOT=${CMAKE_OSX_SYSROOT}
+export PATH="/usr/local/Cellar/jack/0.125.0_2/bin:/usr/local/opt/libarchive/bin:/usr/local/opt/libsndfile/include:$PATH"
+export LIBARCHIVE_INCLUDE_DIRS=/usr/local/opt/libarchive/lib/pkgconfig:/usr/local/opt/libarchive/lib:/usr/local/opt/libarchive/include
+```
+Continue as per "Sierra" instructions with `./build.sh r && ./build.sh m`, but be sure to update all paths related to your self-built installation of `jack`.
+
+If (like *ppenguin* in [#840](https://github.com/hydrogen-music/hydrogen/issues/840)) your `hydrogen` doesn't have `CoreAudio` you can just connect its audio out channels to e.g. your DAW (like `Ardour`) which takes care of playing it. Through `JackMidi` you can also just use `hydrogen` as a midi-generator and connect its output to a MIDI-in on your DAW and play the MIDI notes on your DAW e.g. using an AU/VST like `MD drummer`.
+
 #### macOS Sierra 10.12.6 with Homebrew
 
 (Contributed via [#657](https://github.com/hydrogen-music/hydrogen/issues/657))
