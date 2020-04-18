@@ -34,7 +34,7 @@ Please let us know if you have any remarks/ideas or if you found incorrect or ou
 
 ### Coding
 *  [Building Hydrogen from source : Linux](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(LINUX))
-*  [Building Hydrogen from source : Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(MAC-OSX))
+*  [Building Hydrogen from Source : macOS](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-Source-(macOS))
 *  [Packaging Hydrogen for Linux](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-LINUX)
 *  [Packaging Hydrogen for Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-MAC-OSX)
 *  [Packaging Hydrogen for Windows](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-Windows)
