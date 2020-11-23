@@ -15,13 +15,11 @@ Please let us know if you have any remarks/ideas or if you found incorrect or ou
 *  [Screen recorders](https://github.com/hydrogen-music/hydrogen/wiki/Screen-recorders)
 *  [How to sync Hydrogen with other apps](https://github.com/hydrogen-music/hydrogen/wiki/Syncing-hydrogen-with-other-applications)
 *  [How to contribute drumkits](https://github.com/hydrogen-music/hydrogen/wiki/Contributing-drumkits)
-
+*  [Externals utilities](https://github.com/hydrogen-music/hydrogen/wiki/extranl-utilities)
 
 ## Press / Reviews
-
 * Linux Journal: [An Introduction to Hydrogen](http://www.linuxjournal.com/article/7846)
 * Softpedia : [5-star rating for Hydrogen](http://www.softpedia.com/reviews/linux/Hydrogen-Review-18300.shtml)
-
 
 ## Development 
 ### General
