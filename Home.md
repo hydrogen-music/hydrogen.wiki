@@ -30,7 +30,7 @@ Please let us know if you have any remarks/ideas or if you found incorrect or ou
 *  [Hydrogen song format](https://github.com/hydrogen-music/hydrogen/wiki/Song-format)
 *  [Hydrogen drumkit format](https://github.com/hydrogen-music/hydrogen/wiki/Drumkit-format)
 *  [Soundlibrary download feature](https://github.com/hydrogen-music/hydrogen/wiki/Soundlibrary-download-feature)
-*  [Distribute your own Sondlibraries via HTTP](https://github.com/hydrogen-music/hydrogen/wiki/Distribute-your-own-Soundlibraries-via-HTTP)
+*  [Distribute your own Soundlibraries via HTTP](https://github.com/hydrogen-music/hydrogen/wiki/Distribute-your-own-Soundlibraries-via-HTTP)
 
 ### Coding
 *  [Building Hydrogen from source : Linux](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(LINUX))
