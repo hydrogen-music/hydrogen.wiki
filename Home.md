@@ -23,7 +23,7 @@ Please let us know if you have any remarks/ideas or if you found incorrect or ou
 * Softpedia : [5-star rating for Hydrogen](http://www.softpedia.com/reviews/linux/Hydrogen-Review-18300.shtml)
 
 
-##Development 
+## Development 
 ### General
 *  [How to report a bug](https://github.com/hydrogen-music/hydrogen/wiki/how-to-report-a-bug)
 *  [Getting involved](https://github.com/hydrogen-music/hydrogen/wiki/Getting-involved)
