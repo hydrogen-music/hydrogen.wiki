@@ -5,4 +5,5 @@ Here is a list of some software/utilities made by other people and related to hy
 * [LSP multi-sampler serie](https://lsp-plug.in/): LV2 plugins that can import a Hydrogen drumkit file (see [this upstream tutorial](https://lsp-plug.in/?page=manuals&section=sampler_import_hydrogen_kit))
 * [dmapconv](http://sourceforge.net/projects/dmapconv/): a hydrogen drumkit.xml to [muse](https://muse-sequencer.github.io/) drum.map converter
 * [dir2hydrogen](https://github.com/freqrush/dir2hydrogen): utility to create a hydrogen drumkit from a directory containing sound samples (see [its website](https://sites.google.com/site/experimentalfrush/installed-apps/dir2hydrogen) too)
-* [hydrogen-drumkit-creator-script](http://audio-and-linux.blogspot.com/2012/04/hydrogen-drumkit-creator-script.html) by @[thijs](https://github.com/thijz): a  Hydrogen drumkit creator script
+* [hydrogen-drumkit-creator-script](http://audio-and-linux.blogspot.com/2012/04/hydrogen-drumkit-creator-script.html) by @[thijs](https://github.com/thijz): a Hydrogen drumkit creator script
+* [LMMS](https://lmms.io/): a DAW, can import Hydrogen song file (menu -> File -> Import, then select "Hydrogen projects (*.h2song)", then select the song to import
