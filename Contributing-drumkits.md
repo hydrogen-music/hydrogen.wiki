@@ -3,7 +3,7 @@ Creating a drumkit
 
 Brian wrote a very nice article about creating hydrogen drumkits in his blog. The method he describes works without editing the drumkit files by hand:
 
- [http://briansbedroom.blogspot.com/2008/05/how-to-make-hydrogen-drumkit_21.html](http://briansbedroom.blogspot.com/2008/05/how-to-make-hydrogen-drumkit_21.html)
+ [https://briansbedroom.org/hydrogen-drum-kits/how-to-make-a-hydrogen-drumkit/](https://briansbedroom.org/hydrogen-drum-kits/how-to-make-a-hydrogen-drumkit/)
 
 Note for the Linux users: you can use gzip to decompress the drumkit files (.h2drumkit)
 
