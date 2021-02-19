@@ -7,3 +7,4 @@ Here is a list of some software/utilities made by other people and related to hy
 * [dir2hydrogen](https://github.com/freqrush/dir2hydrogen): utility to create a hydrogen drumkit from a directory containing sound samples (see [its website](https://sites.google.com/site/experimentalfrush/installed-apps/dir2hydrogen) too)
 * [hydrogen-drumkit-creator-script](http://audio-and-linux.blogspot.com/2012/10/hydrogen-drumkit-creator-script-v5-is.html) by @[thijs](https://github.com/thijz): a Hydrogen drumkit creator script
 * [LMMS](https://lmms.io/): a DAW, can import Hydrogen song file (menu -> File -> Import, then select "Hydrogen projects (*.h2song)", then select the song to import ([click here to see its import code](https://github.com/LMMS/lmms/tree/master/plugins/HydrogenImport))
+* [OSC Hydrogen drummer controller](https://github.com/pprchal/hydropad)
