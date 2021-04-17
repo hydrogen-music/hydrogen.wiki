@@ -1,32 +1,32 @@
 Author information does not include authors for trivial changes (reformattting etc). 
 
-| Filename        | License | Authors |          
-| ------------- |:-------------:| :-------------:| 
-| src/gui/src/SoundLibrary/SoundLibraryDatastructures.cpp |  Empty | Sebastian, Jeremy
-| src/gui/src/FilesystemInfoForm.cpp | Empty | Sebastian
-| src/core/IO/PortaudioDriver.cpp | Empty | Sebastian, Phil, Wolke, Gabriel, Jeremy, Comix
-| src/core/IO/JackMidiDriver.cpp | Empty | Various.. to be checked.
-| src/core/Timehelper.cpp | Empty | Sebastian, Jeremy, Wolke
-| src/core/Helpers/Filesystem.cpp | Empty | Sebastian, Jeremy
-| src/core/Helpers/Legacy.cpp | Empty | Various.. to be checked.
-| src/core/Helpers/Files.cpp | Empty | Sebastian, Jeremy
-| src/core/Helpers/Xml.cpp | Empty | Sebastian, Jeremy
-| src/core/Version.cpp |  Empty | Sebastian, Jeremy
-| src/tests/RubberbandTest.cpp | Empty | Sebastian, Phil, Jeremy
-| src/tests/SampleTest.cpp | Empty | Sebastian, Phil
-| src/tests/Translations.cpp | Empty | Colin
-| src/tests/MidiNoteTest.cpp | Empty | Przemysław
-| src/tests/OscServerTest.cpp | Empty | Phil
-| src/tests/TimeTest.cpp | Empty | Phil
-| src/tests/PatternTest.cpp | Empty | Sebastian (?!)
-| src/tests/main.cpp |  Empty | Przemysław
-| src/tests/NoteTest.cpp | Empty | Przemysław
-| src/tests/TestHelper.cpp | Empty | Przemysław
-| src/tests/AdsrTest.cpp | Empty |
-| src/tests/InstrumentListTest.cpp | Empty |
-| src/tests/CoreActionControllerTest.cpp | Empty |
-| src/tests/FilesystemTest.cpp | Empty |
-| src/tests/XmlTest.cpp |  Empty |
+| Filename        | License | Authors | Solved? |        
+| ------------- |:-------------:| :-------------:| :-------------:| 
+| src/gui/src/SoundLibrary/SoundLibraryDatastructures.cpp |  Empty | Sebastian, Jeremy |
+| src/gui/src/FilesystemInfoForm.cpp | Empty | Sebastian |
+| src/core/IO/PortaudioDriver.cpp | Empty | Sebastian, Phil, Wolke, Gabriel, Jeremy, Comix|
+| src/core/IO/JackMidiDriver.cpp | Empty | Various.. to be checked.|
+| src/core/Timehelper.cpp | Empty | Sebastian, Jeremy, Wolke|
+| src/core/Helpers/Filesystem.cpp | Empty | Sebastian, Jeremy|
+| src/core/Helpers/Legacy.cpp | Empty | Various.. to be checked.|
+| src/core/Helpers/Files.cpp | Empty | Sebastian, Jeremy|
+| src/core/Helpers/Xml.cpp | Empty | Sebastian, Jeremy|
+| src/core/Version.cpp |  Empty | Sebastian, Jeremy|
+| src/tests/RubberbandTest.cpp | Empty | Sebastian, Phil, Jeremy|
+| src/tests/SampleTest.cpp | Empty | Sebastian, Phil|
+| src/tests/Translations.cpp | Empty | Colin|
+| src/tests/MidiNoteTest.cpp | Empty | Przemysław|
+| src/tests/OscServerTest.cpp | Empty | Phil|
+| src/tests/TimeTest.cpp | Empty | Phil|
+| src/tests/PatternTest.cpp | Empty | Sebastian (?!)|
+| src/tests/main.cpp |  Empty | Przemysław|
+| src/tests/NoteTest.cpp | Empty | Przemysław|
+| src/tests/TestHelper.cpp | Empty | Przemysław|
+| src/tests/AdsrTest.cpp | Empty | |
+| src/tests/InstrumentListTest.cpp | Empty | |
+| src/tests/CoreActionControllerTest.cpp | Empty | |
+| src/tests/FilesystemTest.cpp | Empty | |
+| src/tests/XmlTest.cpp |  Empty ||
 
 
 Headers:
@@ -37,7 +37,7 @@ Headers:
 |src/gui/src/UndoActions.h | Empty |
 |src/gui/src/FilesystemInfoForm.h | Empty |
 |src/core/Basics/ExponentialTables.h | Empty |
-|src/core/Nsm.h | [Custom License](https://github.com/hydrogen-music/hydrogen/blob/master/src/core/Nsm.h) |
+|src/core/Nsm.h |~[Custom License](https://github.com/hydrogen-music/hydrogen/blob/master/src/core/Nsm.h)~ ISC License|
 |src/core/IO/JackMidiDriver.h | Empty |
 |src/core/Timehelper.h | Empty |
 |src/core/Helpers/Translations.h | Empty |
