@@ -32,10 +32,10 @@ Author information does not include authors for trivial changes (reformattting e
 Headers:
 | Filename        | License | Authors | Solved? |        
 | ------------- |:-------------:| :-------------:| :-------------:| 
-|src/gui/src/precompiled.h | Empty | |
+|src/gui/src/precompiled.h | Empty | | Does not seem be to be referenced from cmake, can probably be removed
 |src/gui/src/SoundLibrary/SoundLibraryDatastructures.h | Empty | |
-|src/gui/src/UndoActions.h | Empty | |
-|src/gui/src/FilesystemInfoForm.h | Empty ||
+|src/gui/src/UndoActions.h | Empty | Colin, Phil, Sebastian, Jeremy, Przemysław, Aurelien, wolke|
+|src/gui/src/FilesystemInfoForm.h | Empty | Sebastian |
 |src/core/Basics/ExponentialTables.h | Empty ||
 |src/core/Nsm.h |~[Custom License](https://github.com/hydrogen-music/hydrogen/blob/master/src/core/Nsm.h)~ ISC License|   |Yes
 |src/core/IO/JackMidiDriver.h | Empty ||
