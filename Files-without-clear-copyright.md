@@ -12,16 +12,16 @@ Author information does not include authors for trivial changes (reformattting e
 | src/core/Helpers/Files.cpp | Empty | Sebastian, Jeremy
 | src/core/Helpers/Xml.cpp | Empty | Sebastian, Jeremy
 | src/core/Version.cpp |  Empty | Sebastian, Jeremy
-| src/tests/RubberbandTest.cpp | Empty |
-| src/tests/SampleTest.cpp | Empty |
-| src/tests/Translations.cpp | Empty |
-| src/tests/MidiNoteTest.cpp | Empty |
-| src/tests/OscServerTest.cpp | Empty |
-| src/tests/TimeTest.cpp | Empty |
-| src/tests/PatternTest.cpp | Empty |
-| src/tests/main.cpp |  Empty |
-| src/tests/NoteTest.cpp | Empty |
-| src/tests/TestHelper.cpp | Empty |
+| src/tests/RubberbandTest.cpp | Empty | Sebastian, Phil, Jeremy
+| src/tests/SampleTest.cpp | Empty | Sebastian, Phil
+| src/tests/Translations.cpp | Empty | Colin
+| src/tests/MidiNoteTest.cpp | Empty | Przemysław
+| src/tests/OscServerTest.cpp | Empty | Phil
+| src/tests/TimeTest.cpp | Empty | Phil
+| src/tests/PatternTest.cpp | Empty | Sebastian (?!)
+| src/tests/main.cpp |  Empty | Przemysław
+| src/tests/NoteTest.cpp | Empty | Przemysław
+| src/tests/TestHelper.cpp | Empty | Przemysław
 | src/tests/AdsrTest.cpp | Empty |
 | src/tests/InstrumentListTest.cpp | Empty |
 | src/tests/CoreActionControllerTest.cpp | Empty |
