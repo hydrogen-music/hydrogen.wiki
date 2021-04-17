@@ -22,11 +22,11 @@ Author information does not include authors for trivial changes (reformattting e
 | src/tests/main.cpp |  Empty | Przemysław|
 | src/tests/NoteTest.cpp | Empty | Przemysław|
 | src/tests/TestHelper.cpp | Empty | Przemysław|
-| src/tests/AdsrTest.cpp | Empty | |
-| src/tests/InstrumentListTest.cpp | Empty | |
-| src/tests/CoreActionControllerTest.cpp | Empty | |
-| src/tests/FilesystemTest.cpp | Empty | |
-| src/tests/XmlTest.cpp |  Empty ||
+| src/tests/AdsrTest.cpp | Empty | Przemysław |
+| src/tests/InstrumentListTest.cpp | Empty | Przemysław, Sebastian|
+| src/tests/CoreActionControllerTest.cpp | Empty | Phil|
+| src/tests/FilesystemTest.cpp | Empty |Phil |
+| src/tests/XmlTest.cpp |  Empty |Phil, Sebastian, Jeremy |
 
 
 Headers:
