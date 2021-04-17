@@ -1,15 +1,17 @@
+Author information does not include authors for trivial changes (reformattting etc). 
+
 | Filename        | License | Authors |          
 | ------------- |:-------------:| :-------------:| 
-| src/gui/src/SoundLibrary/SoundLibraryDatastructures.cpp |  Empty |
-| src/gui/src/FilesystemInfoForm.cpp | Empty |
-| src/core/IO/PortaudioDriver.cpp | Empty |
-| src/core/IO/JackMidiDriver.cpp | Empty |
-| src/core/Timehelper.cpp | Empty |
-| src/core/Helpers/Filesystem.cpp | Empty |
-| src/core/Helpers/Legacy.cpp | Empty | 
-| src/core/Helpers/Files.cpp | Empty |
-| src/core/Helpers/Xml.cpp | Empty | 
-| src/core/Version.cpp |  Empty | 
+| src/gui/src/SoundLibrary/SoundLibraryDatastructures.cpp |  Empty | Sebastian, Jeremy
+| src/gui/src/FilesystemInfoForm.cpp | Empty | Sebastian
+| src/core/IO/PortaudioDriver.cpp | Empty | Sebastian, Phil, Wolke, Gabriel, Jeremy, Comix
+| src/core/IO/JackMidiDriver.cpp | Empty | Various.. to be checked.
+| src/core/Timehelper.cpp | Empty | Sebastian, Jeremy, Wolke
+| src/core/Helpers/Filesystem.cpp | Empty | Sebastian, Jeremy
+| src/core/Helpers/Legacy.cpp | Empty | Various.. to be checked.
+| src/core/Helpers/Files.cpp | Empty | Sebastian, Jeremy
+| src/core/Helpers/Xml.cpp | Empty | Sebastian, Jeremy
+| src/core/Version.cpp |  Empty | Sebastian, Jeremy
 | src/tests/RubberbandTest.cpp | Empty |
 | src/tests/SampleTest.cpp | Empty |
 | src/tests/Translations.cpp | Empty |
