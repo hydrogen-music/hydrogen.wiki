@@ -30,27 +30,27 @@ Author information does not include authors for trivial changes (reformattting e
 
 
 Headers:
-| Filename        | License | Authors |          
-| ------------- |:-------------:| :-------------:| 
-|src/gui/src/precompiled.h | Empty |
-|src/gui/src/SoundLibrary/SoundLibraryDatastructures.h | Empty |
-|src/gui/src/UndoActions.h | Empty |
-|src/gui/src/FilesystemInfoForm.h | Empty |
-|src/core/Basics/ExponentialTables.h | Empty |
-|src/core/Nsm.h |~[Custom License](https://github.com/hydrogen-music/hydrogen/blob/master/src/core/Nsm.h)~ ISC License|
-|src/core/IO/JackMidiDriver.h | Empty |
-|src/core/Timehelper.h | Empty |
-|src/core/Helpers/Translations.h | Empty |
-|src/core/Helpers/Legacy.h | Empty |
-|src/core/Helpers/Filesystem.h | Empty |
-|src/core/Helpers/Xml.h | Empty |
-|src/core/Helpers/Files.h | Empty |
-|src/core/Version.h | Empty |
-|src/tests/TestHelper.h | Empty |
-|src/tests/TimeTest.h | Empty |
-|src/tests/AdsrTest.h | Empty |
-|src/tests/PatternTest.h | Empty |
-|src/tests/XmlTest.h | Empty |
-|src/tests/OscServerTest.h | Empty |
-|src/tests/CoreActionControllerTest.h | Empty |
-|src/tests/FilesystemTest.h | Empty | 
+| Filename        | License | Authors | Solved? |        
+| ------------- |:-------------:| :-------------:| :-------------:| 
+|src/gui/src/precompiled.h | Empty | |
+|src/gui/src/SoundLibrary/SoundLibraryDatastructures.h | Empty | |
+|src/gui/src/UndoActions.h | Empty | |
+|src/gui/src/FilesystemInfoForm.h | Empty ||
+|src/core/Basics/ExponentialTables.h | Empty ||
+|src/core/Nsm.h |~[Custom License](https://github.com/hydrogen-music/hydrogen/blob/master/src/core/Nsm.h)~ ISC License|   |Yes
+|src/core/IO/JackMidiDriver.h | Empty ||
+|src/core/Timehelper.h | Empty ||
+|src/core/Helpers/Translations.h | Empty ||
+|src/core/Helpers/Legacy.h | Empty ||
+|src/core/Helpers/Filesystem.h | Empty ||
+|src/core/Helpers/Xml.h | Empty ||
+|src/core/Helpers/Files.h | Empty ||
+|src/core/Version.h | Empty ||
+|src/tests/TestHelper.h | Empty ||
+|src/tests/TimeTest.h | Empty ||
+|src/tests/AdsrTest.h | Empty ||
+|src/tests/PatternTest.h | Empty ||
+|src/tests/XmlTest.h | Empty ||
+|src/tests/OscServerTest.h | Empty ||
+|src/tests/CoreActionControllerTest.h | Empty ||
+|src/tests/FilesystemTest.h | Empty || 
