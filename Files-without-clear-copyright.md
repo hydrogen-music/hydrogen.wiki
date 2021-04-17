@@ -1,0 +1,54 @@
+| Filename        | License | Authors |          
+| ------------- |:-------------:| :-------------:| 
+| src/gui/src/SoundLibrary/SoundLibraryDatastructures.cpp |  Empty |
+| src/gui/src/FilesystemInfoForm.cpp | Empty |
+| src/core/IO/PortaudioDriver.cpp | Empty |
+| src/core/IO/JackMidiDriver.cpp | Empty |
+| src/core/Timehelper.cpp | Empty |
+| src/core/Helpers/Filesystem.cpp | Empty |
+| src/core/Helpers/Legacy.cpp | Empty | 
+| src/core/Helpers/Files.cpp | Empty |
+| src/core/Helpers/Xml.cpp | Empty | 
+| src/core/Version.cpp |  Empty | 
+| src/tests/RubberbandTest.cpp | Empty |
+| src/tests/SampleTest.cpp | Empty |
+| src/tests/Translations.cpp | Empty |
+| src/tests/MidiNoteTest.cpp | Empty |
+| src/tests/OscServerTest.cpp | Empty |
+| src/tests/TimeTest.cpp | Empty |
+| src/tests/PatternTest.cpp | Empty |
+| src/tests/main.cpp |  Empty |
+| src/tests/NoteTest.cpp | Empty |
+| src/tests/TestHelper.cpp | Empty |
+| src/tests/AdsrTest.cpp | Empty |
+| src/tests/InstrumentListTest.cpp | Empty |
+| src/tests/CoreActionControllerTest.cpp | Empty |
+| src/tests/FilesystemTest.cpp | Empty |
+| src/tests/XmlTest.cpp |  Empty |
+
+
+Headers:
+| Filename        | License | Authors |          
+| ------------- |:-------------:| :-------------:| 
+|src/gui/src/precompiled.h | Empty |
+|src/gui/src/SoundLibrary/SoundLibraryDatastructures.h | Empty |
+|src/gui/src/UndoActions.h | Empty |
+|src/gui/src/FilesystemInfoForm.h | Empty |
+|src/core/Basics/ExponentialTables.h | Empty |
+|src/core/Nsm.h | [Custom License](https://github.com/hydrogen-music/hydrogen/blob/master/src/core/Nsm.h) |
+|src/core/IO/JackMidiDriver.h | Empty |
+|src/core/Timehelper.h | Empty |
+|src/core/Helpers/Translations.h | Empty |
+|src/core/Helpers/Legacy.h | Empty |
+|src/core/Helpers/Filesystem.h | Empty |
+|src/core/Helpers/Xml.h | Empty |
+|src/core/Helpers/Files.h | Empty |
+|src/core/Version.h | Empty |
+|src/tests/TestHelper.h | Empty |
+|src/tests/TimeTest.h | Empty |
+|src/tests/AdsrTest.h | Empty |
+|src/tests/PatternTest.h | Empty |
+|src/tests/XmlTest.h | Empty |
+|src/tests/OscServerTest.h | Empty |
+|src/tests/CoreActionControllerTest.h | Empty |
+|src/tests/FilesystemTest.h | Empty | 
