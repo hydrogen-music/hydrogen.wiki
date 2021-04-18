@@ -38,14 +38,14 @@ Headers:
 |src/gui/src/FilesystemInfoForm.h | Empty | Sebastian |
 |src/core/Basics/ExponentialTables.h | Empty | Sebastian, Jeremy, Comix | Can be seen as "trivial" code
 |src/core/Nsm.h |~[Custom License](https://github.com/hydrogen-music/hydrogen/blob/master/src/core/Nsm.h)~ ISC License|   |Yes
-|src/core/IO/JackMidiDriver.h | Empty ||
-|src/core/Timehelper.h | Empty ||
-|src/core/Helpers/Translations.h | Empty ||
-|src/core/Helpers/Legacy.h | Empty ||
-|src/core/Helpers/Filesystem.h | Empty ||
-|src/core/Helpers/Xml.h | Empty ||
-|src/core/Helpers/Files.h | Empty ||
-|src/core/Version.h | Empty ||
+|src/core/IO/JackMidiDriver.h | Empty | various, to be checked |
+|src/core/Timehelper.h | Empty |Sebastian, Wolke, Jeremy, xnakos, Phil|
+|src/core/Helpers/Translations.h | Empty |Colin|
+|src/core/Helpers/Legacy.h | Empty | Jeremy, Sebastian, Phil|
+|src/core/Helpers/Filesystem.h | Empty |Jeremy, Sebastian, Phil, Colin|
+|src/core/Helpers/Xml.h | Empty |Jeremy, Sebastian, Phil|
+|src/core/Helpers/Files.h | Empty | |
+|src/core/Version.h | Empty | | Trivial
 |src/tests/TestHelper.h | Empty |Phil, Sebastian|
 |src/tests/TimeTest.h | Empty | Phil |
 |src/tests/AdsrTest.h | Empty | Przemysław |
