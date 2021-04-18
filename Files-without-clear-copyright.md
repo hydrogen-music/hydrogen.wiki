@@ -44,7 +44,7 @@ Headers:
 |src/core/Helpers/Legacy.h | Empty | Jeremy, Sebastian, Phil|
 |src/core/Helpers/Filesystem.h | Empty |Jeremy, Sebastian, Phil, Colin|
 |src/core/Helpers/Xml.h | Empty |Jeremy, Sebastian, Phil|
-|src/core/Helpers/Files.h | Empty | |
+|src/core/Helpers/Files.h | Empty | Jeremy, Sebastian, Phil |
 |src/core/Version.h | Empty | | Trivial
 |src/tests/TestHelper.h | Empty |Phil, Sebastian|
 |src/tests/TimeTest.h | Empty | Phil |
