@@ -2,7 +2,7 @@ Author information does not include authors for trivial changes (reformattting e
 
 | Filename        | License | Authors | Solved? |        
 | ------------- |:-------------:| :-------------:| :-------------:| 
-| src/gui/src/SoundLibrary/SoundLibraryDatastructures.cpp |  Empty | Sebastian, Jeremy |
+| src/gui/src/SoundLibrary/SoundLibraryDatastructures.cpp |  Empty | Sebastian, Jeremy, pvint |
 | src/gui/src/FilesystemInfoForm.cpp | Empty | Sebastian |
 | src/core/IO/PortaudioDriver.cpp | Empty | Sebastian, Phil, Wolke, Gabriel, Jeremy, Comix|
 | src/core/IO/JackMidiDriver.cpp | Empty | Various.. to be checked.|
@@ -33,7 +33,7 @@ Headers:
 | Filename        | License | Authors | Solved? |        
 | ------------- |:-------------:| :-------------:| :-------------:| 
 |src/gui/src/precompiled.h | Empty | | Does not seem be to be referenced from cmake, can probably be removed
-|src/gui/src/SoundLibrary/SoundLibraryDatastructures.h | Empty | |
+|src/gui/src/SoundLibrary/SoundLibraryDatastructures.h | Empty | Sebastian, Jeremy, Phil, pvint |
 |src/gui/src/UndoActions.h | Empty | Colin, Phil, Sebastian, Jeremy, Przemysław, Aurelien, wolke|
 |src/gui/src/FilesystemInfoForm.h | Empty | Sebastian |
 |src/core/Basics/ExponentialTables.h | Empty | Sebastian, Jeremy, Comix | Can be seen as "trivial" code
