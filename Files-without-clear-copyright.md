@@ -36,7 +36,7 @@ Headers:
 |src/gui/src/SoundLibrary/SoundLibraryDatastructures.h | Empty | |
 |src/gui/src/UndoActions.h | Empty | Colin, Phil, Sebastian, Jeremy, Przemysław, Aurelien, wolke|
 |src/gui/src/FilesystemInfoForm.h | Empty | Sebastian |
-|src/core/Basics/ExponentialTables.h | Empty ||
+|src/core/Basics/ExponentialTables.h | Empty | Sebastian, Jeremy, Comix | Can be seen as "trivial" code
 |src/core/Nsm.h |~[Custom License](https://github.com/hydrogen-music/hydrogen/blob/master/src/core/Nsm.h)~ ISC License|   |Yes
 |src/core/IO/JackMidiDriver.h | Empty ||
 |src/core/Timehelper.h | Empty ||
@@ -46,11 +46,11 @@ Headers:
 |src/core/Helpers/Xml.h | Empty ||
 |src/core/Helpers/Files.h | Empty ||
 |src/core/Version.h | Empty ||
-|src/tests/TestHelper.h | Empty ||
-|src/tests/TimeTest.h | Empty ||
-|src/tests/AdsrTest.h | Empty ||
-|src/tests/PatternTest.h | Empty ||
-|src/tests/XmlTest.h | Empty ||
-|src/tests/OscServerTest.h | Empty ||
-|src/tests/CoreActionControllerTest.h | Empty ||
-|src/tests/FilesystemTest.h | Empty || 
+|src/tests/TestHelper.h | Empty |Phil, Sebastian|
+|src/tests/TimeTest.h | Empty | Phil |
+|src/tests/AdsrTest.h | Empty | Przemysław |
+|src/tests/PatternTest.h | Empty | Przemysław |
+|src/tests/XmlTest.h | Empty | Przemysław, Jeremy, Sebastian, Phil |
+|src/tests/OscServerTest.h | Empty | Colin, Phil, Sebastian |
+|src/tests/CoreActionControllerTest.h | Empty | Phil |
+|src/tests/FilesystemTest.h | Empty | Phil | 
