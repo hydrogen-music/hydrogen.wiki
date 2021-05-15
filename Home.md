@@ -1,8 +1,9 @@
 Welcome to the hydrogen wiki!
 Here you will be able to find all info you need to contribute to the Hydrogen project.
 
-Please let us know if you have any remarks/ideas or if you found incorrect or outdated info.  The best way to do this is via the Hydrogen development mailing list.
+Please let us know if you have any remarks/ideas or if you found incorrect or outdated info.  The best way to do this is via the [Hydrogen development mailing list](https://sourceforge.net/projects/hydrogen/lists/hydrogen-devel).
 
+Also, please note that this is *not the official documentation* but a collection of more specialized, contributed, or historical information. The docs can be found in [here](http://hydrogen-music.org/doc/).
 
 ## Changelog
 *  [New features in Hydrogen 1.0](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-1.0)
@@ -11,11 +12,12 @@ Please let us know if you have any remarks/ideas or if you found incorrect or ou
 *  [New features in Hydrogen 0.9.5](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-0.9.5)
 *  [New features in Hydrogen 0.9.4](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-0.9.4)
 
-## Documentation
+## Guides
 *  [Screen recorders](https://github.com/hydrogen-music/hydrogen/wiki/Screen-recorders)
 *  [How to sync Hydrogen with other apps](https://github.com/hydrogen-music/hydrogen/wiki/Syncing-hydrogen-with-other-applications)
 *  [How to contribute drumkits](https://github.com/hydrogen-music/hydrogen/wiki/Contributing-drumkits)
 *  [Externals software & utilities](https://github.com/hydrogen-music/hydrogen/wiki/external-software-&-utilities)
+*  [Running Hydrogen on macOS](https://github.com/hydrogen-music/hydrogen/wiki/Running-Hydrogen-on-macOS)
 
 ## Press / Reviews
 * Linux Journal: [An Introduction to Hydrogen](http://www.linuxjournal.com/article/7846)
