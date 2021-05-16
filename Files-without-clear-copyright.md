@@ -45,7 +45,7 @@ Headers:
 |src/core/Helpers/Filesystem.h | Empty |Jeremy, Sebastian, Phil, Colin| Yes
 |src/core/Helpers/Xml.h | Empty |Jeremy, Sebastian, Phil|
 |src/core/Helpers/Files.h | Empty | Jeremy, Sebastian, Phil |
-|src/core/Version.h | Empty | | Trivial
+|src/core/Version.h | Empty | | Yes (Trivial)
 |src/tests/TestHelper.h | Empty |Phil, Sebastian|
 |src/tests/TimeTest.h | Empty | Phil | Yes
 |src/tests/AdsrTest.h | Empty | Przemysław |
