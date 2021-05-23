@@ -20,6 +20,8 @@ Create a directory (whereever you want) and clone the Hydrogen git repository:
 
 `mkdir /c/hydrogen-src`
 
+`cd /c/hydrogen-src`
+
 `git clone https://github.com/hydrogen-music/hydrogen.git`
 
 ### Install python: 
