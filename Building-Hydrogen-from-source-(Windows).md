@@ -12,7 +12,11 @@ Limitation of this approach: There is currently no support for the Jack Audio Dr
 
 ### Install msys2
 
-Go to [https://www.msys2.org/](https://www.msys2.org) and download the Installer. Run the installer on your system. Run the msys2 application afterwards. A terminal window will open. Install git:
+Go to [https://www.msys2.org/](https://www.msys2.org) and download the Installer. Run the installer on your system. Run the msys2 application afterwards. A terminal window will open. 
+
+In the next step we will install git. Note: It is not necessary to do that inside msys2, you may also use an already installed git client. If you feel unsure about this, just use the following steps.
+
+Install git:
 
 `pacman -S git`
 
@@ -24,7 +28,7 @@ Create a directory (whereever you want) and clone the Hydrogen git repository:
 
 `git clone https://github.com/hydrogen-music/hydrogen.git`
 
-You can close the msys2 terminal window now.
+You can close the msys2 terminal window if the repository has been cloned sucessfully.
 
 ### Install python: 
 
@@ -34,6 +38,19 @@ If you use the "Install now" feature, please memorize or write down the installa
 
 ## Building Hydrogen 
 
+First of all, we have to prepare the build script itself. Open the file `windows\Build-WinNative.ps1` in your favourite text editor and set the variable `$python_exe` to the path of the Python interpreter. This is the path of your Python installation + "\python" (the filename of the python binary itself). In the end, it should look similiar to this line: 
+
+`$python_exe=C:\python39\python` 
+
+Now start the Windows Powershell and change to the `windows` directory in your copy of the Hydrogen git repository. Adjust the path names to whatever location you have chosen earlier for your git repository. 
+
+`cd C:\hydrogen-src\hydrogen\windows`
+
+Now use our build skript to install all the required packages from msys2: 
+
+`./Build-WinNative.ps1 --install-deps`
+
+If you're getting a permission error and haven't run any powershell script before, have a look [here](https://superuser.com/questions/106360/how-to-enable-execution-of-powershell-scripts). 
 
 ## Debugging Hydrogen 
 
