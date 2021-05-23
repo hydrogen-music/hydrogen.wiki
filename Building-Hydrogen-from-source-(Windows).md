@@ -48,7 +48,7 @@ Now start the Windows Powershell and change to the `windows` directory in your c
 
 Now use our build skript to install all the required packages from msys2: 
 
-`./Build-WinNative.ps1 --install-deps`
+`./Build-WinNative.ps1 -installdeps`
 
 If you're getting a permission error and haven't run any powershell script before, have a look [here](https://superuser.com/questions/106360/how-to-enable-execution-of-powershell-scripts). 
 
