@@ -50,7 +50,19 @@ Now use our build skript to install all the required packages from msys2:
 
 `./Build-WinNative.ps1 -installdeps`
 
-If you're getting a permission error and haven't run any powershell script before, have a look [here](https://superuser.com/questions/106360/how-to-enable-execution-of-powershell-scripts). 
+If you're getting a permission error and haven't run any powershell script before, have a look [here](https://superuser.com/questions/106360/how-to-enable-execution-of-powershell-scripts). This step has to run only once. 
+
+The next step builds Hydrogen:
+
+`./Build-WinNative.ps1 -build`
+
+To bundle all files into an installer, run:
+
+`./Build-WinNative.ps1 -deploy`
+
+The deploy steps ends with a message like `CPack: - package: C:/src/hydrogen/build/Hydrogen-1.1.0-win64.exe generated.`. Execute this file to install Hydrogen.
+
+
 
 ## Debugging Hydrogen 
 
