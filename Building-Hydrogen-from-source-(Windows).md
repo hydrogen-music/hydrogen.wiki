@@ -6,16 +6,27 @@ We're providing a powershell build script which automates the process of buildin
 
 In addition, this pages describes how to Debug Hydrogen on windows.
 
+Limitation of this approach: There is currently no support for the Jack Audio Driver if you build Hydrogen via msys2.
+
 ## Prepare your build system
 
-1. Install msys2
+### Install msys2
 
-Go to [https://www.msys2.org/](https://www.msys2.org) and download the Installer. Run the installer on your system. 
+Go to [https://www.msys2.org/](https://www.msys2.org) and download the Installer. Run the installer on your system. Run the msys2 application afterwards. A terminal window will open. Install git:
 
-2. Install python:
+`pacman -S git`
 
+Create a directory (whereever you want) and clone the Hydrogen git repository:
 
+`mkdir /c/hydrogen-src`
 
+`git clone https://github.com/hydrogen-music/hydrogen.git`
+
+### Install python: 
+
+Install python from  [https://www.python.org/downloads/](https://www.python.org/downloads/). The most recent version should be fine. 
+
+If you use the "Install now" feature, please memorize or write down the installation directory of Python. If you choose "Customize installation", make sure that pip support is enabled.
 
 ## Building Hydrogen 
 
