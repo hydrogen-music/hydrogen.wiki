@@ -62,7 +62,10 @@ To bundle all files into an installer, run:
 
 The deploy steps ends with a message like `CPack: - package: C:/src/hydrogen/build/Hydrogen-1.1.0-win64.exe generated.`. Execute this file to install Hydrogen.
 
-
+Note: If you want to create 32bit binaries, use `-installdeps -32bit` and `-build -32bit`.
 
 ## Debugging Hydrogen 
 
+Debugging with Visual Studio might be the standard for Windows environments, it is not possible to debug msys2 applications. You can use `gdb` (from msys, for example `mingw-w64-x86_64-gdb`) or QtCreator (as a gdb frontend). 
+
+You can install QtCreator with `pacman -S mingw-w64-x86_64-qt-creator`.
