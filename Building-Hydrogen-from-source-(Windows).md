@@ -68,4 +68,11 @@ Note: If you want to create 32bit binaries, use `-installdeps -32bit` and `-buil
 
 Debugging with Visual Studio might be the standard for Windows environments, it is not possible to debug msys2 applications. You can use `gdb` (from msys, for example `mingw-w64-x86_64-gdb`) or QtCreator (as a gdb frontend). 
 
-You can install QtCreator with `pacman -S mingw-w64-x86_64-qt-creator`.
+You can install QtCreator with `pacman -S mingw-w64-x86_64-qt-creator`. You will have to create custom build steps to build Hydrogen and to copy the main binary as well as the core dll to your local installation of Hydrogen. 
+
+![](http://hydrogen-music.org/images/wiki/QtCreatorBuildsSteps.png)
+
+
+
+
+
