@@ -24,6 +24,8 @@ Create a directory (whereever you want) and clone the Hydrogen git repository:
 
 `git clone https://github.com/hydrogen-music/hydrogen.git`
 
+You can close the msys2 terminal window now.
+
 ### Install python: 
 
 Install python from  [https://www.python.org/downloads/](https://www.python.org/downloads/). The most recent version should be fine. 
