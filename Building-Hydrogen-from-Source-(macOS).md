@@ -1,4 +1,4 @@
-When it comes to macOS the term *building* is a little bit ambiguous. It can refer to either configuring, compiling, and installing the software on your own or to ask a package management programme, like [MacPorts](https://macports.org/), [Homebrew](https://brew.sh/), or [Fink](http://www.finkproject.org/), to perform all of this steps for you. The latter, which will be called *installing* from now on, is much faster and convenient but, on the other hand, does not allow you access the most recent, cutting edge versions of Hydrogen.
+When it comes to macOS the term *building* is a little bit ambiguous. It can refer to either configuring, compiling, and installing the software on your own or to ask a package management programme, like [MacPorts](https://www.macports.org/), [Homebrew](https://brew.sh/), or [Fink](http://www.finkproject.org/), to perform all of this steps for you. The latter, which will be called *installing* from now on, is much faster and convenient but, on the other hand, does not allow you access the most recent, cutting edge versions of Hydrogen.
 
 ## How to install Hydrogen on macOS
 [Tested on macOS Mojave (10.14)]
@@ -198,13 +198,13 @@ For reference you might also take a look into the older versions of this page:
 
  but involves some preparation. Three methods are described on this page:
 
-**1. Building everything with [MacPorts](http://www.macports.org/install.php)**  .
+**1. Building everything with [MacPorts](https://www.macports.org/install.php)**  .
 
 + Advantage: by far the easiest way
 
 - Disadvantage: does not result in the most up to date Hydrogen version
 
-**2. Building partly with [MacPorts](http://www.macports.org/install.php), and partly by hand**
+**2. Building partly with [MacPorts](https://www.macports.org/install.php), and partly by hand**
 
 + Advantage: results in the most up to date Hydrogen version from SVN
 
@@ -223,7 +223,7 @@ For reference you might also take a look into the older versions of this page:
 
 1) Install the MacOSX Xcode Developer tools for your system (https://developer.apple.com/xcode/downloads/). Be sure to choose Unix tools as well when installing.
 
-2) Download and install MacPorts from http://www.macports.org/install.php;
+2) Download and install MacPorts from https://www.macports.org/install.php;
 
 3) (Optional) Download and install a graphical frontend to MacPorts, for instance [PortAuthority]( http://www.codebykevin.com/portauthority.html) or [Porticus](http://porticus.alittledrop.com).
 
