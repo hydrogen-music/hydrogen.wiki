@@ -80,7 +80,7 @@ cmake ..
 make
 ```
 
-#### MacOS Catalina 10.15.4 with Homebrew (update to Sierra instructions below)
+#### macOS Catalina 10.15.4 with Homebrew (update to Sierra instructions below)
 
 **Still partly broken!** (Could not build with `CoreAudio` and `CoreMIDI` support)
 
