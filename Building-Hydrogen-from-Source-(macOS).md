@@ -43,9 +43,9 @@ sudo port install hydrogen +lrdf
 
 ### Starting Hydrogen
 
-After the build has finished there should be now a Hydrogen application bundle located at e.g /Applications/Macports. You can start Hydrogen by double-clicking the file. If you want to use the command line, start it using 
+After the build has finished there should be now a Hydrogen application bundle located at e.g /Applications/MacPorts. You can start Hydrogen by double-clicking the file. If you want to use the command line, start it using 
 ``` bash
-$ /Applications/Macports/hydrogen.app/Contents/MacOS/hydrogen
+$ /Applications/MacPorts/hydrogen.app/Contents/MacOS/hydrogen
 ```
 
 ## How to build Hydrogen from source
@@ -216,7 +216,7 @@ For reference you might also take a look into the older versions of this page:
 
 - Disadvantage: a bit more difficult and time-consuming
 
-(_NOTE: Method 2 and 3 are almost the same. Both Macports and Fink are a way to build, install and manage open source software on Mac Os X. Both have thousands of open source software packages available. Macports uses a BSD style package management. Fink uses a Debian Linux style package management. Neither one is 'better' than the other. Macports tends to be a little quicker in updating packages, Fink has a little more packages available. Fink also has a small number of pre-built packages available, which may be more convenient for starters._)
+(_NOTE: Method 2 and 3 are almost the same. Both MacPorts and Fink are a way to build, install and manage open source software on Mac Os X. Both have thousands of open source software packages available. MacPorts uses a BSD style package management. Fink uses a Debian Linux style package management. Neither one is 'better' than the other. MacPorts tends to be a little quicker in updating packages, Fink has a little more packages available. Fink also has a small number of pre-built packages available, which may be more convenient for starters._)
 
 ## Method 1. Building everything with MacPorts
 **Preparing your system**
@@ -233,18 +233,18 @@ For reference you might also take a look into the older versions of this page:
 
 5) Compiling will now start. This is basically it. MacPorts will now find all dependencies, compile all, and finally install Hydrogen in /Applications/MacPorts/. It takes several hours to complete on a fast Mac.
 
-## Method 2. Building partly with Macports and partly by hand
+## Method 2. Building partly with MacPorts and partly by hand
 The following procedure involves two parts:
 
-A. Setting up the necessary build environment using Macports (read point 1-3 under 'method 1' on how to set up MacPorts)
+A. Setting up the necessary build environment using MacPorts (read point 1-3 under 'method 1' on how to set up MacPorts)
 
 B. Building Hydrogen by hand.
 
 (_NOTE: All commands are indicated with a $. Just copy-paste the command into the Terminal without the $_)
 
-**A. Setting up the necessary build environment using Macports**
+**A. Setting up the necessary build environment using MacPorts**
 
-1)  Build the following applications with Macports: qt4-mac flac libsndfile jack liblrdf libarchive scons. Either via a graphical frontend, or at the command line:
+1)  Build the following applications with MacPorts: qt4-mac flac libsndfile jack liblrdf libarchive scons. Either via a graphical frontend, or at the command line:
 
     `$ sudo port install qt4-mac flac libsndfile jack liblrdf libarchive scons`
 This may take several hours to complete on a fast Mac.
