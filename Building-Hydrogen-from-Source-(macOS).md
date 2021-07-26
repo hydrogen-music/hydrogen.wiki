@@ -50,7 +50,7 @@ $ /Applications/MacPorts/hydrogen.app/Contents/MacOS/hydrogen
 
 ## How to build Hydrogen from source
 
-Another option is to retrieve the source code from Github and build Hydrogen on your own. The configuration and building itself is straight forward and will be outlined in the next lines of code. But in order to do so you have to ensure **all dependencies have to be installed beforehand**. This will topic will be covered in the next sections.
+Another option is to retrieve the source code from GitHub and build Hydrogen on your own. The configuration and building itself is straight forward and will be outlined in the next lines of code. But in order to do so you have to ensure **all dependencies have to be installed beforehand**. This will topic will be covered in the next sections.
 
 ``` bash
 git clone https://github.com/hydrogen-music/hydrogen.git
