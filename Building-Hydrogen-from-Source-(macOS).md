@@ -65,7 +65,7 @@ If you intend to get involved in the development of Hydrogen, we would recommend
 
 ### Installing all required dependencies
 
-Unfortunately we do not have a dedicated Mac expert in our team right now and can only provide setups for selected versions of OSX using selected package managers. If you feel suited for this task, just edit/fix this wiki page and empower other Mac users to run the latest Hydrogen versions as well.
+Unfortunately we do not have a dedicated Mac expert in our team right now and can only provide setups for selected versions of macOS using selected package managers. If you feel suited for this task, just edit/fix this wiki page and empower other Mac users to run the latest Hydrogen versions as well.
 
 Please note that these different options are not mutually exclusive. It's probably worth trying some of them if you have problems with the build process.
 
@@ -221,7 +221,7 @@ For reference you might also take a look into the older versions of this page:
 ## Method 1. Building everything with MacPorts
 **Preparing your system**
 
-1) Install the MacOSX Xcode Developer tools for your system (https://developer.apple.com/xcode/downloads/). Be sure to choose Unix tools as well when installing.
+1) Install the macOS Xcode Developer tools for your system (https://developer.apple.com/xcode/downloads/). Be sure to choose Unix tools as well when installing.
 
 2) Download and install MacPorts from https://www.macports.org/install.php;
 
