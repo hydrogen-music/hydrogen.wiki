@@ -25,7 +25,7 @@ brew install hydrogen
 
 ### Further options
 
-With **MacPorts** you also have some additional *variants* [available](https://github.com/macports/macports-ports/blob/master/audio/hydrogen/Portfile). They compile the source code with some further libraries and enable additional features (but also use up a little bit more storage on your hard drive).
+With **MacPorts** you also have some additional *variants* [available](https://ports.macports.org/port/hydrogen/). They compile the source code with some further libraries and enable additional features (but also use up a little bit more storage on your hard drive).
 
 Enable debugging in the resulting binary:
 ``` bash
