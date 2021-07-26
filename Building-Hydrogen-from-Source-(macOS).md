@@ -3,7 +3,7 @@ When it comes to macOS the term *building* is a little bit ambiguous. It can ref
 ## How to install Hydrogen on macOS
 [Tested on macOS Mojave (10.14)]
 
-1. Install the macOS Xcode Developer tools for your system (https://developer.apple.com/xcode/downloads/) as well as the corresponding the command line tools. This step sets up various compilers and language supports in macOS necessart for your package management software to compile the Hydrogen source code and all its dependencies.
+1. Install the macOS Xcode Developer tools for your system (https://developer.apple.com/xcode/downloads/) as well as the corresponding the command line tools. This step sets up various compilers and language support in macOS necessary for your package management software to compile the Hydrogen source code and all its dependencies.
 
 ``` bash
 xcode-select --install
