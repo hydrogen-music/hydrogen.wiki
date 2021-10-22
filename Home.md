@@ -28,6 +28,7 @@ Also, please note that this is *not the official documentation* but a collection
 *  [How to report a bug](https://github.com/hydrogen-music/hydrogen/wiki/how-to-report-a-bug)
 *  [Getting involved](https://github.com/hydrogen-music/hydrogen/wiki/Getting-involved)
 *  [Debugging the source code](https://github.com/hydrogen-music/hydrogen/wiki/Debugging-the-source-code)
+*  [General code design](https://github.com/hydrogen-music/hydrogen/wiki/General-code-design)
 *  [Hydrogen song format](https://github.com/hydrogen-music/hydrogen/wiki/Song-format)
 *  [Hydrogen drumkit format](https://github.com/hydrogen-music/hydrogen/wiki/Drumkit-format)
 *  [Soundlibrary download feature](https://github.com/hydrogen-music/hydrogen/wiki/Soundlibrary-download-feature)
