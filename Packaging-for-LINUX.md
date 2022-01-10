@@ -1,55 +1,41 @@
 ***
-### ! WARNING : the content of this page may be out of date (it will be updated soon) !
-***
-
-...just some notes about creating the static binary installer using Ubuntu Breezy...
-
-**Create the chroot system**
-
-    mkdir staticBuilder
-    sudo debootstrap breezy staticBuilder/
-    sudo chroot staticBuilder/
-
-Now we are inside the chroot environment.
-(We need to create the /etc/apt/sources.list file)
-
-    apt-get update
-
-**Install GCC & co**
-
-    apt-get install build-essential
-    apt-get install subversion
-    apt-get install automake
-
-**Install shared libraries**
-
-    apt-get install libx11-dev
-    apt-get install libxft-dev
-    apt-get install libxrandr-dev
-    apt-get install libasound2-dev
-    apt-get install ladspa-sdk
-
-**QT 3**
-
-    wget http://ftp.iasi.roedu.net/mirrors/ftp.trolltech.com/qt/sources/qt-x11-free-3.3.5.tar.gz
-    ./configure -static -thread
-
-**QT 4**
-
-    wget http://ftp.iasi.roedu.net/mirrors/ftp.trolltech.com/qt/sources/qt-x11-opensource-src-4.1.0.tar.gz
-
-
+### ! WARNING : the content of this page may be out of date !
 ***
 
 
-**new installer directory structure**
+If you are a package maintainer and wish for your packaging scripts to
+be included in the Hydrogen source tree, we would be happy to work
+with you.  Please contact the developer mailing list (see the
+[Hydrogen home page](http://hydrogen-music.org/)).  The instructions
+below are for the package systems that have been contributed so far.
 
-hydrogen
+### Creating a **.deb** Package
 
-./configure -qt-zlib -qt-libpng -qt-libjpeg -release
+In order to create a .deb package for **Debian-based systems** (like
+Debian, Devuan, Ubuntu, or Mint), you first need the `debhelper`
+package:
 
+``` bash
+$ sudo apt-get install debhelper
+```
 
-***
+To build the Hydrogen package, run the following commands.
 
-article about building on slashdot :
- http://ask.slashdot.org/article.pl?sid=05/11/24/2230256&threshold=1
+``` bash
+$ git clone git://github.com/hydrogen-music/hydrogen.git
+$ cd hydrogen
+$ cd linux
+$ dpkg-buildpackage -rfakeroot -b -uc -us
+
+```
+
+This will place the .deb package and description files in the parent
+directory.  If you wish to change the version number for the archive,
+edit *linux/debian/changelog* to set the version. To install the newly
+created deb package, run the following (substitute the deb package
+name with the version your build created):
+
+``` bash
+$ cd ..
+$ sudo dpkg -i hydrogen_X.Y.Z_amd64.deb
+```
