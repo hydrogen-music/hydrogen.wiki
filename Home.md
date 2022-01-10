@@ -37,6 +37,7 @@ Also, please note that this is *not the official documentation* but a collection
 ### Coding
 *  [Building Hydrogen from source : Linux](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(LINUX))
 *  [Building Hydrogen from Source : macOS](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-Source-(macOS))
+*  [Building Hydrogen from Source : Windows](https://github.com/hydrogen-music/hydrogen/wiki/Building-Hydrogen-from-source-(Windows))
 *  [Packaging Hydrogen for Linux](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-LINUX)
 *  [Packaging Hydrogen for Mac OSX](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-MAC-OSX)
 *  [Packaging Hydrogen for Windows](https://github.com/hydrogen-music/hydrogen/wiki/Packaging-for-Windows)
