@@ -1,6 +1,4 @@
-# NEW FEATURES
-
-#### User can now use a relative path to save playlist
+#### Users can now use a relative path to save playlist
 See: https://github.com/hydrogen-music/hydrogen/issues/362 .
 
 #### The drumkits can now have a describing image
