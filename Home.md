@@ -6,6 +6,7 @@ Please let us know if you have any remarks/ideas or if you found incorrect or ou
 Also, please note that this is *not the official documentation* but a collection of more specialized, contributed, or historical information. The docs can be found in [here](http://hydrogen-music.org/doc/).
 
 ## Changelog
+*  For the most recent changes see [ChangeLog](https://github.com/hydrogen-music/hydrogen/blob/master/ChangeLog)
 *  [New features in Hydrogen 1.0](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-1.0)
 *  [New features in Hydrogen 0.9.7](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-0.9.7)
 *  [New features in Hydrogen 0.9.6](https://github.com/hydrogen-music/hydrogen/wiki/New-features-in-Hydrogen-0.9.6)
