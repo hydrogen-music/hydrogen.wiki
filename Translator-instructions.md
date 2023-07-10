@@ -35,15 +35,13 @@ These are 2 quite different things that require a very different approach so mak
 
 **3)** get the hydrogen git sources
 
-**4)** translate your .ts file
+**4)** build Hydrogen and see how the translated gui looks
 
-**5)** build Hydrogen and see how the translated gui looks
+**5)** fix issues
 
-**6)** fix issues
+**6)** mail your final .ts file to the devel mailing list or create a git pull request
 
-**7)** mail your final .ts file to the devel mailing list or create a git pull request
-
-**8)** enjoy the look of your name on the credits list :-)
+**7)** enjoy the look of your name on the credits list :-)
 
 
 ### In detail :
@@ -87,29 +85,19 @@ now get the sourcecode :
 This will create a directory called 'hydrogen' in the current dir and put all sourcecode in that directory (approx 16MB of files)
 
 
-**4) translate your .ts file**
+**4) build Hydrogen from source**
 
-goto /home/myname/workdir/hydrogen/data/i18n, and run the updatescript :
+When you are done with your translation, or you want to see the intermediate result of all your hard labour you will need to build Hydrogen from source. Don't worry ! It's not that difficult and remember that you can always ask questions via hydrogen-devel@lists.sourceforge.net and you will get an answer quickly from the famous hyper-fast-responding-developers!
 
-    $ cd /home/myname/workdir/hydrogen/data/i18n
-    $ ./updateTranslations.sh
-
-now open the .ts file in Linguist that you want to translate (hydrogen.it.ts for Italian, hydrogen.ru.ts for Russian ...) and start translating
+You can find more info about building Hydrogen [here](https://github.com/hydrogen-music/hydrogen/blob/master/INSTALL.md).
 
 
-**5) build Hydrogen from source**
-
-When you are done with your translation, or you want to see the intermediate result of all your hard labour you will need to build Hydrogen from source. Dont worry ! It's not that difficult and remember that you can always ask questions via hydrogen-devel@lists.sourceforge.net and you will get an answer quickly from the famous hyper-fast-responding-developers!
-
-You can find more info about building Hydrogen [here](home#wiki-building-hydrogen-from-source)
-
-
-**6) fix issues**
+**5) fix issues**
 
 There is a chance that your translated strings are shorter or longer than the original English string. In some cases this can mess up the gui. If that is the case you should take a screenshot of the issue and mail it (+ an explanation of the problem) to the devel mailing list (hydrogen-devel@lists.sourceforge.net). Then we can see what the options are (change the text or the gui, or ...)
 
 
-**7) mail the .ts file**
+**6) mail the .ts file**
 
 Once you are happy with the result of your work (all strings have been translated + the complete gui looks good) you can mail your .ts file to hydrogen-devel@lists.sourceforge.net The file will be checked in and your work will be added to the next build !
 
