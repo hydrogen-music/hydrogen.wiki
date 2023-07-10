@@ -16,6 +16,8 @@ These are 2 quite different things that require a very different approach so mak
 
 - Info about the language codes can be found here :  http://www.iana.org/assignments/language-subtag-registry
 
+- Some additional meta information requiring translation as well can be found in [here](https://github.com/hydrogen-music/hydrogen/tree/master/linux).
+
 ***
 
 
