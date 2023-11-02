@@ -11,6 +11,7 @@ Also, please note that this is *not the official documentation* but a collection
 *  [How to contribute drumkits](https://github.com/hydrogen-music/hydrogen/wiki/Contributing-drumkits)
 *  [Externals software & utilities](https://github.com/hydrogen-music/hydrogen/wiki/external-software-&-utilities)
 *  [Running Hydrogen on macOS](https://github.com/hydrogen-music/hydrogen/wiki/Running-Hydrogen-on-macOS)
+*  [How to access the log messages of Hydrogen](https://github.com/hydrogen-music/hydrogen/wiki/Accessing-log-messages-of-Hydrogen)
 
 ## Press / Reviews
 * Linux Journal: [An Introduction to Hydrogen](http://www.linuxjournal.com/article/7846)
