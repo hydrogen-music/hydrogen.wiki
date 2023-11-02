@@ -24,3 +24,16 @@ start /b "" "C:\Program Files\Hydrogen\hydrogen.exe" --verbose "DEBUG"
 
 ![Screenshot (4)](https://github.com/hydrogen-music/hydrogen/assets/14164547/196b9771-470e-4e75-a04f-c0f331800da7)
 
+## OS-independent
+
+You can also set the log level and open the log form within Hydrogen. If you struggle with the approaches above, this might be your way to go. However, since the log level is not set from the beginning you might miss some important messages during startup.
+
+1. Set the log level
+
+![Debug Level](https://github.com/hydrogen-music/hydrogen/assets/14164547/b65be562-d1e8-41ce-a4ff-85dcd8d2641c)
+
+2. Try to reproduce the behaviour you want to report
+
+3. Open the log
+
+![Log File](https://github.com/hydrogen-music/hydrogen/assets/14164547/1d6561fa-0488-4f07-9236-6dbe3e3221dc)
