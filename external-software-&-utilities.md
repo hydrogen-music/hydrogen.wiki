@@ -9,4 +9,5 @@ Here is a list of some software/utilities made by other people and related to hy
 * [hydrogen-drumkit-creator-script](http://audio-and-linux.blogspot.com/2012/10/hydrogen-drumkit-creator-script-v5-is.html) by @[thijs](https://github.com/thijz): a Hydrogen drumkit creator script
 * [LMMS](https://lmms.io/): a DAW (Digital Audio Workstation), can import Hydrogen song file (menu -> File -> Import, then select "Hydrogen projects (*.h2song)", then select the song to import ([click here to see its import code](https://github.com/LMMS/lmms/tree/master/plugins/HydrogenImport))
 * [HydroPad "OSC Hydrogen drummer controller"](https://github.com/pprchal/hydropad): turns mobile phone into remote control for hydrogen
-* [Midi2Hydrogen](https://github.com/DanielCech/Midi2Hydrogen): A tool converting MIDI files into Hydrogen Songs
+* [Midi2Hydrogen](https://github.com/DanielCech/Midi2Hydrogen): A tool converting MIDI files to Hydrogen Songs
+* [midi2hydro_pattern](https://github.com/brandjamie/midi2hydro_pattern): A Python script to convert MIDI files to .h2pattern files
