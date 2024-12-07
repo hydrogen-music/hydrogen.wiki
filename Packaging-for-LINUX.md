@@ -1,5 +1,14 @@
+## Branching policy
+
+- `master`: contains cutting-edge stable development code for the next major or minor release.
+- `releases/X.X`: contains patches as well as the latest releases (tags) of the X.X release line.
+
+For package maintainers we recommend the following scheme:
+- **stable packages**: should always be based on tagged releases.
+- **development packages**: should target the latest `releases/X.X` branch until a beta version of the next major/minor release is tagged on `master`.
+
 ***
-### ! WARNING : the content of this page may be out of date !
+### ! WARNING : this part may be out of date !
 ***
 
 
