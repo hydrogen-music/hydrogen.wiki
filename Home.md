@@ -6,6 +6,7 @@ Please let us know if you have any remarks/ideas or if you found incorrect or ou
 Also, please note that this is *not the official documentation* but a collection of more specialized, contributed, or historical information. The docs can be found in [here](http://hydrogen-music.org/doc/).
 
 ## Guides
+*  [What's new in version 2.0? How to migrate?](https://github.com/hydrogen-music/hydrogen/wiki/What's-new-in-version-2.0%3F-How-to-migrate%3F)
 *  [Screen recorders](https://github.com/hydrogen-music/hydrogen/wiki/Screen-recorders)
 *  [How to sync Hydrogen with other apps](https://github.com/hydrogen-music/hydrogen/wiki/Syncing-hydrogen-with-other-applications)
 *  [How to contribute drumkits](https://github.com/hydrogen-music/hydrogen/wiki/Contributing-drumkits)
