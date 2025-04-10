@@ -11,4 +11,5 @@ Here is a list of some software/utilities made by other people and related to hy
 * [HydroPad "OSC Hydrogen drummer controller"](https://github.com/pprchal/hydropad): turns mobile phone into remote control for hydrogen
 * [Midi2Hydrogen](https://github.com/DanielCech/Midi2Hydrogen): A tool converting MIDI files to Hydrogen Songs
 * [midi2hydro_pattern](https://github.com/brandjamie/midi2hydro_pattern): A Python script to convert MIDI files to .h2pattern files
-* [MakeH2Kit](https://github.com/aldimond/makeh2kit): A simple Python script to create Hydrogen drumkits 
+* [MakeH2Kit](https://github.com/aldimond/makeh2kit): A simple Python script to create Hydrogen drumkits
+* [lua4hydrogen](https://github.com/bassklampfe/lua4hydrogen): Lua scripts to create hydrogen drumkits from soundfonts and hydrogen songs from MIDI
