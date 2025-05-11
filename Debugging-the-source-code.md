@@ -53,7 +53,7 @@ approach them.
 
    By using `gdb` you can identify the function that caused the segfault. You start the debugging using
    ```sh
-   gdb build/src/gui/hydrogen --child
+   gdb --args build/src/gui/hydrogen --child
    ```
    and by entering `run` and pressing the return key in the prompt that will show up. Now you make Hydrogen crash and print the whole backtrace using `bt`.
 
