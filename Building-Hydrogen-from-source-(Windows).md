@@ -62,7 +62,7 @@ To bundle all files into an installer, run:
 
 The deploy steps ends with a message like `CPack: - package: C:/src/hydrogen/build/Hydrogen-1.1.0-win64.exe generated.`. Execute this file to install Hydrogen.
 
-Note: If you want to create 32bit binaries, use `-installdeps -32bit` and `-build -32bit`.
+Note: See [windows/README.md](https://github.com/hydrogen-music/hydrogen/blob/main/windows/README.md) for details.
 
 ## Debugging Hydrogen 
 
