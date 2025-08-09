@@ -1,6 +1,6 @@
 In version 2.0 of Hydrogen a lot of things will be changed. There will be some new features but most changes have been done to fix long standing bug and inconsistencies as well as to modernize the UI.
 
-For a full list see our [ChangeLog](https://github.com/hydrogen-music/hydrogen/blob/master/ChangeLog). (A proper update of the documentation will be done once we have a stable release candidate).
+For a full list see our [CHANGELOG.md](https://github.com/hydrogen-music/hydrogen/blob/main/CHANGELOG.md). (A proper update of the documentation will be done once we have a stable release candidate).
 
 In this document the most essential changes and potential obstacles during migration will be outlined.
 
