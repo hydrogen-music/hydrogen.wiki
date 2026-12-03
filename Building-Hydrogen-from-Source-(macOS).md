@@ -17,7 +17,7 @@ xcode-select --install
 sudo port install hydrogen
 ```
 
-or **Homebrew**
+or **Homebrew** (see https://github.com/hydrogen-music/hydrogen/issues/657)
 
 ``` bash
 brew install hydrogen
